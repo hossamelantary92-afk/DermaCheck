@@ -3423,6 +3423,798 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-1",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Shampoo Normal & Oily Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "208744"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 97.3,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": "https://www.al-dawaa.com/en/p/208744/vichy-dercos-anti-dandruff-shampoo-normal-%26-oily-hair-200-ml/",
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-2",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Shampoo Dry Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 102.91,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-3",
+      "brand": "Vichy",
+      "name": "Dercos Energizing Shampoo Anti Hair Fall",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 97.3,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-4",
+      "brand": "Vichy",
+      "name": "Dercos Densi-Solutions Shampoo",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 101.55,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-5",
+      "brand": "Vichy",
+      "name": "Dercos Aminexil Regain",
+      "variant": {
+        "size": 90,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 346.81,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-6",
+      "brand": "Vichy",
+      "name": "Dercos Densi-Solutions Spray",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 188.03,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-7",
+      "brand": "Vichy",
+      "name": "Dercos Oil Control Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 99.71,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-8",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Dry Hair Refill",
+      "variant": {
+        "size": 390,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 143.21,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-9",
+      "brand": "Vichy",
+      "name": "Mineral 89 Hyaluronic Acid Gel",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 149.94,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-10",
+      "brand": "Vichy",
+      "name": "Normaderm Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 115.26,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-11",
+      "brand": "Vichy",
+      "name": "Sensitive Skin Antiperspirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-12",
+      "brand": "Vichy",
+      "name": "Stress Resist Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-13",
+      "brand": "Vichy",
+      "name": "Intensive Antiperspirant 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-14",
+      "brand": "Vichy",
+      "name": "Beauty Antiperspirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-15",
+      "brand": "Vichy",
+      "name": "Homme Antiperspirant Roll-On 72H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-16",
+      "brand": "Vichy",
+      "name": "Mineral Deodorant Spray",
+      "variant": {
+        "size": 125,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "productUrl": null,
+        "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-17",
+      "brand": "Vichy",
+      "name": "Normaderm Phytosolution Double Correction Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/vichy/c/992702?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-18",
+      "brand": "Vichy",
+      "name": "Liftactiv Hyaluronic Acid Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/vichy/c/992702?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-19",
+      "brand": "Vichy",
+      "name": "Mineral 89 Probiotic Fraction Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/vichy/c/992702?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-20",
+      "brand": "Vichy",
+      "name": "7 Day Antiperspirant Treatment Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502280",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-21",
+      "brand": "Vichy",
+      "name": "48H Antiperspirant Spray",
+      "variant": {
+        "size": 125,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502280",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-22",
+      "brand": "Vichy",
+      "name": "Liftactiv Specialist B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/make-up-remover/c/2005?page=4",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-23",
+      "brand": "Vichy",
+      "name": "Normaderm Oil Purifying Pore Tightening Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?currentPage=159&page=161",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "vichy-draft-24",
+      "brand": "Vichy",
+      "name": "Liftactiv Collagen Specialist 16 Bonding Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/lrp-products/c/5501089",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing; regular price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }

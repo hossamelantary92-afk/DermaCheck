@@ -10,3 +10,6 @@
 
 ## V0.7.3 — Eucerin partial catalog
 17 indexed Eucerin listings added. Brand index reports 77 products, not verified completeness or stock. Direct catalog blocked; no unambiguous regular prices obtained, all new prices null. SKU 202534 taken from individual product URL. Clinical review pending; no recommendations enabled.
+
+## V0.7.4 — Vichy partial catalog
+24 Vichy listings added: 8 hair, 8 skin, 8 sweat. 16 regular price candidates from Arabic retailer catalog indexed approximately two weeks before access; 8 prices null. Current stock, most SKUs, exact formulations and clinical suitability unverified. No recommendations enabled.
