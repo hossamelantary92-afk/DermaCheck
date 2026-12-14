@@ -7,3 +7,6 @@
 
 ## V0.7.2 — Bioderma and LRP expansion
 27 Bioderma listings (16 historical pre-discount prices, 11 without prices) and 3 additional LRP listings. Bioderma archive lists 67 results, not a current completeness denominator. Current stock, exact SKUs, prices and clinical suitability remain unverified. No recommendations enabled.
+
+## V0.7.3 — Eucerin partial catalog
+17 indexed Eucerin listings added. Brand index reports 77 products, not verified completeness or stock. Direct catalog blocked; no unambiguous regular prices obtained, all new prices null. SKU 202534 taken from individual product URL. Clinical review pending; no recommendations enabled.
