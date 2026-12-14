@@ -865,6 +865,1001 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-1",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 SPF30 Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 221,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-2",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios XL Dry Touch SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 127.52,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-3",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 221,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-4",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Mat",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 93,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-5",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Dermo-Pediatrics Spray",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 188.99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-6",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Micro-Peeling Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 177,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-7",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Age Correct SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-8",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Tinted Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 159,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-9",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Hydrating Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 133.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-10",
+      "brand": "La Roche-Posay",
+      "name": "Pigmentclar Eyes",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 210.78,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-11",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Lips",
+      "variant": {
+        "size": 7.5,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 56.78,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-12",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Gel Refill",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 153.9,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-13",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Syndet Cream Wash",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 149.01,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-14",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Baume AP+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 132.99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-15",
+      "brand": "La Roche-Posay",
+      "name": "Anti-Dark Spots Sunscreen Fluid SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 170,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-16",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Duo+M Patches",
+      "variant": {
+        "size": 22,
+        "unit": "pieces",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 90,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-17",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios UVmune 400 Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-18",
+      "brand": "La Roche-Posay",
+      "name": "Toleriane Ultra Fluid",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": "217160"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": "https://www.al-dawaa.com/en/p/217160/la-roche-posay-toleriane-fluid-moisturizing-sensitive-skin-40-ml",
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-19",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Face Mist SPF50+",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/la-roche-posay-products/c/5501188",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-20",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/vichy-and-la-roche-posay-products/c/5501148",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-21",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/vichy-and-la-roche-posay-products/c/5501148",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-22",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Baume B5+",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/vichy-and-la-roche-posay-products/c/5501148",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-23",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Baume B5",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-24",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Foaming Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/cleansers/face-wash/c/200401?page=2",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-25",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 Gel Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/cleansers/face-wash/c/200401?page=2",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-26",
+      "brand": "La Roche-Posay",
+      "name": "Uvair Serum Sunscreen SPF50+ Deep",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429?currentPage=3",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-27",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Oil & Pore Jelly Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429?currentPage=3",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-28",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Uvair Sunscreen Serum SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=25",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-29",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Syndet AP+ Wash Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=25",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-30",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar AP+M Balm",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?page=3",
+        "productUrl": null,
+        "provenance": "Indexed catalog listing; product identity and variant require verification",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }
