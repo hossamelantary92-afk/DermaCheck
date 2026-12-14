@@ -4,3 +4,6 @@
 
 ## V0.7.1 — La Roche-Posay partial catalog
 30 provisional listings added, 16 historical regular prices from archived Al-Dawaa catalog; 14 indexed listings without verified prices. Possible overlapping sunscreen versions require SKU reconciliation. Current stock and clinical data unverified. No recommendation enabled.
+
+## V0.7.2 — Bioderma and LRP expansion
+27 Bioderma listings (16 historical pre-discount prices, 11 without prices) and 3 additional LRP listings. Bioderma archive lists 67 results, not a current completeness denominator. Current stock, exact SKUs, prices and clinical suitability remain unverified. No recommendations enabled.

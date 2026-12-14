@@ -1860,6 +1860,1007 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-1",
+      "brand": "Bioderma",
+      "name": "Atoderm Pain Soap Bar",
+      "variant": {
+        "size": 150,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 67.85,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-2",
+      "brand": "Bioderma",
+      "name": "Sebium H2O",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 93.15,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-3",
+      "brand": "Bioderma",
+      "name": "Pigmentbio C-Concentrate",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 264.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-4",
+      "brand": "Bioderma",
+      "name": "Sebium Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 113.85,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-5",
+      "brand": "Bioderma",
+      "name": "Hydrabio Hyalu+ Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 198.95,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-6",
+      "brand": "Bioderma",
+      "name": "Sebium Exfoliating Gel",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 92,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-7",
+      "brand": "Bioderma",
+      "name": "Sebium Active Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 148.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-8",
+      "brand": "Bioderma",
+      "name": "Photoderm Spot-Age",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 158.7,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-9",
+      "brand": "Bioderma",
+      "name": "Photoderm Brume Invisible SPF50+",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 188.6,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-10",
+      "brand": "Bioderma",
+      "name": "Atoderm Oil Douche",
+      "variant": {
+        "size": 1000,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 108.1,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-11",
+      "brand": "Bioderma",
+      "name": "Cicabio Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 172.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-12",
+      "brand": "Bioderma",
+      "name": "Atoderm Gel Douche",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 72.45,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-13",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 143.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-14",
+      "brand": "Bioderma",
+      "name": "Cicabio Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 95.45,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-15",
+      "brand": "Bioderma",
+      "name": "Atoderm Ultra Soothing Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 96.6,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-16",
+      "brand": "Bioderma",
+      "name": "Photoderm Aquafluide Tinted SPF50+",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 156.4,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-17",
+      "brand": "Bioderma",
+      "name": "Atoderm Nourishing Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-18",
+      "brand": "Bioderma",
+      "name": "Sebium Hydra",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-19",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Baume",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-20",
+      "brand": "Bioderma",
+      "name": "Sebium Pore Refiner",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-21",
+      "brand": "Bioderma",
+      "name": "Sebium Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/beauty-care-offers/c/5504490",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-22",
+      "brand": "Bioderma",
+      "name": "Sebium Pain Cleansing Soap",
+      "variant": {
+        "size": 100,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-23",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Eye",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-24",
+      "brand": "Bioderma",
+      "name": "Atoderm SOS Spray",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-25",
+      "brand": "Bioderma",
+      "name": "Sebium Hydra Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-26",
+      "brand": "Bioderma",
+      "name": "Atoderm Gel Douche",
+      "variant": {
+        "size": 1000,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/bioderma-offers/c/5504038",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "bio-draft-27",
+      "brand": "Bioderma",
+      "name": "Sensibio Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/beauty-care-offers/c/5504487",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-31",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar H ISO-BIOME Hydrating Care",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-32",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Lait Urea 5+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429?currentPage=3",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "lrp-draft-33",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Duo+M",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254?page=2",
+        "productUrl": null,
+        "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }
