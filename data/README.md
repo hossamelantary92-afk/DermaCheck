@@ -1,0 +1,3 @@
+# Product library — V0.7 foundation
+
+43 approved brands; 27 provisional SKU/size records (21 Arola, 6 Dexpanthenol). Imported from prior conversation, not independently verified in this commit. Names, sizes, SKUs and four candidate regular prices require direct source confirmation. Never use draft records for recommendations. Null means unknown. Availability is not live. Keep variants separate until formulation equivalence is verified. No offer prices. Review official manufacturer labels and clinical references before setting recommendationReady. No product images copied. No UI or assessment logic changed.

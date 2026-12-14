@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "recommendationsEnabled": false,
+  "products": [
+    {
+      "id": "draft-001",
+      "brand": "Arola",
+      "name": "Sunblock Cream SPF 50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-002",
+      "brand": "Arola",
+      "name": "Sunblock Fluid SPF 50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-003",
+      "brand": "Arola",
+      "name": "Moisturising Cream / Sebium Hydra",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-004",
+      "brand": "Arola",
+      "name": "Sebum Moussant Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": 99.82,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-005",
+      "brand": "Arola",
+      "name": "Beauty Pearl Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-006",
+      "brand": "Arola",
+      "name": "Elder Rose Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-007",
+      "brand": "Arola",
+      "name": "Invisible Touch Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-008",
+      "brand": "Arola",
+      "name": "Cotton Candy Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-009",
+      "brand": "Arola",
+      "name": "Free Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-010",
+      "brand": "Arola",
+      "name": "Super Dry Effect Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-011",
+      "brand": "Arola",
+      "name": "Arabian Oud Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250379"
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-012",
+      "brand": "Arola",
+      "name": "Sport Pulse Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250382"
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-013",
+      "brand": "Arola",
+      "name": "Cool Breeze Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250377"
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-014",
+      "brand": "Arola",
+      "name": "Pacific Islands Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-015",
+      "brand": "Arola",
+      "name": "Fragrance-Free Moisturising Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "reported_out_of_stock",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-016",
+      "brand": "Arola",
+      "name": "Cicalfate Deep Repair Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-017",
+      "brand": "Arola",
+      "name": "Anti-Hair Loss Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "250363"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-018",
+      "brand": "Arola",
+      "name": "Anti-Dandruff Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "reported_out_of_stock",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-019",
+      "brand": "Arola",
+      "name": "Gyn-Phy Intimate Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-020",
+      "brand": "Arola",
+      "name": "Gyn-Phy Intimate Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": "253434"
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-021",
+      "brand": "Arola",
+      "name": "Pigmentbio Cream",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-022",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-023",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-024",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream Pump",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": 99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-025",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream Pump",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": 144.99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-026",
+      "brand": "Dexpanthenol",
+      "name": "Hair Strengthening Spray",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "244495"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "own",
+      "regularPriceSar": 66,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "draft-027",
+      "brand": "Dexpanthenol",
+      "name": "Nippy Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": null,
+        "provenance": "prior conversation research; not independently reverified in this commit",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    }
+  ]
+}
