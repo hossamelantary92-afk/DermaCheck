@@ -13,3 +13,6 @@
 
 ## V0.7.4 — Vichy partial catalog
 24 Vichy listings added: 8 hair, 8 skin, 8 sweat. 16 regular price candidates from Arabic retailer catalog indexed approximately two weeks before access; 8 prices null. Current stock, most SKUs, exact formulations and clinical suitability unverified. No recommendations enabled.
+
+## V0.7.5 — CeraVe partial catalog
+20 provisional records, 16 historical price candidates from brand catalog snapshot crawled four months earlier; 4 prices null. Page 2 not directly accessible. Similar 454 g creams need SKU reconciliation. Current stock and clinical suitability unverified. No recommendation enabled.

@@ -4215,6 +4215,675 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-1",
+      "brand": "CeraVe",
+      "name": "Moisturising Lotion",
+      "variant": {
+        "size": 976,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 240.01,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-2",
+      "brand": "CeraVe",
+      "name": "Foaming Cleanser Gel",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 107.1,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-3",
+      "brand": "CeraVe",
+      "name": "Ceramide Skin Barrier Cream",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 122.41,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-4",
+      "brand": "CeraVe",
+      "name": "Resurfacing Retinol Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 122.42,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-5",
+      "brand": "CeraVe",
+      "name": "Hydrating Fluid Sunscreen SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 108,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-6",
+      "brand": "CeraVe",
+      "name": "Reparative Hand Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 39.78,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-7",
+      "brand": "CeraVe",
+      "name": "Day Facial Moisturizing Lotion SPF25",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 105.06,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-8",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 143.82,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-9",
+      "brand": "CeraVe",
+      "name": "Blemish Patches",
+      "variant": {
+        "size": 22,
+        "unit": "pieces",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 60,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-10",
+      "brand": "CeraVe",
+      "name": "SA Smoothing Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 96.9,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-11",
+      "brand": "CeraVe",
+      "name": "Foaming Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 72.14,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-12",
+      "brand": "CeraVe",
+      "name": "Night Facial Moisturizing Lotion",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 105.06,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-13",
+      "brand": "CeraVe",
+      "name": "Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 91.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-14",
+      "brand": "CeraVe",
+      "name": "Moisturizing Lotion",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 143.82,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-15",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 36.72,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-16",
+      "brand": "CeraVe",
+      "name": "Oil Control Moisturizing Gel Cream",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 105.06,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-17",
+      "brand": "CeraVe",
+      "name": "Hydrating Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004",
+        "productUrl": null,
+        "provenance": "Retailer indexed listing crawled last week or two weeks earlier; price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-18",
+      "brand": "CeraVe",
+      "name": "Hydrating Cleanser",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004?page=4",
+        "productUrl": null,
+        "provenance": "Retailer indexed listing crawled last week or two weeks earlier; price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-19",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 340,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254",
+        "productUrl": null,
+        "provenance": "Retailer indexed listing crawled last week or two weeks earlier; price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cerave-draft-20",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream With Pump",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461?page=2",
+        "productUrl": null,
+        "provenance": "Retailer indexed listing crawled last week or two weeks earlier; price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }
