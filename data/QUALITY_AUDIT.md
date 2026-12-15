@@ -51,3 +51,6 @@ Six records enriched from five official regional product pages: Mat, Micro-Peeli
 
 ## Anthelios pass 3 — 2026-12-15
 Six records linked to official regional sources. Five candidate formulations; exact local variants unresolved, including SPF50 vs SPF50+ mist. Age Correct official INCI conflicts with description; no formula adopted. Filter concentrations unknown. No recommendations enabled.
+
+## Lipikar and Toleriane pass 4 — 2026-12-15
+Five catalog records linked to four official Middle East pages (Syndet AP+ 200/400 ml candidate, Baume AP+M, Lait Urea 5+, Ultra Fluid). Published formula codes and three EANs recorded. Urea 5% explicitly documented; other concentrations unknown. Generic Syndet 400 ml identity pending. Legacy Baume AP+ not assigned AP+M formulation. Local packaging, independent clinical review and live stock pending. No recommendations enabled.

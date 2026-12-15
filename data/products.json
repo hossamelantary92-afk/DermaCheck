@@ -1739,7 +1739,51 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/lipikar/lipikar-syndet-ap-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Mannose",
+            "percent": null
+          },
+          {
+            "name": "Vitreoscilla ferment",
+            "percent": null
+          }
+        ],
+        "formulaCode": "C223382/1",
+        "ean": null,
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Fragrance-free rinse-off cleanser; manufacturer lists 200 and 400 ml; exact AP+ identity of generic 400 ml catalog record requires label confirmation."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-14",
@@ -2005,7 +2049,43 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/toleriane/toleriane-ultra-fluide"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Acetyl dipeptide-1 cetyl ester (Neurosensine)",
+            "percent": null
+          },
+          {
+            "name": "Squalane",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "formulaCode": "B161923/2",
+        "ean": "3337872414091",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer states fragrance and alcohol free; adult sensitive skin moisturiser, face/eye contour/neck morning and evening."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-19",
@@ -2572,7 +2652,51 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/lipikar/lipikar-syndet-ap-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Mannose",
+            "percent": null
+          },
+          {
+            "name": "Vitreoscilla ferment",
+            "percent": null
+          }
+        ],
+        "formulaCode": "C223382/1",
+        "ean": "3337875537308",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Fragrance-free rinse-off cleanser for face/body; manufacturer lists newborns, children and adults. 200 ml barcode published."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-30",
@@ -2606,7 +2730,55 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/lipikar/lipikar-baume-ap-plus-m"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Rapeseed seed oil",
+            "percent": null
+          },
+          {
+            "name": "Ophiopogon japonicus root extract",
+            "percent": null
+          },
+          {
+            "name": "Mannose",
+            "percent": null
+          },
+          {
+            "name": "Vitreoscilla ferment",
+            "percent": null
+          }
+        ],
+        "formulaCode": "B237057/1",
+        "ean": null,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Moisturising balm for very dry and atopic-prone skin. AP+M only, not AP+ legacy."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-1",
@@ -3621,7 +3793,51 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/lipikar/lipikar-lait-urea-5plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 5
+          },
+          {
+            "name": "Allantoin",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Sodium lactate",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          },
+          {
+            "name": "Hydroxyethylpiperazine ethane sulfonic acid",
+            "percent": null
+          }
+        ],
+        "formulaCode": "609965 29",
+        "ean": "3337875685832",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer specifies 5% urea, fragrance listed; apply once or twice daily preferably after cleansing. Dry rough flaky skin."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-33",
