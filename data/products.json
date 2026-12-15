@@ -8063,7 +8063,7 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "238601"
       },
       "categories": [
         "skin",
@@ -8074,7 +8074,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/238601/cerave-sa-smoothing-cleanser-fragrance-free-236-ml",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -15697,6 +15697,566 @@
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=43",
         "productUrl": null,
         "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-1",
+      "brand": "CeraVe",
+      "name": "Eye Repair Cream",
+      "variant": {
+        "size": 14,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-2",
+      "brand": "CeraVe",
+      "name": "Renewing SA Cleanser",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-3",
+      "brand": "CeraVe",
+      "name": "Blemish Control Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-4",
+      "brand": "CeraVe",
+      "name": "SA Smoothing Cream",
+      "variant": {
+        "size": 340,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-5",
+      "brand": "CeraVe",
+      "name": "Intensive Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-6",
+      "brand": "CeraVe",
+      "name": "Oil Control Sunscreen Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-7",
+      "brand": "CeraVe",
+      "name": "Hydrating Hyaluronic Acid Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-8",
+      "brand": "CeraVe",
+      "name": "AM Facial Moisturizing Lotion SPF50",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cerave-exp-20261215-9",
+      "brand": "CeraVe",
+      "name": "SA Renewing Foot Cream",
+      "variant": {
+        "size": 88,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461?page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cetaphil-exp-20261215-10",
+      "brand": "Cetaphil",
+      "name": "Baby Gentle Wash & Shampoo",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cetaphil-exp-20261215-11",
+      "brand": "Cetaphil",
+      "name": "Baby Wash & Shampoo with Calendula",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cetaphil-exp-20261215-12",
+      "brand": "Cetaphil",
+      "name": "Baby Face & Body Lotion with Calendula",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cetaphil-exp-20261215-13",
+      "brand": "Cetaphil",
+      "name": "Baby Daily Lotion for Sensitive Skin",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": "102961"
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+        "productUrl": "https://www.al-dawaa.com/en/p/102961/manifest.webmanifest",
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "cetaphil-exp-20261215-14",
+      "brand": "Cetaphil",
+      "name": "Sun Protection Light Gel SPF50+",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=16",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },

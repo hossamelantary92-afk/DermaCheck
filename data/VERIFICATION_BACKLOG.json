@@ -2594,11 +2594,9 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "238601"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
@@ -6282,6 +6280,270 @@
       "name": "Capital Soleil UV Protection Fluid SPF50+",
       "variant": {
         "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-1",
+      "brand": "CeraVe",
+      "name": "Eye Repair Cream",
+      "variant": {
+        "size": 14,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-2",
+      "brand": "CeraVe",
+      "name": "Renewing SA Cleanser",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-3",
+      "brand": "CeraVe",
+      "name": "Blemish Control Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-4",
+      "brand": "CeraVe",
+      "name": "SA Smoothing Cream",
+      "variant": {
+        "size": 340,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-5",
+      "brand": "CeraVe",
+      "name": "Intensive Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-6",
+      "brand": "CeraVe",
+      "name": "Oil Control Sunscreen Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-7",
+      "brand": "CeraVe",
+      "name": "Hydrating Hyaluronic Acid Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-8",
+      "brand": "CeraVe",
+      "name": "AM Facial Moisturizing Lotion SPF50",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-exp-20261215-9",
+      "brand": "CeraVe",
+      "name": "SA Renewing Foot Cream",
+      "variant": {
+        "size": 88,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-exp-20261215-10",
+      "brand": "Cetaphil",
+      "name": "Baby Gentle Wash & Shampoo",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-exp-20261215-11",
+      "brand": "Cetaphil",
+      "name": "Baby Wash & Shampoo with Calendula",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-exp-20261215-12",
+      "brand": "Cetaphil",
+      "name": "Baby Face & Body Lotion with Calendula",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-exp-20261215-13",
+      "brand": "Cetaphil",
+      "name": "Baby Daily Lotion for Sensitive Skin",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": "102961"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-exp-20261215-14",
+      "brand": "Cetaphil",
+      "name": "Sun Protection Light Gel SPF50+",
+      "variant": {
+        "size": 100,
         "unit": "ml",
         "sku": null
       },
