@@ -96,3 +96,6 @@ Six sunscreen records reviewed against official UK and Philippines manufacturer 
 
 ## Avène pass 2 — 2026-12-15
 Ten remaining records assessed from official UK/Kazakhstan pages. Seven have selected ingredient evidence; three identity-only (legacy Cicalfate name, Hydra cream, reformulated XeraCalm cream). Comedomed 25% branded extract, Hyaluron Activ B3 serum 1.5% HA and 6% niacinamide disclosed. Thermal water sizes kept separate. Saudi label, full INCI, SKU, price, stock and clinical review pending. No recommendations enabled. Initial manufacturer search complete. Stats: {"records":16,"linked":16,"ingredients":8}.
+
+## Avène catalog expansion — 2026-12-15
+Added 17 distinct product/size listings from indexed Saudi Al-Dawaa brand, offers and individual product pages. Three exact retailer SKUs (200357, 200356, 243545); 15 historical price candidates (five explicit pre-discount), two unknown prices. Cleansing oil family and generic tinted SPF identity need exact local label confirmation; comfort cream may overlap legacy sunscreen name and requires SKU reconciliation. No inferred product formulation or live stock. Manufacturer audit pending for all 17 new entries. Catalog now 33 Avène listings, 280 total. No recommendation enabled.

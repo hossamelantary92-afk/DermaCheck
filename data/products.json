@@ -12862,6 +12862,686 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-17",
+      "brand": "Avène",
+      "name": "Hydrance Optimale Light Hydrating Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": "200357"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 161,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": "https://www.al-dawaa.com/ar/p/200357/avene-hydrance-optimale-light-hydrating-cream-40-ml",
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-18",
+      "brand": "Avène",
+      "name": "Hydrance Optimale Rich Hydrating Cream SPF20",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 161,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-19",
+      "brand": "Avène",
+      "name": "Cold Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 109.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-20",
+      "brand": "Avène",
+      "name": "Concentrated Hand Cream with Cold Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 80.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-21",
+      "brand": "Avène",
+      "name": "Cold Cream Lip Balm Stick",
+      "variant": {
+        "size": 4,
+        "unit": "g",
+        "sku": "200356"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 79.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": "https://www.al-dawaa.com/ar/p/200356/avene-lip-balm-cold-cream-4-gm",
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-22",
+      "brand": "Avène",
+      "name": "Cicalfate+ Anti Scar Gel",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 167.9,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-23",
+      "brand": "Avène",
+      "name": "XeraCalm A.D Lipid-Replenishing Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 253,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-24",
+      "brand": "Avène",
+      "name": "Lipid-Replenishing Cleansing Oil",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 216.2,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-25",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Eye Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 226.55,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-26",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "243545"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/243545/avene-cream-hyaluron-activ-b3-50-ml",
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-27",
+      "brand": "Avène",
+      "name": "Cleanance AHA Exfoliating Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 244.38,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-28",
+      "brand": "Avène",
+      "name": "Cleanance Micellar Water",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 136.85,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-29",
+      "brand": "Avène",
+      "name": "Cleanance Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=6",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-30",
+      "brand": "Avène",
+      "name": "Comfort Cream SPF50+ for Dry Sensitive Skin",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-31",
+      "brand": "Avène",
+      "name": "Tinted Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-32",
+      "brand": "Avène",
+      "name": "Water Resistant Sunscreen Lotion SPF50+",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-33",
+      "brand": "Avène",
+      "name": "Micellar Water Makeup Remover",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 161,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
     }
   ]
 }
