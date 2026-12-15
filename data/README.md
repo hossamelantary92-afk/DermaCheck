@@ -22,3 +22,6 @@
 
 ## V0.7.7 — Cetaphil partial catalog
 24 provisional listings from indexed Al-Dawaa pages, 17 candidate regular prices, 7 null including conflicting acne lotion price. Stock and clinical review unverified; recommendations remain disabled.
+
+## V0.7.8 — ISISPHARMA partial catalog
+12 provisional listings from indexed Al-Dawaa sources. One explicit pre-discount price candidate and SKU (203856); 11 prices null. Live inventory and clinical suitability unverified. No recommendations enabled.
