@@ -150,3 +150,6 @@ Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exa
 
 ## Eucerin follow-up retail evidence — 2026-12-15
 12 additional Eucerin records reviewed (4 cart signals, 8 listing-only), and refreshed AtopiControl Shower Oil and LRP XL Dry Touch cart evidence. Three SKU identities reconciled; three explicit historical original prices. DermoPure 400 ml cleanser and Q10 48 g not established in retrieved excerpts; remain pending. Daily Hydration SPF15 not equated with plain Daily Hydration. No live availability confirmed.
+
+## Bioderma first availability pass — 2026-12-15
+18 existing records reviewed against indexed retailer pages: seven historical sold-out signals, eight explicit cart signals and three quantity-control signals. Eight exact SKU identities reconciled and six historical original prices recorded. Photoderm legacy Spot-Age and tinted Aquafluide sold out last week; XDefense invisible quantity control three weeks ago. Do not exclude the full Photoderm line. No live stock verified; no new records or recommendations.

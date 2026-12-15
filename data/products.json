@@ -3519,7 +3519,7 @@
       "variant": {
         "size": 150,
         "unit": "g",
-        "sku": null
+        "sku": "200710"
       },
       "categories": [
         "skin",
@@ -3530,7 +3530,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/200710/bioderma-atoderm-pain-cleansing-rich-very-dry-atopic-dermatitis-eczema",
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -3583,7 +3583,15 @@
         "note": "Generic Pain listing; Intensive Pain candidate, soap salts present; exact size and identity pending."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/200710/bioderma-atoderm-pain-cleansing-rich-very-dry-atopic-dermatitis-eczema",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -3667,7 +3675,12 @@
         "productUrl": null,
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -3721,7 +3734,16 @@
         "note": "Selected INCI; concentrations undisclosed in retrieved page."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -3731,7 +3753,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "245212"
       },
       "categories": [
         "skin"
@@ -3741,7 +3763,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/245212/bioderma-sebium-lotion-hydrate-tightens-pores-combination-oily-200-ml",
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -3769,7 +3791,15 @@
         "note": "Official range confirms Lotion identity only."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/245212/bioderma-sebium-lotion-hydrate-tightens-pores-combination-oily-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -3832,7 +3862,7 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "200727"
       },
       "categories": [
         "skin"
@@ -3842,7 +3872,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/200727/bioderma-sebium-exfoliating-purifying-combination-oily-skin-100-ml",
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -3885,7 +3915,15 @@
         "note": "Physical and acid exfoliating rinse-off product; clinical compatibility and frequency pending review. Manufacturer says latest online formulation may differ from stock; consult local packaging."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/200727/bioderma-sebium-exfoliating-purifying-combination-oily-skin-100-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -3956,7 +3994,12 @@
         "productUrl": null,
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -4006,7 +4049,16 @@
         "note": "Selected INCI from current page; separate official older page exists; local edition pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -4064,7 +4116,7 @@
       "variant": {
         "size": 1000,
         "unit": "ml",
-        "sku": null
+        "sku": "245217"
       },
       "categories": [
         "skin",
@@ -4075,7 +4127,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/245217/manifest.webmanifest",
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -4124,7 +4176,15 @@
         "note": "Rinse-off shower oil."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/245217/manifest.webmanifest",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -4147,7 +4207,12 @@
         "productUrl": null,
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -4209,7 +4274,16 @@
         "note": "Candidate regional Creme formula; 100 ml pack match pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -4353,7 +4427,15 @@
         "note": "No fragrance listed in published INCI; rinse-off."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?currentPage=8&page=8",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified"
       }
     },
     {
@@ -4508,7 +4590,15 @@
         "note": "Generic ultra-soothing foaming gel name; candidate only, exact identity unresolved."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified"
       }
     },
     {
@@ -4531,7 +4621,12 @@
         "productUrl": null,
         "provenance": "Archived retailer catalog crawled approximately 1.1 years before access; original price displayed alongside discount; current price not verified",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -4556,7 +4651,16 @@
         "note": "Official page lists light and golden tinted variants but retrieved BI642 INCI is invisible version; do not assign to tinted record."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -4566,7 +4670,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "219048"
       },
       "categories": [
         "skin",
@@ -4577,7 +4681,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/219048/bioderma-atoderm-nourishing-cream-for-dry-to-very-dry-sensitive-skin-500-ml",
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -4622,7 +4726,15 @@
         "note": "Candidate Atoderm Creme; exact local version pending."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/219048/bioderma-atoderm-nourishing-cream-for-dry-to-very-dry-sensitive-skin-500-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -4797,7 +4909,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "200732"
       },
       "categories": [
         "skin"
@@ -4807,7 +4919,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/200732/manifest.webmanifest",
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -4858,7 +4970,15 @@
         "note": "Manufacturer lists ingredients; independent clinical claims not evaluated. Manufacturer says latest online formulation may differ from stock; consult local packaging."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/200732/manifest.webmanifest",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -4994,14 +5114,19 @@
         "body"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 113.85,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
         "productUrl": null,
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -5026,7 +5151,16 @@
         "note": "Official indexed product title confirms Intensive Eye; direct page inaccessible; no formula adopted."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -16042,7 +16176,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "218059"
       },
       "categories": [
         "skin"
@@ -16052,7 +16186,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/218059/bioderma-sebium-moussant-oily-combination-skin-regulates-sebum",
         "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -16072,7 +16206,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/218059/bioderma-sebium-moussant-oily-combination-skin-regulates-sebum",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16282,7 +16423,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "242064"
       },
       "categories": [
         "body"
@@ -16292,7 +16433,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/242064/bioderma-atoderm-ultra-nourishing-moisturizing-cream-200-ml",
         "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -16312,7 +16453,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/242064/bioderma-atoderm-ultra-nourishing-moisturizing-cream-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16528,14 +16676,19 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 167.9,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114",
         "productUrl": null,
         "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -16551,8 +16704,15 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16672,7 +16832,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16712,7 +16879,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {

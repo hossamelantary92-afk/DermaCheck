@@ -1394,17 +1394,22 @@
       "variant": {
         "size": 150,
         "unit": "g",
-        "sku": null
+        "sku": "200710"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Generic Pain listing; Intensive Pain candidate, soap salts present; exact size and identity pending."
+      "formulationNote": "Generic Pain listing; Intensive Pain candidate, soap salts present; exact size and identity pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/200710/bioderma-atoderm-pain-cleansing-rich-very-dry-atopic-dermatitis-eczema",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-2",
@@ -1442,7 +1447,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Selected INCI; concentrations undisclosed in retrieved page."
+      "formulationNote": "Selected INCI; concentrations undisclosed in retrieved page.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-4",
@@ -1451,17 +1463,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "245212"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official range confirms Lotion identity only."
+      "formulationNote": "Official range confirms Lotion identity only.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/245212/bioderma-sebium-lotion-hydrate-tightens-pores-combination-oily-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-5",
@@ -1489,17 +1506,22 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "200727"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Physical and acid exfoliating rinse-off product; clinical compatibility and frequency pending review. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      "formulationNote": "Physical and acid exfoliating rinse-off product; clinical compatibility and frequency pending review. Manufacturer says latest online formulation may differ from stock; consult local packaging.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/200727/bioderma-sebium-exfoliating-purifying-combination-oily-skin-100-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-7",
@@ -1537,7 +1559,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Selected INCI from current page; separate official older page exists; local edition pending."
+      "formulationNote": "Selected INCI from current page; separate official older page exists; local edition pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-9",
@@ -1565,17 +1594,22 @@
       "variant": {
         "size": 1000,
         "unit": "ml",
-        "sku": null
+        "sku": "245217"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Rinse-off shower oil."
+      "formulationNote": "Rinse-off shower oil.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/245217/manifest.webmanifest",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-11",
@@ -1594,7 +1628,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate regional Creme formula; 100 ml pack match pending."
+      "formulationNote": "Candidate regional Creme formula; 100 ml pack match pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-12",
@@ -1632,7 +1673,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "No fragrance listed in published INCI; rinse-off."
+      "formulationNote": "No fragrance listed in published INCI; rinse-off.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?currentPage=8&page=8",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-14",
@@ -1670,7 +1718,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Generic ultra-soothing foaming gel name; candidate only, exact identity unresolved."
+      "formulationNote": "Generic ultra-soothing foaming gel name; candidate only, exact identity unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-16",
@@ -1689,7 +1744,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official page lists light and golden tinted variants but retrieved BI642 INCI is invisible version; do not assign to tinted record."
+      "formulationNote": "Official page lists light and golden tinted variants but retrieved BI642 INCI is invisible version; do not assign to tinted record.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-17",
@@ -1698,17 +1760,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "219048"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate Atoderm Creme; exact local version pending."
+      "formulationNote": "Candidate Atoderm Creme; exact local version pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/219048/bioderma-atoderm-nourishing-cream-for-dry-to-very-dry-sensitive-skin-500-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-18",
@@ -1755,17 +1822,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "200732"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer lists ingredients; independent clinical claims not evaluated. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      "formulationNote": "Manufacturer lists ingredients; independent clinical claims not evaluated. Manufacturer says latest online formulation may differ from stock; consult local packaging.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/200732/manifest.webmanifest",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-21",
@@ -1817,12 +1889,19 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official indexed product title confirms Intensive Eye; direct page inaccessible; no formula adopted."
+      "formulationNote": "Official indexed product title confirms Intensive Eye; direct page inaccessible; no formula adopted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-24",
@@ -6493,17 +6572,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "218059"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/218059/bioderma-sebium-moussant-oily-combination-skin-regulates-sebum",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-2",
@@ -6607,17 +6691,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "242064"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/242064/bioderma-atoderm-ultra-nourishing-moisturizing-cream-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-8",
@@ -6726,12 +6815,19 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-14",
@@ -6788,7 +6884,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-17",
@@ -6807,7 +6910,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-exp-20261215-18",
