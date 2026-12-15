@@ -5067,7 +5067,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Reformulated cream candidate; exact legacy local formulation unknown."
     },
     {
       "id": "avene-draft-24",
@@ -5155,10 +5155,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product identity candidate; ingredient excerpt insufficient."
+      "formulationNote": "Official 400 ml page; local formula pending."
     },
     {
       "id": "avene-draft-29",
@@ -5174,10 +5174,10 @@
         "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official current gel; local label pending."
     },
     {
       "id": "avene-draft-30",
@@ -5215,7 +5215,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Possible tinted cream; generic retailer title not sufficient to match formulation."
     },
     {
       "id": "avene-draft-32",
@@ -5250,10 +5250,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official page lists both 200 and 400 ml; local version pending."
     },
     {
       "id": "avene-draft-34",
@@ -5269,10 +5269,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official page lists both 200 and 400 ml; local version pending."
     },
     {
       "id": "avene-draft-35",
@@ -5308,7 +5308,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Current reformulated AD balm candidate; retailer generic title and local version unresolved."
     },
     {
       "id": "avene-draft-37",
@@ -5322,10 +5322,10 @@
       "issues": [
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official US page explicitly discontinued; no inference of Saudi discontinuation. Manufacturer study noncomparative open-label n=29, 3 weeks; not independent evidence."
     },
     {
       "id": "avene-draft-38",
@@ -5363,7 +5363,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Family guidance mentions Trixera balm and plant lipids; exact product formula not established."
     },
     {
       "id": "avene-draft-40",

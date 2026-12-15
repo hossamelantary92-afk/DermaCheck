@@ -13303,9 +13303,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/xeracalm-ad-replenishing-cream-3282770399561-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Reformulated cream candidate; exact legacy local formulation unknown."
       }
     },
     {
@@ -13599,7 +13609,7 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
       },
@@ -13609,9 +13619,18 @@
         ],
         "market": "UK",
         "accessedDate": "2026-12-15",
-        "keyIngredients": [],
-        "status": "manufacturer_related_identity_pending_exact_variant",
-        "note": "Official product identity candidate; ingredient excerpt insufficient."
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official 400 ml page; local formula pending."
       }
     },
     {
@@ -13649,9 +13668,28 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "unknown",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cleanance-cleansing-gel-3282770139204-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Comedoclastin (milk thistle seed derived)",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official current gel; local label pending."
       }
     },
     {
@@ -13729,9 +13767,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/spf-50-tinted-cream-3282770149524-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Possible tinted cream; generic retailer title not sufficient to match formulation."
       }
     },
     {
@@ -13809,9 +13857,32 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/make-up-removing-micellar-water-3282770152463-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Trehalose",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official page lists both 200 and 400 ml; local version pending."
       }
     },
     {
@@ -13849,9 +13920,32 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/make-up-removing-micellar-water-3282770152463-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Trehalose",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official page lists both 200 and 400 ml; local version pending."
       }
     },
     {
@@ -13929,9 +14023,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/xeracalm-ad-replenishing-balm-3282770399523-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Current reformulated AD balm candidate; retailer generic title and local version unresolved."
       }
     },
     {
@@ -13969,9 +14073,45 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "manufacturerMarketStatus": "discontinued_US_Saudi_unknown"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.aveneusa.com/aoxitive-antioxidant-defense-serum"
+        ],
+        "market": "US",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ascorbyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Tocopheryl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Artemia extract",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official US page explicitly discontinued; no inference of Saudi discontinuation. Manufacturer study noncomparative open-label n=29, 3 weeks; not independent evidence."
       }
     },
     {
@@ -14049,9 +14189,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "historical_sold_out_live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/all-families/body-care/balms/lipid-replenishing-skincare"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Family guidance mentions Trixera balm and plant lipids; exact product formula not established."
       }
     },
     {

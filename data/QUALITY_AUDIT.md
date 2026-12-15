@@ -126,3 +126,6 @@ Arola anti-dandruff dry/normal fragrance-free 200 ml exact SKU 250368 reconciled
 
 ## Avène expanded catalog quality pass — 2026-12-15
 Ten records linked to official UK/US sources; eight with selected ingredient evidence. Hand cream official lists conflict, shared ingredients only; Hydrance SPF20 not equated with SPF30. Scar gel 25% refers to silicone complex, eye cream niacinamide 6%, cellular renewal cream HA 0.2% and niacinamide 6%. Local label and clinical review pending. No prices or stock changed, no recommendations enabled.
+
+## Avène follow-up official evidence — 2026-12-15
+Reviewed nine records using retrieved official UK and US pages; five gained selected ingredient evidence, four related identity evidence only. US A-Oxitive serum discontinued, Saudi status unknown. New XeraCalm formulas not assigned to old products. No new records or price changes. Recommendations disabled.
