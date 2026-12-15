@@ -39,3 +39,6 @@ Four Dexpanthenol cream SKUs linked to exact indexed product pages (509477, 5094
 
 ## Own brands — second commercial pass, 2026-12-15
 Added two Dexpanthenol baby ointment variants (250868, 250869) from indexed individual retailer titles/URLs. Reconfirmed four explicit pre-discount prices from retailer snapshots crawled approximately 1–2 weeks prior; not live verification. Direct pages inaccessible. No new formula evidence; keep all recommendations disabled. Total 263 draft records.
+
+## La Roche-Posay — manufacturer evidence pass 1, 2026-12-15
+Five records enriched with Middle East manufacturer key ingredients and explicitly disclosed concentrations (Effaclar serum, Mela B3 serum, Cicaplast B5 and B5+, Mela B3 cleanser). Cleanser page has a discrepancy between highlighted ingredients and displayed INCI; flagged for package verification. Local SKU/label match, independent clinical review, current availability and recommendations remain pending. Own-brand label verification remains open; alternative brand extraction paused.
