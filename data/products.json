@@ -62,7 +62,13 @@
         "productUrl": null,
         "provenance": "Indexed Al-Dawaa evidence, snapshot age: last week. explicit was price. Not live.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=32",
+          "accessedDate": "2026-12-15",
+          "snapshotAge": "approximately one week",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -908,7 +914,13 @@
         "productUrl": "https://www.al-dawaa.com/ar/p/106852/dexpanthenol-soothing-cream-protects-the-skin-pump-250-ml",
         "provenance": "Indexed individual Al-Dawaa product page, crawled 1–3 months before access; current stock unverified.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+          "accessedDate": "2026-12-15",
+          "snapshotAge": "approximately two weeks",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -925,7 +937,7 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "availabilityStatus": "live_unverified",
-        "priceStatus": "historical_listed_price"
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -948,7 +960,13 @@
         "productUrl": "https://www.al-dawaa.com/ar/Brands/Dexpanthenol/Dexpanthenol%2C-Soothing-Cream%2C-Protects-The-Skin%2C-Pump---500-Ml/p/106853",
         "provenance": "Indexed individual Al-Dawaa product page, crawled 1–3 months before access; current stock unverified.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+          "accessedDate": "2026-12-15",
+          "snapshotAge": "approximately two weeks",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -999,9 +1017,15 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/244495/dexpanthenol-spray-boost-vitality-strengthening-hair-50-ml",
         "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "priceVerifiedDate": null,
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+          "accessedDate": "2026-12-15",
+          "snapshotAge": "approximately two weeks",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -1012,7 +1036,10 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "priceStatus": "historical_explicit_regular"
+      }
     },
     {
       "id": "draft-027",
@@ -8818,6 +8845,72 @@
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "dex-baby-250868",
+      "brand": "Dexpanthenol",
+      "name": "Baby Ointment for Diaper Rash",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "250868"
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": "https://www.al-dawaa.com/en/p/250868/dexpanthenol-baby-ointment-for-diaper-rash-100-ml",
+        "provenance": "Indexed individual retailer page, crawled 1–3 months prior; direct opening failed; identity inferred from title and URL, not label verified",
+        "accessedDate": "2026-12-15",
+        "priceVerifiedDate": null
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "dex-baby-250869",
+      "brand": "Dexpanthenol",
+      "name": "Baby Ointment for Diaper Rash",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "250869"
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "own",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
+        "productUrl": "https://www.al-dawaa.com/en/p/250869/dexpanthenol-baby-ointment-diaper-rash-30",
+        "provenance": "Indexed individual retailer page, crawled 1–3 months prior; direct opening failed; identity inferred from title and URL, not label verified",
+        "accessedDate": "2026-12-15",
+        "priceVerifiedDate": null
       },
       "commercialStatus": "pending_verification",
       "clinical": {
