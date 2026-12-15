@@ -85,7 +85,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page/category-banners/c/6603?page=31",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -158,7 +165,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=23",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "draft-005",
@@ -237,7 +254,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/thematic-offers/c/5501248?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -277,7 +301,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -317,7 +348,15 @@
       },
       "recommendationReady": false,
       "audit": {
-        "priceStatus": "historical_explicit_regular"
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/qr-pages/c/5511?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -362,7 +401,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/qr-pages/c/5511",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       },
       "regulatoryEvidence": {
         "listedName": "Arola Fragrance Free RollOn Deo",
@@ -410,7 +456,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/qr-pages/c/5511?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -450,7 +503,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/personal-care-offers-page/c/personal-care-offers-page?page=31",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -530,7 +590,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -570,7 +637,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -610,7 +684,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unverified",
-        "availabilityStatus": "indexed_sold_out_last_month"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/personal-care/c/5507002?page=112",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -682,7 +763,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unverified",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/c/1?page=105",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -847,7 +935,15 @@
       },
       "recommendationReady": false,
       "audit": {
-        "priceStatus": "historical_explicit_regular"
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page/category-banners/c/6603?page=16",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -892,8 +988,15 @@
         "commercialEvidence": "indexed_product_page",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "availabilityStatus": "live_unverified",
-        "priceStatus": "historical_explicit_regular"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/509477/dexpanthenol-soothing-cream-for-excessive-dryness-50-ml/",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -938,8 +1041,15 @@
         "commercialEvidence": "indexed_product_page",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "availabilityStatus": "live_unverified",
-        "priceStatus": "historical_explicit_regular"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/weekend-offers/dexapanthenol-offers/c/5508407",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -984,8 +1094,15 @@
         "commercialEvidence": "indexed_product_page",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "availabilityStatus": "live_unverified",
-        "priceStatus": "historical_explicit_regular"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=15",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -1030,8 +1147,15 @@
         "commercialEvidence": "indexed_product_page",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_retailer_report_only",
-        "availabilityStatus": "live_unverified",
-        "priceStatus": "historical_explicit_regular"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "delivery_offer",
+          "liveVerified": false
+        }
       },
       "retailerReportedFormulation": {
         "ingredients": [
@@ -1086,7 +1210,15 @@
       },
       "recommendationReady": false,
       "audit": {
-        "priceStatus": "historical_explicit_regular"
+        "priceStatus": "historical_explicit_regular",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "delivery_offer",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -12877,7 +13009,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/250868/dexpanthenol-baby-ointment-diaper-rash-100",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "dex-baby-250869",
@@ -14327,7 +14469,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/c/5502?page=111",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {

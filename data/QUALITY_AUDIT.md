@@ -129,3 +129,6 @@ Ten records linked to official UK/US sources; eight with selected ingredient evi
 
 ## Avène follow-up official evidence — 2026-12-15
 Reviewed nine records using retrieved official UK and US pages; five gained selected ingredient evidence, four related identity evidence only. US A-Oxitive serum discontinued, Saudi status unknown. New XeraCalm formulas not assigned to old products. No new records or price changes. Recommendations disabled.
+
+## Own brands availability-first review — 2026-12-15
+20 records checked against indexed Al-Dawaa snapshots: 19 historical sale signals, one historical sold-out signal (Arola fragrance-free moisturizing cream 500 ml). Snapshot ages one week to three months. No live stock confirmed; no whole line confirmed unavailable. Recorded exact source, snapshot age and signal independently of live availability. No recommendation activated.

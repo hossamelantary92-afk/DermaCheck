@@ -40,7 +40,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page/category-banners/c/6603?page=31",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-003",
@@ -78,7 +85,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=23",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-005",
@@ -114,7 +128,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/thematic-offers/c/5501248?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-007",
@@ -132,7 +153,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-008",
@@ -152,7 +180,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/qr-pages/c/5511?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-009",
@@ -170,7 +205,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/qr-pages/c/5511",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-010",
@@ -188,7 +230,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/qr-pages/c/5511?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-011",
@@ -206,7 +255,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/personal-care-offers-page/c/personal-care-offers-page?page=31",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-012",
@@ -242,7 +298,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-014",
@@ -260,7 +323,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-015",
@@ -277,7 +347,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/magazine-offers/personal-care/c/5507002?page=112",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-016",
@@ -315,7 +392,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/c/1?page=105",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-018",
@@ -389,7 +473,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page/category-banners/c/6603?page=16",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-022",
@@ -407,7 +498,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/509477/dexpanthenol-soothing-cream-for-excessive-dryness-50-ml/",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-023",
@@ -425,7 +523,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/weekend-offers/dexapanthenol-offers/c/5508407",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-024",
@@ -443,7 +548,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=15",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-025",
@@ -461,7 +573,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "delivery_offer",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-026",
@@ -479,7 +598,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/dexpanthenol-products/c/5502120",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "delivery_offer",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-027",
@@ -4920,7 +5046,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/250868/dexpanthenol-baby-ointment-diaper-rash-100",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "dex-baby-250869",
@@ -5421,7 +5554,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/c/5502?page=111",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-1",
