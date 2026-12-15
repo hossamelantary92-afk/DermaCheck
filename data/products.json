@@ -11189,7 +11189,7 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
         "productUrl": null,
-        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified; historical original price from https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -11202,7 +11202,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-12",
@@ -11236,7 +11247,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "identityCandidate": {
+          "sku": "224976",
+          "productUrl": "https://www.al-dawaa.com/ar/p/224976/cetaphil-body-face-ultra-hydrating-lotion-225-gm",
+          "note": "Retailer Ultra Hydrating Lotion 225 g; equivalence to Intensive Moisturizing Lotion not established."
+        }
+      }
     },
     {
       "id": "cetaphil-draft-13",
@@ -11333,7 +11359,7 @@
       "variant": {
         "size": 8,
         "unit": "ml",
-        "sku": null
+        "sku": "224983"
       },
       "categories": [
         "skin"
@@ -11343,8 +11369,8 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
-        "productUrl": null,
-        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/224983/cetaphil-protective-lip-balm-spf-50-8-gm",
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified; historical original price from https://www.al-dawaa.com/ar/p/224983/cetaphil-protective-lip-balm-spf-50-8-gm",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -11357,7 +11383,19 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/224983/cetaphil-protective-lip-balm-spf-50-8-gm",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "packSizeNote": "Retailer title 8 ml, product description and English listing 8 g; original packaging pending.",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-16",
@@ -11564,7 +11602,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-21",
@@ -11617,7 +11665,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "229393"
       },
       "categories": [
         "body"
@@ -11627,7 +11675,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466?currentPage=1",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/229393/cetaphil-body-wash-ultra-gentle-fragrance-free-500-ml",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11641,7 +11689,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/229393/cetaphil-body-wash-ultra-gentle-fragrance-free-500-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-23",
@@ -11650,7 +11708,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "103077"
       },
       "categories": [
         "skin",
@@ -11661,7 +11719,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil/c/990466",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/103077/cetaphil-gentle-skin-cleanser-face-body-500-ml",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11675,7 +11733,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-24",
@@ -11708,7 +11776,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/cetaphil-offers/c/5502441?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "isis-draft-1",

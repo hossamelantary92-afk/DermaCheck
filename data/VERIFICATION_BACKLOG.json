@@ -4211,7 +4211,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-12",
@@ -4228,9 +4235,17 @@
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "retailer_variant_identity_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-13",
@@ -4289,17 +4304,23 @@
       "variant": {
         "size": 8,
         "unit": "ml",
-        "sku": null
+        "sku": "224983"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "retailer_pack_unit_conflict"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/224983/cetaphil-protective-lip-balm-spf-50-8-gm",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-16",
@@ -4420,7 +4441,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-21",
@@ -4453,17 +4481,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "229393"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/229393/cetaphil-body-wash-ultra-gentle-fragrance-free-500-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-23",
@@ -4472,17 +4505,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "103077"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-24",
@@ -4501,7 +4539,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/cetaphil-offers/c/5502441?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-draft-1",

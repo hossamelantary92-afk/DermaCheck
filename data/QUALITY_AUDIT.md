@@ -174,3 +174,6 @@ Nine more records reviewed; four exact retailer IDs matched, three historical ca
 
 ## Cetaphil initial retail review — 2026-12-15
 22 existing records assessed from indexed retailer pages; seven exact SKU identities reconciled, four Baby listings have quantity controls. Cream 453 g explicit historical Was price 141.45 SAR recorded. Lip balm retailer title 8 g conflicts with recorded 8 ml; no unit reconciliation without label. Remaining seven records pending exact identity/evidence. No live stock or clinical eligibility verified.
+
+## Cetaphil final preliminary retail pass — 2026-12-15
+Seven remaining records assessed. Body wash 500 ml historical sold out; two cart signals, one quantity control, three listing-only including candidate Ultra Hydrating Lotion 225 g (SKU 224976, equivalence to existing Intensive Lotion not established). Three exact SKU matches; lip balm SKU 224983 title 8 ml conflicts with description 8 g, unit unchanged. Historical reference prices 111.55 and 34.50 SAR recorded. No live stock or clinical eligibility verified. 29/29 preliminary review including one identity candidate.
