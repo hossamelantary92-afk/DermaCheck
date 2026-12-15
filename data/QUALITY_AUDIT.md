@@ -183,3 +183,6 @@ Seven remaining records assessed. Body wash 500 ml historical sold out; two cart
 
 ## Avène second preliminary retailer review — 2026-12-15
 15 additional records assessed: four historical sold-out signals (A-Oxitive serum and night cream, Trixera balm and Nutri Fluide lotion), eleven listing-only signals. Three SKU matches (200379, 241176, 220623); three explicit historical original prices refreshed (228.85, 161, 189.75 SAR). No live stock or discontinuation established; no recommendations enabled. No additions or deletions.
+
+## Avène final preliminary retailer pass — 2026-12-15
+13 records assessed, including three new SKU identities and five existing SKU reconfirmations (511261 reconfirmed from direct indexed page and separate recent cart listing). Three historical cart signals including XeraCalm 50 ml identity candidate; ten listing-only. Retailer calls 50 ml Soothing Concentrate rather than recorded Soothing Moisturizing Cream; retain identity caveat, do not adopt candidate price. Historical original prices 244.38 and 175.95 SAR recorded. No live stock or clinical eligibility verified. 41/41 preliminary assessments including candidate.

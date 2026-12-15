@@ -3729,7 +3729,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official range mentions B-Protect SPF50+; exact 30 ml package and INCI not retrieved."
+      "formulationNote": "Official range mentions B-Protect SPF50+; exact 30 ml package and INCI not retrieved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=5",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-5",
@@ -3738,17 +3745,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "200374"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Range evidence only; exact antioxidant cream identity not established. No formula transferred."
+      "formulationNote": "Range evidence only; exact antioxidant cream identity not established. No formula transferred.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/200374/avene-antioxidant-cream-spf-50-50-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-6",
@@ -4019,9 +4031,17 @@
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "retailer_variant_identity_pending"
       ],
-      "formulationNote": "Official UK reformulated cream differs potentially from 50 ml local listing; no formula transferred."
+      "formulationNote": "Official UK reformulated cream differs potentially from 50 ml local listing; no formula transferred.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/push-notification/best-beauty-offers/c/5504010?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-draft-1",
@@ -6048,7 +6068,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Current light cream candidate; legacy Optimale equivalence unresolved."
+      "formulationNote": "Current light cream candidate; legacy Optimale equivalence unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/200357/avene-hydrance-optimale-light-hydrating-cream-40-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-18",
@@ -6143,7 +6170,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate lip balm; stick size and local formula not confirmed."
+      "formulationNote": "Candidate lip balm; stick size and local formula not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/200356/avene-lip-balm-cold-cream-4-gm",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "4 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-22",
@@ -6228,17 +6262,22 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "243546"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate eye care; HA concentration not disclosed in retrieved excerpt."
+      "formulationNote": "Candidate eye care; HA concentration not disclosed in retrieved excerpt.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/243546/avene-hyaluron-activ-b3-eye-cream-15-ml/",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-26",
@@ -6255,7 +6294,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate cellular renewal cream; distinguish gel and night cream variants."
+      "formulationNote": "Candidate cellular renewal cream; distinguish gel and night cream variants.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/243545/avene-cream-hyaluron-activ-b3-50-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-27",
@@ -6272,7 +6318,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Acid concentrations not disclosed; manufacturer comparative ex vivo claim is not clinical superiority evidence."
+      "formulationNote": "Acid concentrations not disclosed; manufacturer comparative ex vivo claim is not clinical superiority evidence.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/511259/avene-cleanance-a-h-a-exfoliating-serum-30ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-28",
@@ -6343,7 +6396,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/weekend-offers/avene-offers/c/5508037",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-31",
@@ -6362,7 +6422,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Possible tinted cream; generic retailer title not sufficient to match formulation."
+      "formulationNote": "Possible tinted cream; generic retailer title not sufficient to match formulation.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/offers/skin-care-offers/c/5503024?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-32",
@@ -6381,7 +6448,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-33",
@@ -6416,17 +6490,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "241179"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official page lists both 200 and 400 ml; local version pending."
+      "formulationNote": "Official page lists both 200 and 400 ml; local version pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/241179/avene-micellar-water-makeup-remover-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-35",
@@ -6469,7 +6548,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Current reformulated AD balm candidate; retailer generic title and local version unresolved."
+      "formulationNote": "Current reformulated AD balm candidate; retailer generic title and local version unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-37",

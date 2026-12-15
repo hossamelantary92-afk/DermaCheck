@@ -10137,7 +10137,15 @@
         "note": "Official range mentions B-Protect SPF50+; exact 30 ml package and INCI not retrieved."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10147,7 +10155,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "200374"
       },
       "categories": [
         "skin"
@@ -10157,7 +10165,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/200374/avene-antioxidant-cream-spf-50-50-ml",
         "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -10183,7 +10191,15 @@
         "note": "Range evidence only; exact antioxidant cream identity not established. No formula transferred."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/200374/avene-antioxidant-cream-spf-50-50-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10836,7 +10852,20 @@
         "note": "Official UK reformulated cream differs potentially from 50 ml local listing; no formula transferred."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/push-notification/best-beauty-offers/c/5504010?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "identityCandidate": {
+          "name": "XeraCalm A.D Soothing Concentrate 50 ml",
+          "url": "https://www.al-dawaa.com/en/push-notification/best-beauty-offers/c/5504010?page=4",
+          "note": "Retailer title differs from recorded Soothing Moisturizing Cream; exact label identity pending."
+        }
       }
     },
     {
@@ -14423,7 +14452,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
-        "productUrl": "https://www.al-dawaa.com/ar/p/200357/avene-hydrance-optimale-light-hydrating-cream-40-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/200357/avene-hydrance-optimale-light-hydrating-cream-40-ml",
         "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14443,7 +14472,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/200357/avene-hydrance-optimale-light-hydrating-cream-40-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14681,7 +14717,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/200356/avene-lip-balm-cold-cream-4-gm",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "4 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14932,7 +14975,7 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "243546"
       },
       "categories": [
         "skin"
@@ -14942,7 +14985,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/243546/avene-hyaluron-activ-b3-eye-cream-15-ml/",
         "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14962,7 +15005,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/243546/avene-hyaluron-activ-b3-eye-cream-15-ml/",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15005,7 +15055,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": null,
-        "productUrl": "https://www.al-dawaa.com/ar/p/243545/avene-cream-hyaluron-activ-b3-50-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/243545/avene-cream-hyaluron-activ-b3-50-ml",
         "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -15025,7 +15075,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/243545/avene-cream-hyaluron-activ-b3-50-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15065,7 +15122,7 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
         "productUrl": "https://www.al-dawaa.com/ar/p/511259/avene-cleanance-a-h-a-exfoliating-serum-30ml",
-        "provenance": "Indexed individual retailer page, accessed 2026-12-15; crawled approximately two months earlier; original price 244.38 SAR, no live stock verified.",
+        "provenance": "Indexed individual retailer page, accessed 2026-12-15; crawled approximately two months earlier; original price 244.38 SAR, no live stock verified.; historical original price from https://www.al-dawaa.com/ar/p/511259/avene-cleanance-a-h-a-exfoliating-serum-30ml",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -15083,8 +15140,15 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
-        "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "priceStatus": "historical_original_price_live_unverified",
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/511259/avene-cleanance-a-h-a-exfoliating-serum-30ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15279,7 +15343,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/weekend-offers/avene-offers/c/5508037",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15319,7 +15390,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/offers/skin-care-offers/c/5503024?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15369,7 +15447,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15449,7 +15534,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "241179"
       },
       "categories": [
         "skin"
@@ -15459,7 +15544,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/241179/avene-micellar-water-makeup-remover-200-ml",
         "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; price candidate or unknown. Live stock not verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -15479,7 +15564,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/241179/avene-micellar-water-makeup-remover-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15570,7 +15662,7 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
         "productUrl": "https://www.al-dawaa.com/en/p/511261/avene-xeracalm-moisturizing-balm-200ml",
-        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Live stock not verified.",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Live stock not verified.; historical original price from https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -15588,8 +15680,15 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
-        "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "priceStatus": "historical_original_price_live_unverified",
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
