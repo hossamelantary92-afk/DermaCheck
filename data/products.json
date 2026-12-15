@@ -7536,7 +7536,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/daily-moisturizing-lotion"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-2",
@@ -7636,7 +7658,33 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/resurfacing-retinol-serum"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Retinol",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Ceramides",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-5",
@@ -7769,7 +7817,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/moisturizing-cream"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-9",
@@ -7836,7 +7906,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/cleansers/sa-smoothing-cleanser"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Ceramides",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-11",
@@ -7936,7 +8028,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/daily-moisturizing-lotion"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-14",
@@ -7970,7 +8084,36 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/daily-moisturizing-lotion"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      },
+      "regulatoryEvidence": {
+        "sourceUrl": "https://sfda.gov.sa/en/details_data?id=CN-2023-186712&nid=17579&page=31",
+        "barcode": "3337875597395",
+        "country": "France",
+        "accessedDate": "2026-12-15",
+        "identityStatus": "candidate_name_size_match_pending_package_confirmation"
+      }
     },
     {
       "id": "cerave-draft-15",
@@ -8004,7 +8147,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/moisturizing-cream-50ml"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-16",
@@ -8070,7 +8235,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/cleansers/hydrating-facial-cleanser"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-18",
@@ -8104,7 +8291,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/cleansers/hydrating-facial-cleanser"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-19",
@@ -8138,7 +8347,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/moisturizing-cream"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Ceramides",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-20",

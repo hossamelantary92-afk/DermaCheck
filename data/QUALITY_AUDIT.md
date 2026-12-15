@@ -84,3 +84,6 @@ Eight skincare records linked to official regional or UK product pages; seven wi
 
 ## Vichy pass 3 — 2026-12-15
 Eight sweat/odor records enriched from official UAE composition lists. Mineral spray distinguished from aluminum-salt antiperspirants. Sensitive 48h INCI has no fragrance listed; Intensive 48h INCI conflicts with image caption. Homme 72h remains candidate Invisible Resist; English description conflicts with listed composition, so only listed ingredients recorded. No concentrations disclosed; duration claims not dosing instructions. Initial Vichy pass complete, two Dercos records still without exact official match. Stats: {"records":24,"linked":22,"ingredients":20}. Clinical recommendations disabled.
+
+## CeraVe pass 1 — 2026-12-15
+Ten records linked to six official Arabia product pages using retrieved manufacturer descriptions. Selected ingredient claims only; size variants remain provisional, full INCI and concentrations not verified. SFDA 473 ml lotion barcode 3337875597395 recorded as candidate identity, not exact retailer match. No prices/stock changed; recommendations disabled.
