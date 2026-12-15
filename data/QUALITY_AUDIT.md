@@ -105,3 +105,6 @@ Added eight distinct provisional listings from indexed Al-Dawaa evidence: micell
 
 ## Own brands expansion pass — 2026-12-15
 Added Arola all-skin-types moisturising cream 100 ml from indexed Al-Dawaa listing; exact SKU, formula and packaging logo remain unverified. Dexpanthenol 50/100 ml cream explicit historical original prices 34.95/48 SAR reconfirmed from indexed weekend offers. No new distinct Dexpanthenol variant established from retrieved listings. Total 289, Arola 22, Dexpanthenol 8. No recommendations enabled.
+
+## Eucerin / La Roche-Posay coverage pass — 2026-12-15
+Added 22 Eucerin and two La Roche-Posay provisional product/size listings from indexed Al-Dawaa catalog pages. Only explicit historical original prices retained; ambiguous single displayed prices left null. Exact local SKU/label, manufacturer audit and live stock pending for all new records. No new clinical eligibility. Catalog total 313. User requested consolidated uncertainty review at end of all-brand expansion: data/VERIFICATION_BACKLOG.json captures unresolved fields for all current records; refresh each batch. Eucerin catalog shows 77 listings including possible kits/duplicates; current 39 records do not establish complete coverage. LRP coverage still in progress.

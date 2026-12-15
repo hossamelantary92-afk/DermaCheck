@@ -13917,6 +13917,966 @@
         "priceStatus": "unknown",
         "availabilityStatus": "live_unverified"
       }
+    },
+    {
+      "id": "euc-exp-20261215-1",
+      "brand": "Eucerin",
+      "name": "pH5 Body Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 151.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-2",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Soothing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 163.3,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-3",
+      "brand": "Eucerin",
+      "name": "Urea 5% Shower Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 189.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-4",
+      "brand": "Eucerin",
+      "name": "Hyaluron-Filler Moisture Booster",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 216.2,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-5",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Post Acne Marks Serum",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 202.4,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-6",
+      "brand": "Eucerin",
+      "name": "pH5 Shower Oil",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 174.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-7",
+      "brand": "Eucerin",
+      "name": "Sun Oil Control Serum SPF50+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 200.1,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-8",
+      "brand": "Eucerin",
+      "name": "Hydro Protect Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 178.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-9",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Triple Effect Cleanser",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-10",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Exfoliating Scrub",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 131.1,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-11",
+      "brand": "Eucerin",
+      "name": "Anti-Transpirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "sweat"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-12",
+      "brand": "Eucerin",
+      "name": "Daily Hydration Lotion",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-13",
+      "brand": "Eucerin",
+      "name": "Skin Calming Lotion",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-14",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Body Lotion",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-15",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Hand Cream SPF30",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-16",
+      "brand": "Eucerin",
+      "name": "UreaRepair Plus Foot Cream 10%",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 105.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/weekend-offers/eucerin-and-isis-offeres/c/5508371",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-17",
+      "brand": "Eucerin",
+      "name": "Sun Cream SPF50+ Sensitive Skin",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 161,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-18",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-19",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Night Care",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-20",
+      "brand": "Eucerin",
+      "name": "Advanced Repair Hand Cream",
+      "variant": {
+        "size": 78,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-21",
+      "brand": "Eucerin",
+      "name": "Baby Lotion Fragrance Free",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "euc-exp-20261215-22",
+      "brand": "Eucerin",
+      "name": "Q10 Pro-Retinol Night Cream",
+      "variant": {
+        "size": 48,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "lrp-exp-20261215-23",
+      "brand": "La Roche-Posay",
+      "name": "Pure Vitamin C12 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=4",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "lrp-exp-20261215-24",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Lait Urea 5+",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?page=13",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; regular price not established. Exact SKU and current inventory unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
     }
   ]
 }

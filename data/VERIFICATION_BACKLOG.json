@@ -1,0 +1,5900 @@
+{
+  "asOf": "2026-12-15",
+  "scope": "All existing own and primary catalog records; regenerate after each expansion, consolidate at final review.",
+  "items": [
+    {
+      "id": "draft-001",
+      "brand": "Arola",
+      "name": "Sunblock Cream SPF 50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-002",
+      "brand": "Arola",
+      "name": "Sunblock Fluid SPF 50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-003",
+      "brand": "Arola",
+      "name": "Sebium Hydra Moisturising Cream for Oily Skin",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "250374"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-004",
+      "brand": "Arola",
+      "name": "Sebum Moussant Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-005",
+      "brand": "Arola",
+      "name": "Beauty Pearl Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250380"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-006",
+      "brand": "Arola",
+      "name": "Elder Rose Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250378"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-007",
+      "brand": "Arola",
+      "name": "Invisible Touch Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250381"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-008",
+      "brand": "Arola",
+      "name": "Cotton Candy Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-009",
+      "brand": "Arola",
+      "name": "Free Fragrance-Free Antiperspirant Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250383"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-010",
+      "brand": "Arola",
+      "name": "Super Dry Effect Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250384"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-011",
+      "brand": "Arola",
+      "name": "Arabian Oud Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250379"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-012",
+      "brand": "Arola",
+      "name": "Sport Pulse Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250382"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-013",
+      "brand": "Arola",
+      "name": "Cool Breeze Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250377"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-014",
+      "brand": "Arola",
+      "name": "Pacific Islands Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "250376"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-015",
+      "brand": "Arola",
+      "name": "Fragrance-Free Moisturising Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": "250372"
+      },
+      "issues": [
+        "regular_price_missing",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-016",
+      "brand": "Arola",
+      "name": "Cicalfate Deep Repair Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-017",
+      "brand": "Arola",
+      "name": "Fragrance-Free Anti-Hair Loss Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "250363"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-018",
+      "brand": "Arola",
+      "name": "Anti-Dandruff Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-019",
+      "brand": "Arola",
+      "name": "Gyn-Phy Intimate Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-020",
+      "brand": "Arola",
+      "name": "Gyn-Phy Intimate Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": "253434"
+      },
+      "issues": [
+        "regular_price_missing",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-021",
+      "brand": "Arola",
+      "name": "Pigmentbio Cream",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-022",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "509477"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-023",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "509478"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-024",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream Pump",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": "106852"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-025",
+      "brand": "Dexpanthenol",
+      "name": "Soothing Cream Pump",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": "106853"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-026",
+      "brand": "Dexpanthenol",
+      "name": "Hair Strengthening Spray",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "244495"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "draft-027",
+      "brand": "Dexpanthenol",
+      "name": "Nippy Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "lrp-draft-1",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 SPF30 Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "40 ml; African manufacturer INCI; labeled morning facial/neck/decollete use. Local formula not established."
+    },
+    {
+      "id": "lrp-draft-2",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios XL Dry Touch SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Non-perfumed candidate; EAN 3337875546430; formula B205664/1; match local variant before use."
+    },
+    {
+      "id": "lrp-draft-3",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer identifies alcohol denat. and fragrance in INCI; exact regional SKU match pending."
+    },
+    {
+      "id": "lrp-draft-4",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Mat",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Oil-control moisturiser; manufacturer directs use after cleansing morning and/or evening."
+    },
+    {
+      "id": "lrp-draft-5",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Dermo-Pediatrics Spray",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official SPF50+ spray, UVA-PF 36; 200 ml package image identifies EAN 3337875698696. Full exact spray INCI not retrieved; do not transfer mist or lotion formula."
+    },
+    {
+      "id": "lrp-draft-6",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Micro-Peeling Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Rinse-off face/body cleanser; manufacturer page depicts 400 ml packaging labeled 2% salicylic acid. Lather on wet hands, massage gently, rinse thoroughly."
+    },
+    {
+      "id": "lrp-draft-7",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Age Correct SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer highlights hyaluronic acid, Phe-resorcinol and niacinamide, but displayed INCI lacks UV filters and some highlighted ingredients. Do not adopt formulation. EAN 3337875761031."
+    },
+    {
+      "id": "lrp-draft-8",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Tinted Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Alcohol denat.; fragrance; manufacturer EAN 3337875797641, formula N286436/1. Catalog name does not establish UVMune version."
+    },
+    {
+      "id": "lrp-draft-9",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Hydrating Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Fragrance-free candidate SPF50+/UVA-PF35, EAN 3337875588560, formula C210021/1; separate from UVMune hydrating cream. Reapply after sweating or towelling, avoid excessive sun exposure."
+    },
+    {
+      "id": "lrp-draft-10",
+      "brand": "La Roche-Posay",
+      "name": "Pigmentclar Eyes",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Eye-area product; manufacturer INCI. No independent efficacy conclusion."
+    },
+    {
+      "id": "lrp-draft-11",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Lips",
+      "variant": {
+        "size": 7.5,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Lip barrier balm; published INCI."
+    },
+    {
+      "id": "lrp-draft-12",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Gel Refill",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "lrp-draft-13",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Syndet Cream Wash",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Fragrance-free rinse-off cleanser; manufacturer lists 200 and 400 ml; exact AP+ identity of generic 400 ml catalog record requires label confirmation."
+    },
+    {
+      "id": "lrp-draft-14",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Baume AP+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "lrp-draft-15",
+      "brand": "La Roche-Posay",
+      "name": "Anti-Dark Spots Sunscreen Fluid SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Alcohol denat.; non-perfumed according to manufacturer; local identity pending."
+    },
+    {
+      "id": "lrp-draft-16",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Duo+M Patches",
+      "variant": {
+        "size": 22,
+        "unit": "pieces",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "22 single-use hydrocolloid patches. Manufacturer regional page describes application to cleansed face; no independent clinical efficacy assessment."
+    },
+    {
+      "id": "lrp-draft-17",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios UVmune 400 Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Alcohol denat.; non-perfumed candidate; generic catalog name requires exact variant match."
+    },
+    {
+      "id": "lrp-draft-18",
+      "brand": "La Roche-Posay",
+      "name": "Toleriane Ultra Fluid",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": "217160"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer states fragrance and alcohol free; adult sensitive skin moisturiser, face/eye contour/neck morning and evening."
+    },
+    {
+      "id": "lrp-draft-19",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Face Mist SPF50+",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Fragrance; official candidate is SPF50, catalog says SPF50+; exact identity unresolved."
+    },
+    {
+      "id": "lrp-draft-20",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "10% supported by regional French product page; fragrance and retinyl palmitate listed in regional English INCI. Pregnancy assessment pending; no safety inference."
+    },
+    {
+      "id": "lrp-draft-21",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+    },
+    {
+      "id": "lrp-draft-22",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Baume B5+",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "B5+ version only; do not extrapolate to original B5."
+    },
+    {
+      "id": "lrp-draft-23",
+      "brand": "La Roche-Posay",
+      "name": "Cicaplast Baume B5",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Original B5 version only; package match pending."
+    },
+    {
+      "id": "lrp-draft-24",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Foaming Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+    },
+    {
+      "id": "lrp-draft-25",
+      "brand": "La Roche-Posay",
+      "name": "Mela B3 Gel Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer page key-ingredient claims mention Melasyl, niacinamide and PHA but displayed INCI does not list them. Discrepancy unresolved; do not infer presence or absence in local formulation."
+    },
+    {
+      "id": "lrp-draft-26",
+      "brand": "La Roche-Posay",
+      "name": "Uvair Serum Sunscreen SPF50+ Deep",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Deep Natural 50 ml; shade-specific INCI; labeled reapplication every 2 hours outdoors and after swimming/sweating/towel drying."
+    },
+    {
+      "id": "lrp-draft-27",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Oil & Pore Jelly Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Possible Supramolecular Cleanser match, official indexed description mentions salicylic acid and niacinamide, but page title references 400 ml and catalog record is 200 ml Oil & Pore Jelly Cleanser. Direct page inaccessible; identity not established; no ingredients adopted."
+    },
+    {
+      "id": "lrp-draft-28",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Uvair Sunscreen Serum SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Generic listing does not identify shade. Official 50 ml line includes Non Tinted, Light Natural, Medium Natural, Deep Natural. Non Tinted EAN 3337875932349. Do not assign shade-specific formula until matched."
+    },
+    {
+      "id": "lrp-draft-29",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Syndet AP+ Wash Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Fragrance-free rinse-off cleanser for face/body; manufacturer lists newborns, children and adults. 200 ml barcode published."
+    },
+    {
+      "id": "lrp-draft-30",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar AP+M Balm",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Moisturising balm for very dry and atopic-prone skin. AP+M only, not AP+ legacy."
+    },
+    {
+      "id": "bio-draft-1",
+      "brand": "Bioderma",
+      "name": "Atoderm Pain Soap Bar",
+      "variant": {
+        "size": 150,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Generic Pain listing; Intensive Pain candidate, soap salts present; exact size and identity pending."
+    },
+    {
+      "id": "bio-draft-2",
+      "brand": "Bioderma",
+      "name": "Sebium H2O",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "No-rinse micellar cleanser for combination/oily skin."
+    },
+    {
+      "id": "bio-draft-3",
+      "brand": "Bioderma",
+      "name": "Pigmentbio C-Concentrate",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Selected INCI; concentrations undisclosed in retrieved page."
+    },
+    {
+      "id": "bio-draft-4",
+      "brand": "Bioderma",
+      "name": "Sebium Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official range confirms Lotion identity only."
+    },
+    {
+      "id": "bio-draft-5",
+      "brand": "Bioderma",
+      "name": "Hydrabio Hyalu+ Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official range description only; exact formula not retrieved."
+    },
+    {
+      "id": "bio-draft-6",
+      "brand": "Bioderma",
+      "name": "Sebium Exfoliating Gel",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Physical and acid exfoliating rinse-off product; clinical compatibility and frequency pending review. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+    },
+    {
+      "id": "bio-draft-7",
+      "brand": "Bioderma",
+      "name": "Sebium Active Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official range confirms Gel moussant actif identity only."
+    },
+    {
+      "id": "bio-draft-8",
+      "brand": "Bioderma",
+      "name": "Photoderm Spot-Age",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Selected INCI from current page; separate official older page exists; local edition pending."
+    },
+    {
+      "id": "bio-draft-9",
+      "brand": "Bioderma",
+      "name": "Photoderm Brume Invisible SPF50+",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "SPF50+ identity supported by indexed title; direct page inaccessible, no formula adopted."
+    },
+    {
+      "id": "bio-draft-10",
+      "brand": "Bioderma",
+      "name": "Atoderm Oil Douche",
+      "variant": {
+        "size": 1000,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Rinse-off shower oil."
+    },
+    {
+      "id": "bio-draft-11",
+      "brand": "Bioderma",
+      "name": "Cicabio Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate regional Creme formula; 100 ml pack match pending."
+    },
+    {
+      "id": "bio-draft-12",
+      "brand": "Bioderma",
+      "name": "Atoderm Gel Douche",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "500 ml catalog variant; rinse-off; official regional formula."
+    },
+    {
+      "id": "bio-draft-13",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "No fragrance listed in published INCI; rinse-off."
+    },
+    {
+      "id": "bio-draft-14",
+      "brand": "Bioderma",
+      "name": "Cicabio Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate regional Creme formula; 40 ml pack match pending; not Creme+."
+    },
+    {
+      "id": "bio-draft-15",
+      "brand": "Bioderma",
+      "name": "Atoderm Ultra Soothing Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Generic ultra-soothing foaming gel name; candidate only, exact identity unresolved."
+    },
+    {
+      "id": "bio-draft-16",
+      "brand": "Bioderma",
+      "name": "Photoderm Aquafluide Tinted SPF50+",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official page lists light and golden tinted variants but retrieved BI642 INCI is invisible version; do not assign to tinted record."
+    },
+    {
+      "id": "bio-draft-17",
+      "brand": "Bioderma",
+      "name": "Atoderm Nourishing Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate Atoderm Creme; exact local version pending."
+    },
+    {
+      "id": "bio-draft-18",
+      "brand": "Bioderma",
+      "name": "Sebium Hydra",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer directs use once or twice daily after cleansing; supportive moisturiser for skin dried by acne treatment. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+    },
+    {
+      "id": "bio-draft-19",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Baume",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer labels once or twice daily, family except premature infants."
+    },
+    {
+      "id": "bio-draft-20",
+      "brand": "Bioderma",
+      "name": "Sebium Pore Refiner",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer lists ingredients; independent clinical claims not evaluated. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+    },
+    {
+      "id": "bio-draft-21",
+      "brand": "Bioderma",
+      "name": "Sebium Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Soap-free rinse-off cleanser for combination/oily skin according to manufacturer. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+    },
+    {
+      "id": "bio-draft-22",
+      "brand": "Bioderma",
+      "name": "Sebium Pain Cleansing Soap",
+      "variant": {
+        "size": 100,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product page identified; ingredients not extracted."
+    },
+    {
+      "id": "bio-draft-23",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Eye",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official indexed product title confirms Intensive Eye; direct page inaccessible; no formula adopted."
+    },
+    {
+      "id": "bio-draft-24",
+      "brand": "Bioderma",
+      "name": "Atoderm SOS Spray",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer states unfragranced; independent efficacy review pending."
+    },
+    {
+      "id": "bio-draft-25",
+      "brand": "Bioderma",
+      "name": "Sebium Hydra Cleanser",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official range confirms Hydra cleanser identity only."
+    },
+    {
+      "id": "bio-draft-26",
+      "brand": "Bioderma",
+      "name": "Atoderm Gel Douche",
+      "variant": {
+        "size": 1000,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "1000 ml catalog variant; rinse-off; official regional formula."
+    },
+    {
+      "id": "bio-draft-27",
+      "brand": "Bioderma",
+      "name": "Sensibio Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Soap-free rinse-off cleanser; manufacturer describes unfragranced; 500 ml local match pending."
+    },
+    {
+      "id": "lrp-draft-31",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar H ISO-BIOME Hydrating Care",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer describes supportive moisturising care for oily skin dried by acne treatment; use morning and evening after cleansing. EAN 3337875777797 for 40 ml."
+    },
+    {
+      "id": "lrp-draft-32",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Lait Urea 5+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer specifies 5% urea, fragrance listed; apply once or twice daily preferably after cleansing. Dry rough flaky skin."
+    },
+    {
+      "id": "lrp-draft-33",
+      "brand": "La Roche-Posay",
+      "name": "Effaclar Duo+M",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer directs application to face after cleansing morning and/or evening. Regional Duo+M only; not US benzoyl peroxide variant."
+    },
+    {
+      "id": "euc-draft-1",
+      "brand": "Eucerin",
+      "name": "Sun Oil Control Gel-Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Current regional 50 ml SPF50+ candidate; manufacturer states no octocrylene; full UV filter list not extracted."
+    },
+    {
+      "id": "euc-draft-2",
+      "brand": "Eucerin",
+      "name": "Aquaporin Moisturizer Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Two 50 ml variants for dry and normal/combination skin; exact variant unresolved."
+    },
+    {
+      "id": "euc-draft-3",
+      "brand": "Eucerin",
+      "name": "Hyaluron-Filler SPF15 Day Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate dry-skin +3x Effect SPF15 50 ml, NART 63485-09924-22; generic catalog record does not identify variant."
+    },
+    {
+      "id": "euc-draft-4",
+      "brand": "Eucerin",
+      "name": "Aquaphor Body Spray",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official regional catalog confirms Aquaphor Ointment Body Spray 250 ml; no exact formula extracted."
+    },
+    {
+      "id": "euc-draft-5",
+      "brand": "Eucerin",
+      "name": "AtopiControl Acute Care Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer key ingredient description, not independent efficacy evidence."
+    },
+    {
+      "id": "euc-draft-6",
+      "brand": "Eucerin",
+      "name": "DermoPure Purifying Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "New Clinical 400 ml candidate NART 88982-09924-28; fragrance and soap free; eight ingredients according to manufacturer. Not assumed equivalent to legacy DermoPure."
+    },
+    {
+      "id": "euc-draft-7",
+      "brand": "Eucerin",
+      "name": "Roughness Relief Lotion",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "US 16.9 fl oz candidate; fragrance free; local package match pending."
+    },
+    {
+      "id": "euc-draft-8",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Dual Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer 30 ml, NART 66883-04500-27; does not provide sun protection."
+    },
+    {
+      "id": "euc-draft-9",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Day Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional range page lists day SPF30 50 ml; exact UV filters unknown; catalog SPF not specified."
+    },
+    {
+      "id": "euc-draft-10",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfecting Illuminating Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Partial key ingredient evidence; exact local product match pending."
+    },
+    {
+      "id": "euc-draft-11",
+      "brand": "Eucerin",
+      "name": "UreaRepair Plus Intensive Hand Cream 5%",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer hand cream for dry rough hands; 75 ml supported by range page."
+    },
+    {
+      "id": "euc-draft-12",
+      "brand": "Eucerin",
+      "name": "UreaRepair 5% Face Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "202534"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer 50 ml face cream; other ingredients not extracted."
+    },
+    {
+      "id": "euc-draft-13",
+      "brand": "Eucerin",
+      "name": "Hyaluron-Filler Night Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Current +3x Effect candidate; local edition pending."
+    },
+    {
+      "id": "euc-draft-14",
+      "brand": "Eucerin",
+      "name": "UreaRepair Plus Body Lotion 5%",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer range lists 250 ml."
+    },
+    {
+      "id": "euc-draft-15",
+      "brand": "Eucerin",
+      "name": "UreaRepair Plus Lotion 10%",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official ingredient page lists 250 ml 10% lotion; full product INCI not extracted."
+    },
+    {
+      "id": "euc-draft-16",
+      "brand": "Eucerin",
+      "name": "DermoPurifier Oil Control Toner",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "New Clinical Toner 200 ml NART 88983-09924-28; fragrance free; NOT confirmed equivalent to legacy Oil Control Toner."
+    },
+    {
+      "id": "euc-draft-17",
+      "brand": "Eucerin",
+      "name": "AtopiControl Shower Oil",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer 400 ml soap-free rinse-off oil; exact oils and concentrations not extracted."
+    },
+    {
+      "id": "vichy-draft-1",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Shampoo Normal & Oily Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "208744"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional ingredient list and indexed description; 1% salicylic acid in indexed description; selenium strength not confirmed in regional page."
+    },
+    {
+      "id": "vichy-draft-2",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Shampoo Dry Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional 200 ml page; labeled two-minute contact, three times weekly for four weeks, then once weekly maintenance."
+    },
+    {
+      "id": "vichy-draft-3",
+      "brand": "Vichy",
+      "name": "Dercos Energizing Shampoo Anti Hair Fall",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional 200 ml INCI; manufacturer claim concerns breakage, not demonstrated treatment of androgenetic alopecia."
+    },
+    {
+      "id": "vichy-draft-4",
+      "brand": "Vichy",
+      "name": "Dercos Densi-Solutions Shampoo",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional 250 ml INCI; manufacturer consumer study concerns full range, not isolated shampoo."
+    },
+    {
+      "id": "vichy-draft-5",
+      "brand": "Vichy",
+      "name": "Dercos Aminexil Regain",
+      "variant": {
+        "size": 90,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-draft-6",
+      "brand": "Vichy",
+      "name": "Dercos Densi-Solutions Spray",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional 100 ml leave-on concentrate, candidate match to spray; contains fragrance."
+    },
+    {
+      "id": "vichy-draft-7",
+      "brand": "Vichy",
+      "name": "Dercos Oil Control Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Regional indexed title and package image support 200 ml identity; ingredient list not extracted."
+    },
+    {
+      "id": "vichy-draft-8",
+      "brand": "Vichy",
+      "name": "Dercos Anti-Dandruff Dry Hair Refill",
+      "variant": {
+        "size": 390,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-draft-9",
+      "brand": "Vichy",
+      "name": "Mineral 89 Hyaluronic Acid Gel",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official page lists 50 ml packaging and explicitly states alcohol and fragrance free. 89% refers to volcanic water, not HA."
+    },
+    {
+      "id": "vichy-draft-10",
+      "brand": "Vichy",
+      "name": "Normaderm Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate match to generic cleansing gel; exact size/edition requires confirmation."
+    },
+    {
+      "id": "vichy-draft-11",
+      "brand": "Vichy",
+      "name": "Sensitive Skin Antiperspirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "50 ml; no fragrance listed in INCI; contains iodopropynyl butylcarbamate."
+    },
+    {
+      "id": "vichy-draft-12",
+      "brand": "Vichy",
+      "name": "Stress Resist Roll-On",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "50 ml; 72h is manufacturer claim."
+    },
+    {
+      "id": "vichy-draft-13",
+      "brand": "Vichy",
+      "name": "Intensive Antiperspirant 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "50 ml; INCI lists fragrance despite image caption describing no fragrance; verify local label."
+    },
+    {
+      "id": "vichy-draft-14",
+      "brand": "Vichy",
+      "name": "Beauty Antiperspirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "50 ml; pearl pigments and LHA listed, no independent lightening efficacy established."
+    },
+    {
+      "id": "vichy-draft-15",
+      "brand": "Vichy",
+      "name": "Homme Antiperspirant Roll-On 72H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate Invisible Resist, not confirmed same as generic Homme record; English marketing description mentions additional aluminum salt absent from composition; do not adopt that claim."
+    },
+    {
+      "id": "vichy-draft-16",
+      "brand": "Vichy",
+      "name": "Mineral Deodorant Spray",
+      "variant": {
+        "size": 125,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "125 ml; manufacturer states no aluminum salts or ethyl alcohol; do not equate moisture absorption with sweat suppression."
+    },
+    {
+      "id": "vichy-draft-17",
+      "brand": "Vichy",
+      "name": "Normaderm Phytosolution Double Correction Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "50 ml regional INCI; Arabic page directs once daily on clean skin."
+    },
+    {
+      "id": "vichy-draft-18",
+      "brand": "Vichy",
+      "name": "Liftactiv Hyaluronic Acid Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate H.A. Epidermic Serum; generic catalog title requires exact local match. No concentration or exact vitamin C chemical form adopted."
+    },
+    {
+      "id": "vichy-draft-19",
+      "brand": "Vichy",
+      "name": "Mineral 89 Probiotic Fraction Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official UK description; Saudi formula equivalence unconfirmed."
+    },
+    {
+      "id": "vichy-draft-20",
+      "brand": "Vichy",
+      "name": "7 Day Antiperspirant Treatment Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "30 ml; seven-day protection is manufacturer claim, not a dosing schedule."
+    },
+    {
+      "id": "vichy-draft-21",
+      "brand": "Vichy",
+      "name": "48H Antiperspirant Spray",
+      "variant": {
+        "size": 125,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "125 ml; 48h is manufacturer claim."
+    },
+    {
+      "id": "vichy-draft-22",
+      "brand": "Vichy",
+      "name": "Liftactiv Specialist B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official key ingredient description; full INCI not adopted."
+    },
+    {
+      "id": "vichy-draft-23",
+      "brand": "Vichy",
+      "name": "Normaderm Oil Purifying Pore Tightening Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate official product identity; retrieved excerpt includes customer reviews rather than authoritative formula. No ingredients adopted."
+    },
+    {
+      "id": "vichy-draft-24",
+      "brand": "Vichy",
+      "name": "Liftactiv Collagen Specialist 16 Bonding Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "30 ml regional INCI includes alcohol denat.; manufacturer directions morning/night avoiding eyelids. Collagen marketing claims not independently validated."
+    },
+    {
+      "id": "cerave-draft-1",
+      "brand": "CeraVe",
+      "name": "Moisturising Lotion",
+      "variant": {
+        "size": 976,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-2",
+      "brand": "CeraVe",
+      "name": "Foaming Cleanser Gel",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "473 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+    },
+    {
+      "id": "cerave-draft-3",
+      "brand": "CeraVe",
+      "name": "Ceramide Skin Barrier Cream",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-draft-4",
+      "brand": "CeraVe",
+      "name": "Resurfacing Retinol Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-5",
+      "brand": "CeraVe",
+      "name": "Hydrating Fluid Sunscreen SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Indexed Saudi title supports SPF50 identity only; direct page inaccessible and filter INCI not retrieved."
+    },
+    {
+      "id": "cerave-draft-6",
+      "brand": "CeraVe",
+      "name": "Reparative Hand Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Therapeutic Hand Cream candidate, not confirmed identical to Reparative 50 ml; official Saudi page declares dimethicone 1%."
+    },
+    {
+      "id": "cerave-draft-7",
+      "brand": "CeraVe",
+      "name": "Day Facial Moisturizing Lotion SPF25",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cerave-draft-8",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-9",
+      "brand": "CeraVe",
+      "name": "Blemish Patches",
+      "variant": {
+        "size": 22,
+        "unit": "pieces",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Saudi INCI excerpt; 22-piece count pending package confirmation."
+    },
+    {
+      "id": "cerave-draft-10",
+      "brand": "CeraVe",
+      "name": "SA Smoothing Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-11",
+      "brand": "CeraVe",
+      "name": "Foaming Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "236 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+    },
+    {
+      "id": "cerave-draft-12",
+      "brand": "CeraVe",
+      "name": "Night Facial Moisturizing Lotion",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official Arabia INCI and labeled nighttime face/neck application; local 52 ml pack pending."
+    },
+    {
+      "id": "cerave-draft-13",
+      "brand": "CeraVe",
+      "name": "Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-14",
+      "brand": "CeraVe",
+      "name": "Moisturizing Lotion",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-15",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-16",
+      "brand": "CeraVe",
+      "name": "Oil Control Moisturizing Gel Cream",
+      "variant": {
+        "size": 52,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official 52 ml page; daily application, avoid eyes, use sunscreen in morning."
+    },
+    {
+      "id": "cerave-draft-17",
+      "brand": "CeraVe",
+      "name": "Hydrating Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-18",
+      "brand": "CeraVe",
+      "name": "Hydrating Cleanser",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-19",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 340,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+    },
+    {
+      "id": "cerave-draft-20",
+      "brand": "CeraVe",
+      "name": "Moisturizing Cream With Pump",
+      "variant": {
+        "size": 454,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-1",
+      "brand": "Avène",
+      "name": "Mineral Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Related mineral fluid is 40 ml, not 50 ml cream. No formula transferred."
+    },
+    {
+      "id": "avene-draft-2",
+      "brand": "Avène",
+      "name": "Sunscreen Spray SPF50+ for Sensitive Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official 200 ml adult spray candidate; local barcode and label not confirmed. Listed EAN in URL 3282770100617."
+    },
+    {
+      "id": "avene-draft-3",
+      "brand": "Avène",
+      "name": "Spray for Children SPF50+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official 200 ml kids spray candidate; new multi-resistant variant may differ from local listing. No ingredients transferred; age minimum not established."
+    },
+    {
+      "id": "avene-draft-4",
+      "brand": "Avène",
+      "name": "B-Protect SPF50+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official range mentions B-Protect SPF50+; exact 30 ml package and INCI not retrieved."
+    },
+    {
+      "id": "avene-draft-5",
+      "brand": "Avène",
+      "name": "Antioxidant Sunscreen Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Range evidence only; exact antioxidant cream identity not established. No formula transferred."
+    },
+    {
+      "id": "avene-draft-6",
+      "brand": "Avène",
+      "name": "Dry Touch Sunscreen Fluid SPF50+ Fragranced",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Retrieved fragrance-free and tinted fragranced variants; neither establishes exact untinted fragranced dry-touch product. No formula transferred."
+    },
+    {
+      "id": "avene-draft-7",
+      "brand": "Avène",
+      "name": "Cicalfate Repairing Protective Skin Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Legacy name without +; related modern product only, no formula transferred."
+    },
+    {
+      "id": "avene-draft-8",
+      "brand": "Avène",
+      "name": "Cicalfate+ Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate Cicalfate+ cream, local label pending."
+    },
+    {
+      "id": "avene-draft-9",
+      "brand": "Avène",
+      "name": "Cicalfate+ Absorbing Repair Spray",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Absorbing spray distinct from protective cream; selected ingredient only."
+    },
+    {
+      "id": "avene-draft-10",
+      "brand": "Avène",
+      "name": "Cleanance Soapless Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Product family evidence; exact 400 ml local packaging pending."
+    },
+    {
+      "id": "avene-draft-11",
+      "brand": "Avène",
+      "name": "Cleanance Hydra Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Kazakhstan soothing restorative cream candidate; not cleansing cream. No selected ingredients adopted from limited excerpt."
+    },
+    {
+      "id": "avene-draft-12",
+      "brand": "Avène",
+      "name": "Cleanance Anti-Blemish Concentrate",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Candidate Comedomed; 25% refers to branded extract, not purified molecule. Manufacturer page excludes oral isotretinoin in concurrent treatment claim; no clinical rule activated."
+    },
+    {
+      "id": "avene-draft-13",
+      "brand": "Avène",
+      "name": "Thermal Spring Water Face Mist",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "150 ml listed by manufacturer; local SKU pending."
+    },
+    {
+      "id": "avene-draft-14",
+      "brand": "Avène",
+      "name": "Thermal Spring Water Face Mist",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "300 ml listed by manufacturer; local SKU pending."
+    },
+    {
+      "id": "avene-draft-15",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "local_formula_and_full_INCI_pending",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Manufacturer disclosed concentrations for candidate serum; local label pending."
+    },
+    {
+      "id": "avene-draft-16",
+      "brand": "Avène",
+      "name": "XeraCalm A.D Soothing Moisturizing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": "Official UK reformulated cream differs potentially from 50 ml local listing; no formula transferred."
+    },
+    {
+      "id": "cetaphil-draft-1",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 453,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-2",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 100,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-3",
+      "brand": "Cetaphil",
+      "name": "Oily Skin Cleanser",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-4",
+      "brand": "Cetaphil",
+      "name": "Gentle Cleansing Bar",
+      "variant": {
+        "size": 127,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-5",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-6",
+      "brand": "Cetaphil",
+      "name": "Acne Prone Skin Moisturizing Lotion",
+      "variant": {
+        "size": 120,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-7",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion Normal Dry Sensitive Skin",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-8",
+      "brand": "Cetaphil",
+      "name": "Oily Skin Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-9",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-10",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion All Skin Types",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-11",
+      "brand": "Cetaphil",
+      "name": "Sun Lotion SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-12",
+      "brand": "Cetaphil",
+      "name": "Intensive Moisturizing Lotion",
+      "variant": {
+        "size": 225,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-13",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion All Skin Types",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-14",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 250,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-15",
+      "brand": "Cetaphil",
+      "name": "Lip Balm SPF50+",
+      "variant": {
+        "size": 8,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-16",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion Dry to Normal Skin",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-17",
+      "brand": "Cetaphil",
+      "name": "Light Gel Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-18",
+      "brand": "Cetaphil",
+      "name": "PRO Eczema Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-19",
+      "brand": "Cetaphil",
+      "name": "Tinted Fluid Sunscreen SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-20",
+      "brand": "Cetaphil",
+      "name": "DermaControl Facial Wash",
+      "variant": {
+        "size": 235,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-21",
+      "brand": "Cetaphil",
+      "name": "Gentle Cleanser Normal Dry Sensitive Skin",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-22",
+      "brand": "Cetaphil",
+      "name": "Ultra Gentle Fragrance Free Body Wash",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-23",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "cetaphil-draft-24",
+      "brand": "Cetaphil",
+      "name": "Daily Face Moisturizing Cream SPF30",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-1",
+      "brand": "ISISPHARMA",
+      "name": "Teen Derm K Concentrate",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "203856"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-2",
+      "brand": "ISISPHARMA",
+      "name": "Neotone Body Lotion",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-3",
+      "brand": "ISISPHARMA",
+      "name": "Teen Derm Hydra Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-4",
+      "brand": "ISISPHARMA",
+      "name": "Neotone White Sensitive Skin Intensive Balm",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-5",
+      "brand": "ISISPHARMA",
+      "name": "Urelia 10",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-6",
+      "brand": "ISISPHARMA",
+      "name": "Teen Derm Gel Sensitive Purifying Cleansing",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-7",
+      "brand": "ISISPHARMA",
+      "name": "Neotone Eye Contour",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-8",
+      "brand": "ISISPHARMA",
+      "name": "Teen Derm Exfoliating Cleansing Gel",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-9",
+      "brand": "ISISPHARMA",
+      "name": "Neotone Radiance SPF50+ Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-10",
+      "brand": "ISISPHARMA",
+      "name": "Sensitive Sunblock Lotion UV & IR Protection",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-11",
+      "brand": "ISISPHARMA",
+      "name": "Neotone Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "isis-draft-12",
+      "brand": "ISISPHARMA",
+      "name": "Neotone Gel",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-1",
+      "brand": "Oilatum",
+      "name": "Intense Moisturising Cream Eczema-Prone Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-2",
+      "brand": "Oilatum",
+      "name": "Gentle Moisturising Cream Dry Skin",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-3",
+      "brand": "Oilatum",
+      "name": "Rich Moisturising Cream Dry Skin",
+      "variant": {
+        "size": 450,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-4",
+      "brand": "Oilatum",
+      "name": "Hydrating Body Wash",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-5",
+      "brand": "Oilatum",
+      "name": "Gentle Moisturising Lotion",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-6",
+      "brand": "Oilatum",
+      "name": "Anti-Pigment Sun Defence Face Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-7",
+      "brand": "Oilatum",
+      "name": "Baby Protecting Sun Defence Spray",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-8",
+      "brand": "Oilatum",
+      "name": "Baby Soothing Bath Bubbles",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-9",
+      "brand": "Oilatum",
+      "name": "Intense Hydrating Cleanser Eczema-Prone Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-10",
+      "brand": "Oilatum",
+      "name": "Gentle Hydrating Face Cleanser",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-11",
+      "brand": "Oilatum",
+      "name": "Restoring Overnight Face Cream",
+      "variant": {
+        "size": 75,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-12",
+      "brand": "Oilatum",
+      "name": "Nourishing Face Cream",
+      "variant": {
+        "size": 75,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-13",
+      "brand": "Oilatum",
+      "name": "Caring Defence Sunscreen Face Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-14",
+      "brand": "Oilatum",
+      "name": "Sun Defence Face & Lips Cream SPF50",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-15",
+      "brand": "Oilatum",
+      "name": "Caring Sun Defence Spray",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-16",
+      "brand": "Oilatum",
+      "name": "Soothing Moisture Rich Cream For Babies",
+      "variant": {
+        "size": 200,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "oilatum-draft-17",
+      "brand": "Oilatum",
+      "name": "Intense Moisturizing Cream Very Dry Skin",
+      "variant": {
+        "size": 475,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-1",
+      "brand": "Filorga",
+      "name": "Optim Eyes Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": "213361"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-2",
+      "brand": "Filorga",
+      "name": "Time Filler Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "213370"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-3",
+      "brand": "Filorga",
+      "name": "Eye Cream All Types of Wrinkles",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-4",
+      "brand": "Filorga",
+      "name": "Oxygen Glow Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-5",
+      "brand": "Filorga",
+      "name": "UV Defence SPF50+ Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-6",
+      "brand": "Filorga",
+      "name": "Global Repair Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-7",
+      "brand": "Filorga",
+      "name": "Cleansing Foam",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-8",
+      "brand": "Filorga",
+      "name": "C-Recover Serum",
+      "variant": {
+        "size": 1,
+        "unit": "pack",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-9",
+      "brand": "Filorga",
+      "name": "NCEF Reverse Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-10",
+      "brand": "Filorga",
+      "name": "Cleansing Gel",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-11",
+      "brand": "Filorga",
+      "name": "NCEF Supreme Multi-Correction Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-12",
+      "brand": "Filorga",
+      "name": "Oxygen Glow Eye Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-13",
+      "brand": "Filorga",
+      "name": "Meso Mask",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-14",
+      "brand": "Filorga",
+      "name": "Skin Unify Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-15",
+      "brand": "Filorga",
+      "name": "Oxygen Peel Lotion",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-16",
+      "brand": "Filorga",
+      "name": "Sleep & Peel Night Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-17",
+      "brand": "Filorga",
+      "name": "NCEF-Shot Serum",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-18",
+      "brand": "Filorga",
+      "name": "Time Filler Cream-Gel",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-19",
+      "brand": "Filorga",
+      "name": "Time Filler Intensive Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-20",
+      "brand": "Filorga",
+      "name": "Optim Eye Lash & Brow",
+      "variant": {
+        "size": 13,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-draft-21",
+      "brand": "Filorga",
+      "name": "Hydra-Hyal Hydrating Plumping Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-1",
+      "brand": "Ducray",
+      "name": "Kelual DS Shampoo",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-2",
+      "brand": "Ducray",
+      "name": "Squanorm Treatment Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "202300"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-3",
+      "brand": "Ducray",
+      "name": "Squanorm Anti-Dandruff Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "237068"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-4",
+      "brand": "Ducray",
+      "name": "Anaphase+ Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "202279"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-5",
+      "brand": "Ducray",
+      "name": "Extra-Gentle Dermo-Protective Shampoo",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-6",
+      "brand": "Ducray",
+      "name": "Dexyane Anti-Scratching Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-7",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Daily Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "509746"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-8",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Treatment Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "509749"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-9",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Concentrate",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "509748"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-draft-10",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-1",
+      "brand": "Foltene",
+      "name": "Hair Ampoules for Women",
+      "variant": {
+        "size": 24,
+        "unit": "ampoules",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-2",
+      "brand": "Foltene",
+      "name": "Hair Ampoules for Men",
+      "variant": {
+        "size": 24,
+        "unit": "ampoules",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-3",
+      "brand": "Foltene",
+      "name": "Triple Action Ampoules for Men",
+      "variant": {
+        "size": 12,
+        "unit": "pieces",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-4",
+      "brand": "Foltene",
+      "name": "Triple Action Ampoules for Women",
+      "variant": {
+        "size": 12,
+        "unit": "pieces",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-5",
+      "brand": "Foltene",
+      "name": "Anti-Aging Hair Rescue Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "237886"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-6",
+      "brand": "Foltene",
+      "name": "Sebum Regulating Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-7",
+      "brand": "Foltene",
+      "name": "Energizing Shampoo for Men",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-draft-8",
+      "brand": "Foltene",
+      "name": "Conditioner for Thinning Hair Women",
+      "variant": {
+        "size": 180,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "priorin-draft-1",
+      "brand": "Priorin",
+      "name": "Priorin N Hair Restoration Vitamins",
+      "variant": {
+        "size": 90,
+        "unit": "capsules",
+        "sku": "105275"
+      },
+      "issues": [
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "priorin-draft-2",
+      "brand": "Priorin",
+      "name": "Revitalising Shampoo Normal & Dry Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "priorin-draft-3",
+      "brand": "Priorin",
+      "name": "L Liquid Spray",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "priorin-draft-4",
+      "brand": "Priorin",
+      "name": "Revitalising Shampoo Oily Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "priorin-draft-5",
+      "brand": "Priorin",
+      "name": "Priorin Extra Hair Growth Support with Biotin",
+      "variant": {
+        "size": 60,
+        "unit": "capsules",
+        "sku": "107444"
+      },
+      "issues": [
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "dex-baby-250868",
+      "brand": "Dexpanthenol",
+      "name": "Baby Ointment for Diaper Rash",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "250868"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "dex-baby-250869",
+      "brand": "Dexpanthenol",
+      "name": "Baby Ointment for Diaper Rash",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "250869"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-17",
+      "brand": "Avène",
+      "name": "Hydrance Optimale Light Hydrating Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": "200357"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-18",
+      "brand": "Avène",
+      "name": "Hydrance Optimale Rich Hydrating Cream SPF20",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-19",
+      "brand": "Avène",
+      "name": "Cold Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-20",
+      "brand": "Avène",
+      "name": "Concentrated Hand Cream with Cold Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-21",
+      "brand": "Avène",
+      "name": "Cold Cream Lip Balm Stick",
+      "variant": {
+        "size": 4,
+        "unit": "g",
+        "sku": "200356"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-22",
+      "brand": "Avène",
+      "name": "Cicalfate+ Anti Scar Gel",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-23",
+      "brand": "Avène",
+      "name": "XeraCalm A.D Lipid-Replenishing Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-24",
+      "brand": "Avène",
+      "name": "Lipid-Replenishing Cleansing Oil",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-25",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Eye Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-26",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "243545"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-27",
+      "brand": "Avène",
+      "name": "Cleanance AHA Exfoliating Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "511259"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-28",
+      "brand": "Avène",
+      "name": "Cleanance Micellar Water",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-29",
+      "brand": "Avène",
+      "name": "Cleanance Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-30",
+      "brand": "Avène",
+      "name": "Comfort Cream SPF50+ for Dry Sensitive Skin",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-31",
+      "brand": "Avène",
+      "name": "Tinted Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-32",
+      "brand": "Avène",
+      "name": "Water Resistant Sunscreen Lotion SPF50+",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-33",
+      "brand": "Avène",
+      "name": "Micellar Water Makeup Remover",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-34",
+      "brand": "Avène",
+      "name": "Micellar Water Makeup Remover",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-35",
+      "brand": "Avène",
+      "name": "Dry Touch Sunscreen Fluid SPF50+ Fragrance-Free",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-36",
+      "brand": "Avène",
+      "name": "XeraCalm Moisturizing Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "511261"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-37",
+      "brand": "Avène",
+      "name": "A-Oxitive Antioxidant Defense Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "241177"
+      },
+      "issues": [
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-38",
+      "brand": "Avène",
+      "name": "A-Oxitive Peeling Night Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-39",
+      "brand": "Avène",
+      "name": "Trixera Nutrition Nutri-Fluid Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-40",
+      "brand": "Avène",
+      "name": "Nutri Fluide Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "avene-draft-41",
+      "brand": "Avène",
+      "name": "XeraCalm Moisturizing Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "arola-draft-moisturising-100",
+      "brand": "Arola",
+      "name": "Moisturising Cream All Skin Types",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending",
+        "own_brand_packaging_logo_verification_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-1",
+      "brand": "Eucerin",
+      "name": "pH5 Body Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-2",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Soothing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-3",
+      "brand": "Eucerin",
+      "name": "Urea 5% Shower Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-4",
+      "brand": "Eucerin",
+      "name": "Hyaluron-Filler Moisture Booster",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-5",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Post Acne Marks Serum",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-6",
+      "brand": "Eucerin",
+      "name": "pH5 Shower Oil",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-7",
+      "brand": "Eucerin",
+      "name": "Sun Oil Control Serum SPF50+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-8",
+      "brand": "Eucerin",
+      "name": "Hydro Protect Fluid SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-9",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Triple Effect Cleanser",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-10",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Exfoliating Scrub",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-11",
+      "brand": "Eucerin",
+      "name": "Anti-Transpirant Roll-On 48H",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-12",
+      "brand": "Eucerin",
+      "name": "Daily Hydration Lotion",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-13",
+      "brand": "Eucerin",
+      "name": "Skin Calming Lotion",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-14",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Body Lotion",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-15",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Hand Cream SPF30",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-16",
+      "brand": "Eucerin",
+      "name": "UreaRepair Plus Foot Cream 10%",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-17",
+      "brand": "Eucerin",
+      "name": "Sun Cream SPF50+ Sensitive Skin",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-18",
+      "brand": "Eucerin",
+      "name": "DermoPurifyer Cleansing Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-19",
+      "brand": "Eucerin",
+      "name": "Even Pigment Perfector Night Care",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-20",
+      "brand": "Eucerin",
+      "name": "Advanced Repair Hand Cream",
+      "variant": {
+        "size": 78,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-21",
+      "brand": "Eucerin",
+      "name": "Baby Lotion Fragrance Free",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "euc-exp-20261215-22",
+      "brand": "Eucerin",
+      "name": "Q10 Pro-Retinol Night Cream",
+      "variant": {
+        "size": 48,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "lrp-exp-20261215-23",
+      "brand": "La Roche-Posay",
+      "name": "Pure Vitamin C12 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "lrp-exp-20261215-24",
+      "brand": "La Roche-Posay",
+      "name": "Lipikar Lait Urea 5+",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    }
+  ]
+}
