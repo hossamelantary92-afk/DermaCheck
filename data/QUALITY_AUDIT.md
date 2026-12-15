@@ -189,3 +189,6 @@ Seven remaining records assessed. Body wash 500 ml historical sold out; two cart
 
 ## ISISPHARMA retail pass — 2026-12-15
 15 records reviewed from indexed Al-Dawaa evidence; seven new exact SKU matches, six historical pre-discount prices, one sold-out signal (Glyco A 10% superficial peel), other listings or quantity controls. Brand page snapshots three weeks old, no live stock. No new products or clinical changes. Six remaining records pending. No recommendations enabled.
+
+## ISISPHARMA final preliminary retailer pass — 2026-12-15
+Six remaining records assessed from direct indexed Al-Dawaa product pages, five newly matched SKUs and one reconfirmation. Two cart signals from last-week indexed offers, three listing-only, one historical sold-out signal for Secalia Ultra Milk 200 ml from two-month-old snapshot. Historical original prices Hydra 117.30 and Sensitive Gel 143.75 from last-week offers supersede older snapshots 112.70 and 140.30; Eye Contour 189.75 from month-old product page. No live stock or clinical eligibility verified. 21/21 preliminary review.

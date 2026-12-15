@@ -4708,17 +4708,22 @@
       "variant": {
         "size": 40,
         "unit": "ml",
-        "sku": null
+        "sku": "227145"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "regular_price_not_currently_verified"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/weekend-offers/all-offers/c/5508000",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-draft-4",
@@ -4775,17 +4780,22 @@
       "variant": {
         "size": 250,
         "unit": "ml",
-        "sku": null
+        "sku": "232451"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "regular_price_not_currently_verified"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=7",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-draft-7",
@@ -4794,17 +4804,22 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "230157"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "regular_price_not_currently_verified"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/230157/manifest.webmanifest",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-draft-8",
@@ -4863,17 +4878,22 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "230153"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/230153/isis-sunblock-lotion-sensitive-protection-fights-against-ir-induced",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-draft-11",
@@ -8428,7 +8448,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/230159/isis-secalia-ultra-emolient-milk-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "isis-exp-20261215-9",
@@ -8437,17 +8464,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "203853"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/203853/isis-secalia-aha-exfoliating-emollient-milk-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "ducray-exp-20261215-1",

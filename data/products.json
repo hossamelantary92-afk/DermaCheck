@@ -12017,18 +12017,18 @@
       "variant": {
         "size": 40,
         "unit": "ml",
-        "sku": null
+        "sku": "227145"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 117.3,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/weekend-offers/eucerin-and-isis-offeres/c/5508371",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/en/p/227145/isis-teen-derm-hydra-cream-40-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical original price from https://www.al-dawaa.com/en/weekend-offers/all-offers/c/5508000",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12041,7 +12041,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/weekend-offers/all-offers/c/5508000",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-4",
@@ -12139,18 +12150,18 @@
       "variant": {
         "size": 250,
         "unit": "ml",
-        "sku": null
+        "sku": "232451"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 143.75,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=7",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/en/p/232451/isis-teen-derm-gel-sensitive-purifying-cleansing-250-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical original price from https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=7",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12163,7 +12174,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=7",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-7",
@@ -12172,18 +12194,18 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "230157"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 189.75,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=7",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/en/p/230157/manifest.webmanifest",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical original price from https://www.al-dawaa.com/en/p/230157/manifest.webmanifest",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12196,7 +12218,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/230157/manifest.webmanifest",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-8",
@@ -12293,7 +12326,7 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "230153"
       },
       "categories": [
         "skin"
@@ -12303,7 +12336,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/c/5502?page=382",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/230153/isis-sunblock-lotion-sensitive-protection-fights-against-ir-induced",
         "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12317,7 +12350,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/230153/isis-sunblock-lotion-sensitive-protection-fights-against-ir-induced",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "isis-draft-11",
@@ -19263,7 +19306,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/230159/isis-secalia-ultra-emolient-milk-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -19273,7 +19323,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "203853"
       },
       "categories": [
         "body"
@@ -19283,7 +19333,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-concerns/eczema-and-dryness/c/200110?page=5",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/203853/isis-secalia-aha-exfoliating-emollient-milk-200-ml",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to three months old. Live inventory and local formula unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -19303,7 +19353,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/203853/isis-secalia-aha-exfoliating-emollient-milk-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
