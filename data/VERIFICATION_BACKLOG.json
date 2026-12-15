@@ -726,7 +726,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Non-perfumed candidate; EAN 3337875546430; formula B205664/1; match local variant before use."
+      "formulationNote": "Non-perfumed candidate; EAN 3337875546430; formula B205664/1; match local variant before use.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-3",
@@ -764,7 +771,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Oil-control moisturiser; manufacturer directs use after cleansing morning and/or evening."
+      "formulationNote": "Oil-control moisturiser; manufacturer directs use after cleansing morning and/or evening.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-5",
@@ -847,7 +861,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Alcohol denat.; fragrance; manufacturer EAN 3337875797641, formula N286436/1. Catalog name does not establish UVMune version."
+      "formulationNote": "Alcohol denat.; fragrance; manufacturer EAN 3337875797641, formula N286436/1. Catalog name does not establish UVMune version.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/239322/manifest.webmanifest",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-9",
@@ -856,17 +877,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "204531"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Fragrance-free candidate SPF50+/UVA-PF35, EAN 3337875588560, formula C210021/1; separate from UVMune hydrating cream. Reapply after sweating or towelling, avoid excessive sun exposure."
+      "formulationNote": "Fragrance-free candidate SPF50+/UVA-PF35, EAN 3337875588560, formula C210021/1; separate from UVMune hydrating cream. Reapply after sweating or towelling, avoid excessive sun exposure.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/sunscreen/c/200201?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-10",
@@ -1040,7 +1066,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Alcohol denat.; non-perfumed candidate; generic catalog name requires exact variant match."
+      "formulationNote": "Alcohol denat.; non-perfumed candidate; generic catalog name requires exact variant match.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-18",
@@ -1057,7 +1090,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer states fragrance and alcohol free; adult sensitive skin moisturiser, face/eye contour/neck morning and evening."
+      "formulationNote": "Manufacturer states fragrance and alcohol free; adult sensitive skin moisturiser, face/eye contour/neck morning and evening.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=98",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-19",
@@ -1076,7 +1116,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Fragrance; official candidate is SPF50, catalog says SPF50+; exact identity unresolved."
+      "formulationNote": "Fragrance; official candidate is SPF50, catalog says SPF50+; exact identity unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-20",
@@ -1145,7 +1192,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "B5+ version only; do not extrapolate to original B5."
+      "formulationNote": "B5+ version only; do not extrapolate to original B5.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/promotions/top-deals/c/monthly-campaigns?page=18",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-23",
@@ -1164,7 +1218,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Original B5 version only; package match pending."
+      "formulationNote": "Original B5 version only; package match pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-24",
@@ -1851,7 +1912,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer describes supportive moisturising care for oily skin dried by acne treatment; use morning and evening after cleansing. EAN 3337875777797 for 40 ml."
+      "formulationNote": "Manufacturer describes supportive moisturising care for oily skin dried by acne treatment; use morning and evening after cleansing. EAN 3337875777797 for 40 ml.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/moisturizers/c/2007?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-32",
@@ -1896,7 +1964,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer directs application to face after cleansing morning and/or evening. Regional Duo+M only; not US benzoyl peroxide variant."
+      "formulationNote": "Manufacturer directs application to face after cleansing morning and/or evening. Regional Duo+M only; not US benzoyl peroxide variant.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-draft-1",
@@ -6138,7 +6213,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/magazine-offers/beauty-care/c/5507001?page=14",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-exp-20261215-24",

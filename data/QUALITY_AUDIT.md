@@ -138,3 +138,6 @@ Reviewed remaining ten own-brand records and six LRP records using indexed retai
 
 ## LRP availability follow-up — 2026-12-15
 Six additional historical cart signals (Cicaplast Lips, Lipikar Baume 200/400, Syndet 200/400, Lait Urea 400); Urea 200 historical sold-out. Seven exact SKUs reconciled including Mela B3 serum whose newer cart evidence is retained. Pigmentclar serum and cleanser sold-out snapshots concern unregistered products and cannot establish eye cream or whole-line status. No live stock confirmed; no recommendations enabled. User offers final confirmation; review list grouped by brand and known product name, exact pack.
+
+## LRP indexed availability pass — 2026-12-15
+12 further existing records reviewed: six explicit cart signals, one quantity control, one sold-out (Toleriane Ultra Fluid), four listing-only. Hydrating sunscreen SKU 204531 reconciled from exact retailer page. Age Correct tinted SKU 238598 not assigned to ambiguous Age Correct record; variant match pending. Direct page retrieval failed for several URLs; indexed snippets only, no live stock claim. No whole line declared unavailable.
