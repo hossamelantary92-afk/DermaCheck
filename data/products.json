@@ -3860,7 +3860,15 @@
         "note": "Official range description only; exact formula not retrieved."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -3979,7 +3987,15 @@
         "note": "Official range confirms Gel moussant actif identity only."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=3",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -13237,7 +13253,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-2",
@@ -13270,7 +13296,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-3",
@@ -13303,7 +13339,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-4",
@@ -13336,7 +13382,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-5",
@@ -13369,7 +13425,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-6",
@@ -13402,7 +13468,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-7",
@@ -13411,7 +13487,7 @@
       "variant": {
         "size": 150,
         "unit": "ml",
-        "sku": null
+        "sku": "220608"
       },
       "categories": [
         "skin"
@@ -13421,7 +13497,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/220608/filorga-foam-cleanser-purifies-the-pores-150-ml",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -13435,7 +13511,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/220608/filorga-foam-cleanser-purifies-the-pores-150-ml",
+          "snapshotAge": "2 months",
+          "signal": "add_to_cart",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-8",
@@ -13468,7 +13554,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-9",
@@ -13501,7 +13597,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-10",
@@ -13534,7 +13640,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-11",
@@ -13567,7 +13683,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-12",
@@ -13576,7 +13702,7 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "243749"
       },
       "categories": [
         "skin"
@@ -13586,7 +13712,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/243749/filorga-oxygen-glow-eyes-contour-cream-15-ml/",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -13600,7 +13726,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/243749/filorga-oxygen-glow-eyes-contour-cream-15-ml/",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-13",
@@ -13633,7 +13769,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-14",
@@ -13666,7 +13812,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-15",
@@ -13699,7 +13855,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-16",
@@ -13732,7 +13898,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-17",
