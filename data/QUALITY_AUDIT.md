@@ -1,0 +1,32 @@
+# Product Quality Audit — 2026-12-15
+User decision: pause alternative-brand extraction; prioritize verification and enrichment of own and primary brands.
+## Baseline (repository inspection)
+261 draft records, 15 brands. 21 SKU fields populated, 13 direct product URLs, 129 candidate prices, zero verified price dates, zero ingredient records, 259 unknown availability and 2 reported out of stock. Zero recommendation-ready.
+| Brand | Records | SKU populated | Price candidates | Verified price dates | Direct URLs | Ingredients | Ready |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Arola | 21 | 5 | 1 | 0 | 0 | 0 | 0 |
+| Dexpanthenol | 6 | 1 | 3 | 0 | 0 | 0 | 0 |
+| La Roche-Posay | 33 | 1 | 16 | 0 | 1 | 0 | 0 |
+| Bioderma | 27 | 0 | 16 | 0 | 0 | 0 | 0 |
+| Eucerin | 17 | 1 | 0 | 0 | 1 | 0 | 0 |
+| Vichy | 24 | 1 | 16 | 0 | 1 | 0 | 0 |
+| CeraVe | 20 | 0 | 16 | 0 | 0 | 0 | 0 |
+| Avène | 16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Cetaphil | 24 | 0 | 18 | 0 | 0 | 0 | 0 |
+| ISISPHARMA | 12 | 1 | 1 | 0 | 1 | 0 | 0 |
+| Oilatum | 17 | 0 | 15 | 0 | 0 | 0 | 0 |
+| Filorga | 21 | 2 | 16 | 0 | 2 | 0 | 0 |
+| Ducray | 10 | 6 | 6 | 0 | 6 | 0 | 0 |
+| Foltene | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| Priorin | 5 | 2 | 5 | 0 | 0 | 0 | 0 |
+## Workflow
+1. Reconcile commercial identity against exact Al-Dawaa listing and package: SKU, name, variant, size/unit; deduplicate only when exact identity established. Capture source and date for each field.
+2. Confirm regular pre-discount price; historical values remain candidates. Verify availability scope/date; if unavailable or inaccessible, retain unknown and do not recommend.
+3. Verify formulation against regional manufacturer label or packaging, including actives and disclosed concentrations; undisclosed values stay null.
+4. Review indications, use, precautions, contraindications, interaction and evidence; distinguish ingredient/class evidence from product-specific evidence.
+5. Clinical eligibility and matching rules reviewed and tested separately. Keep recommendations disabled until approved safety gates met.
+6. Track per-brand unresolved issues, verified fields, discrepancies, and review dates. Do not claim full catalog completeness without evidence.
+## Order
+Arola, Dexpanthenol, then primary brands in approved order. Alternative extraction paused until user approves resumption. No UI changes.
+## Known issues
+All historical prices require current confirmation. Arola Moisturising Cream / Sebium Hydra ambiguous identity; Filorga eye cream possible overlap; CeraVe 454 g cream variants possible overlap; Squanorm separate SKUs require variant reconciliation. These are review flags, not confirmed duplicates.

@@ -6,8 +6,8 @@ Fast. Evidence-Based. Practical. — مساعد صيدلاني سريع وعمل
 Scope: Skin, Hair, Body, Sweat & Odor; supplements integrated when scientifically justified. Static PWA, no customer health data persistence, accounts, analytics or AI API.
 
 ## Baseline
-- UI prototype V0.6.1; catalog V0.7.5.
-- 43 approved brands, 148 provisional product/size listings from 7 brands, 68 candidate regular prices, zero recommendation-ready products.
+- UI prototype V0.6.1; catalog V0.7.10.
+- 43 approved brands, 261 provisional product/size listings from 15 own/primary brands, 129 candidate regular prices, zero recommendation-ready products.
 - Brand policy in data/brands.json; catalog in data/products.json. Stock is not live; incomplete extraction and historical prices require verification.
 - GitHub Pages is the primary test host while Vercel deployment is limited.
 
@@ -38,7 +38,7 @@ Scope: Skin, Hair, Body, Sweat & Odor; supplements integrated when scientificall
 - [ ] Own brands Arola and Dexpanthenol; packaging logo rule requires actual packaging verification (not website watermark). Use approved brand list; no expansion without user approval. Products can belong to multiple sections.
 
 ## 4. Product data and maintenance
-- [ ] Continue CeraVe backlog and Avène next; then remaining approved primary brands, then alternatives; reconcile earlier partial catalogs and exact SKUs.
+- [ ] Pause alternative-brand extraction. Audit and enrich all own/primary listings first, starting with Arola and Dexpanthenol; reconcile earlier partial catalogs and exact SKUs. See [Product Quality Audit](data/QUALITY_AUDIT.md). Resume alternative extraction only after user approval.
 - [ ] Al-Dawaa is commercial source, manufacturer/clinical references for scientific enrichment. No scraping bypass or unlicensed copying of images.
 - [ ] Record original pre-discount SAR price only, with source and verification date. Leave unknown blank; historical candidates clearly flagged, not presented as current.
 - [ ] Record stock check date and scope; verify current availability before sales, link to retailer ("عرض على الدواء"). Offline data cannot claim live inventory.
@@ -60,7 +60,7 @@ AI chatbot, photo diagnosis, patient accounts or stored health data, unrelated s
 
 ## Delivery sequence
 1. Catalog foundation and brand policy (done; extraction partial).
-2. Product extraction and reconciliation (in progress).
+2. Own/primary product verification and enrichment (priority now); alternative extraction paused.
 3. For each course topic: evidence review → adaptive questions → safety rules → routine → product matching → sales cards → tests. Implement in validated increments.
 4. Integrate existing-products, budget, rationale, avoid and follow-up features into results.
 5. Regression, independent review, personal testing, then approved pilot.
