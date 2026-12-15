@@ -6545,7 +6545,30 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/skincare/face-serums/dryness/mineral-89-booster"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Vichy volcanic water",
+            "percent": 89
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official page lists 50 ml packaging and explicitly states alcohol and fragrance free. 89% refers to volcanic water, not HA."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-10",
@@ -6578,7 +6601,34 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/skincare/face-cleansers-and-toners/acne/normaderm-intensive-purifying-cleanser"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Zinc gluconate",
+            "percent": null
+          },
+          {
+            "name": "Bifida ferment lysate",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate match to generic cleansing gel; exact size/edition requires confirmation."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-11",
@@ -6809,7 +6859,42 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/skincare/creams-and-face-moisturizers/acne/normaderm-phytosolution-double-correction"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Bifida ferment lysate",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "50 ml regional INCI; Arabic page directs once daily on clean skin."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-18",
@@ -6842,7 +6927,30 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/skincare/face-serums/ageing-signs/liftactiv-h-a-epidermic-serum"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Vitamin C (manufacturer key ingredient description)",
+            "percent": null
+          }
+        ],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate H.A. Epidermic Serum; generic catalog title requires exact local match. No concentration or exact vitamin C chemical form adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-19",
@@ -6875,7 +6983,30 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy.co.uk/all-products/skincare/face-serums/dryness/mineral-89-probiotic-fractions-concentrate"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": 4
+          },
+          {
+            "name": "Probiotic fractions",
+            "percent": null
+          }
+        ],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official UK description; Saudi formula equivalence unconfirmed."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-20",
@@ -6974,7 +7105,30 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/skincare/face-serums/ageing-signs/liftactiv-dark-spots-serum"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Glycolic acid",
+            "percent": null
+          }
+        ],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official key ingredient description; full INCI not adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-23",
@@ -7007,7 +7161,21 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy.co.uk/all-products/skincare/face-cleansers-and-toners/blemishes/normaderm-purifying-astringent-toning-lotion"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Candidate official product identity; retrieved excerpt includes customer reviews rather than authoritative formula. No ingredients adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "vichy-draft-24",
@@ -7040,7 +7208,58 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/skincare/face-serums/ageing-signs/liftactiv-collagen-specialist-16-bonding-serum"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Rhamnose",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Grifola frondosa fruiting body extract",
+            "percent": null
+          },
+          {
+            "name": "Palmitoyl tetrapeptide-7",
+            "percent": null
+          },
+          {
+            "name": "Palmitoyl tripeptide-1",
+            "percent": null
+          },
+          {
+            "name": "SH-polypeptide-69",
+            "percent": null
+          },
+          {
+            "name": "Adenosine",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Hydroxyethylpiperazine ethane sulfonic acid",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "30 ml regional INCI includes alcohol denat.; manufacturer directions morning/night avoiding eyelids. Collagen marketing claims not independently validated."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-1",

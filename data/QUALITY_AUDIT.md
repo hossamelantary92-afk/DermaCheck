@@ -78,3 +78,6 @@ Remaining eight records reviewed against retrieved official UAE pages. Six conta
 
 ## Vichy pass 1 — 2026-12-15
 Eight Dercos records reviewed; five with selected official regional ingredients, one identity only, two exact variants unresolved (Aminexil Regain 90 ml, Dry Hair refill 390 ml). Regional Energising, Densi shampoo and concentrate INCI directly inspected. Concentrations unknown unless disclosed; no local label confirmation or clinical eligibility. No recommendations enabled.
+
+## Vichy pass 2 — 2026-12-15
+Eight skincare records linked to official regional or UK product pages; seven with selected ingredient evidence, one identity-only toner (retrieved excerpt insufficient for formula). Manufacturer explicitly states 89% volcanic water in Daily Booster and UK 4% niacinamide in Probiotic Fractions. UK formula equivalence and generic local catalog identity pending. No prices or availability changed. Clinical eligibility remains disabled.
