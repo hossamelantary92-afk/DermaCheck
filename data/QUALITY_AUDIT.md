@@ -171,3 +171,6 @@ Ten previously pending records reviewed and Atoderm Intensive Baume 200 ml refre
 
 ## CeraVe remaining retail evidence — 2026-12-15
 Nine more records reviewed; four exact retailer IDs matched, three historical cart signals and six listing-only signals. Pump cream 454 g has separate SKU 245658; generic barrier cream 454 g and moisturizing cream 50 ml remain unresolved. No price, live stock or clinical eligibility changes. 27 of 29 CeraVe records reviewed preliminarily.
+
+## Cetaphil initial retail review — 2026-12-15
+22 existing records assessed from indexed retailer pages; seven exact SKU identities reconciled, four Baby listings have quantity controls. Cream 453 g explicit historical Was price 141.45 SAR recorded. Lip balm retailer title 8 g conflicts with recorded 8 ml; no unit reconciliation without label. Remaining seven records pending exact identity/evidence. No live stock or clinical eligibility verified.

@@ -10740,7 +10740,7 @@
       "variant": {
         "size": 453,
         "unit": "g",
-        "sku": null
+        "sku": "100436"
       },
       "categories": [
         "skin",
@@ -10751,8 +10751,8 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
-        "productUrl": null,
-        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "productUrl": "https://www.al-dawaa.com/en/p/100436/cetaphil-moisturizing-cream-face--body-453-gm",
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified; explicit historical Was price from https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -10765,7 +10765,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-2",
@@ -10774,7 +10785,7 @@
       "variant": {
         "size": 100,
         "unit": "g",
-        "sku": null
+        "sku": "100434"
       },
       "categories": [
         "skin",
@@ -10785,7 +10796,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/Category/Skin-Care/Moisturizers/Cream-%26-Lotion/Cetaphil%2C-Moisturising-Cream%2C-For-Face-%26-Body---100-Gm/p/100434",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -10799,7 +10810,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-3",
@@ -10832,7 +10853,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/body-wash/c/200402",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-4",
@@ -10866,7 +10897,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-5",
@@ -10900,7 +10941,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-6",
@@ -10933,7 +10984,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-7",
@@ -10967,7 +11028,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil/c/990466",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-8",
@@ -11000,7 +11071,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/body-wash/c/200402",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-9",
@@ -11009,7 +11090,7 @@
       "variant": {
         "size": 118,
         "unit": "ml",
-        "sku": null
+        "sku": "103075"
       },
       "categories": [
         "skin",
@@ -11020,7 +11101,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/103075/cetaphil-gentle-skin-cleanser-face-body-118-ml",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11034,7 +11115,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-10",
@@ -11068,7 +11159,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-11",
@@ -11169,7 +11270,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-14",
@@ -11178,7 +11289,7 @@
       "variant": {
         "size": 250,
         "unit": "g",
-        "sku": null
+        "sku": "227709"
       },
       "categories": [
         "skin",
@@ -11189,7 +11300,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/227709/cetaphil-moisturizing-cream-face-%26-body-250-gm/",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11203,7 +11314,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501199",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-15",
@@ -11270,7 +11391,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/cetaphil/c/cetaphil-products",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-17",
@@ -11279,7 +11410,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "102958"
       },
       "categories": [
         "skin"
@@ -11289,7 +11420,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/102958/cetaphil-light-gel-high-sun-protection-spf-50-50-ml",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11303,7 +11434,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/sunscreen/c/200201?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-18",
@@ -11337,7 +11478,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil/c/990466",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-19",
@@ -11370,7 +11521,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501084?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-20",
@@ -11412,7 +11573,7 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "256455"
       },
       "categories": [
         "skin",
@@ -11423,7 +11584,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466?currentPage=1",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/256455/cetaphil-gentle-cleanser-normal-dry-sensitive-skin",
         "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -11437,7 +11598,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/256455/cetaphil-gentle-cleanser-normal-dry-sensitive-skin",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "cetaphil-draft-22",
@@ -18054,7 +18225,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18094,7 +18272,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18104,7 +18289,7 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "230205"
       },
       "categories": [
         "body"
@@ -18114,7 +18299,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/230205/cetaphil-baby-face-body-lotion-with-calendula-400-ml",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -18134,7 +18319,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18174,7 +18366,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cetaphil-baby/c/990467",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18214,7 +18413,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/cetaphil-products/c/5501084?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
