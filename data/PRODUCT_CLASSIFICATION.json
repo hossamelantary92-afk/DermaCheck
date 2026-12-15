@@ -1,0 +1,4274 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-15",
+  "status": "provisional_nonclinical",
+  "description": "Name-based navigation classification only. No clinical indication, use frequency, sequencing, suitability or recommendation inferred. Existing sections preserved; one product ID per entry. Review exact product labels before scientific matching.",
+  "items": [
+    {
+      "productId": "draft-001",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-002",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-003",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-004",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-005",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-006",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-007",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-008",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-009",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-010",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-011",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-012",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-013",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-014",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-015",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-016",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-017",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-018",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-019",
+      "sections": [
+        "body"
+      ],
+      "productType": "intimate_cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-020",
+      "sections": [
+        "body"
+      ],
+      "productType": "intimate_cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-021",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-022",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-023",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-024",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-025",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-026",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "draft-027",
+      "sections": [
+        "body"
+      ],
+      "productType": "nipple_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-6",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lip_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "review_required",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-13",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-14",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "patch",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-20",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-21",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-22",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-23",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-24",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-25",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-26",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-27",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-28",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-29",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-30",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-1",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "toner",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-10",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-12",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-13",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-15",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-17",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-19",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-20",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-21",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-22",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-23",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-24",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-25",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-26",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-draft-27",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-31",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-32",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-draft-33",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-4",
+      "sections": [
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-5",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-7",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-11",
+      "sections": [
+        "body"
+      ],
+      "productType": "hand_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-14",
+      "sections": [
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-15",
+      "sections": [
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "toner",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-draft-17",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-1",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-2",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-3",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-4",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-5",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-6",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-7",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-8",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "review_required",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-11",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-12",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "sweat_odor_unspecified",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-13",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-14",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-15",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-16",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "deodorant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-20",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-21",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-22",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-23",
+      "sections": [
+        "skin"
+      ],
+      "productType": "toner",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-draft-24",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-1",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-3",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-6",
+      "sections": [
+        "body"
+      ],
+      "productType": "hand_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-8",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "patch",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-10",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-13",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-14",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-15",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-18",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-19",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-draft-20",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-7",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-8",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-9",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-10",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "mist",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "mist",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-16",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-1",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-2",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-4",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-5",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-7",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-9",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-10",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-12",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-13",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-14",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lip_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-16",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-18",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-20",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-21",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-22",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-23",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-draft-24",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-2",
+      "sections": [
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-4",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-5",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-1",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-2",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-3",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-4",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-5",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-8",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-9",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-16",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "oilatum-draft-17",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-12",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "mask",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-20",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lash_brow_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-draft-21",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-1",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-2",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-3",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-4",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-5",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-6",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-7",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-8",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-9",
+      "sections": [
+        "hair",
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-draft-10",
+      "sections": [
+        "hair",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-1",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-2",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-3",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-4",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-5",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-6",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-7",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-draft-8",
+      "sections": [
+        "hair"
+      ],
+      "productType": "hair_conditioning",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "priorin-draft-1",
+      "sections": [
+        "hair",
+        "supplements"
+      ],
+      "productType": "supplement",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "priorin-draft-2",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "priorin-draft-3",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "priorin-draft-4",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "priorin-draft-5",
+      "sections": [
+        "hair",
+        "supplements"
+      ],
+      "productType": "supplement",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "dex-baby-250868",
+      "sections": [
+        "body"
+      ],
+      "productType": "diaper_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "dex-baby-250869",
+      "sections": [
+        "body"
+      ],
+      "productType": "diaper_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-19",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-20",
+      "sections": [
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-21",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lip_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-22",
+      "sections": [
+        "skin"
+      ],
+      "productType": "scar_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-23",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-24",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-25",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-26",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-27",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-28",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-29",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-30",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-31",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-32",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-33",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-34",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-35",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-36",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-37",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-38",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-39",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-40",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "avene-draft-41",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "arola-draft-moisturising-100",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-1",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-3",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-6",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-11",
+      "sections": [
+        "sweat"
+      ],
+      "productType": "antiperspirant",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-12",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-13",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-14",
+      "sections": [
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-15",
+      "sections": [
+        "body"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-16",
+      "sections": [
+        "body"
+      ],
+      "productType": "foot_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-20",
+      "sections": [
+        "body"
+      ],
+      "productType": "hand_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-21",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "euc-exp-20261215-22",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-exp-20261215-23",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-exp-20261215-24",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-7",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lip_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-12",
+      "sections": [
+        "body"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "bio-exp-20261215-17",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-exp-20261215-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-exp-20261215-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-exp-20261215-20",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "vichy-exp-20261215-21",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-1",
+      "sections": [
+        "skin"
+      ],
+      "productType": "eye_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-4",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-5",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-7",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-8",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cerave-exp-20261215-9",
+      "sections": [
+        "body"
+      ],
+      "productType": "foot_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-exp-20261215-10",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-exp-20261215-11",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-exp-20261215-12",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-exp-20261215-13",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "cetaphil-exp-20261215-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-1",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-2",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-4",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-6",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-7",
+      "sections": [
+        "body"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-8",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "isis-exp-20261215-9",
+      "sections": [
+        "body"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-1",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-2",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-3",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-4",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-5",
+      "sections": [
+        "skin"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-6",
+      "sections": [
+        "hair"
+      ],
+      "productType": "scalp_hair_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-7",
+      "sections": [
+        "hair"
+      ],
+      "productType": "hair_conditioning",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-8",
+      "sections": [
+        "body"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-9",
+      "sections": [
+        "skin"
+      ],
+      "productType": "lip_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-10",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-11",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-12",
+      "sections": [
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "ducray-exp-20261215-13",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-14",
+      "sections": [
+        "skin"
+      ],
+      "productType": "moisturizer",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-15",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-16",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-17",
+      "sections": [
+        "skin"
+      ],
+      "productType": "mask",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-18",
+      "sections": [
+        "skin"
+      ],
+      "productType": "barrier_repair_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "filorga-exp-20261215-19",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "foltene-exp-20261215-20",
+      "sections": [
+        "hair"
+      ],
+      "productType": "lash_brow_care",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "lrp-exp-20261215-tinted-age-correct",
+      "sections": [
+        "skin"
+      ],
+      "productType": "sun_protection",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "coverage-20261215-231483",
+      "sections": [
+        "skin"
+      ],
+      "productType": "exfoliation",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "coverage-20261215-243747",
+      "sections": [
+        "skin"
+      ],
+      "productType": "targeted_leave_on",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "coverage-20261215-238872",
+      "sections": [
+        "skin",
+        "body"
+      ],
+      "productType": "cleanser",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    },
+    {
+      "productId": "coverage-20261215-222693",
+      "sections": [
+        "hair"
+      ],
+      "productType": "shampoo",
+      "basis": "catalog_name_and_existing_sections",
+      "status": "provisional",
+      "routineRole": null,
+      "clinicalMatchingApproved": false
+    }
+  ]
+}
