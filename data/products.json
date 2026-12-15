@@ -10375,7 +10375,7 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "241176"
       },
       "categories": [
         "skin",
@@ -10386,7 +10386,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/241176/avene-cicalfate-absorbing-repair-spray-100-ml",
         "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -10417,7 +10417,15 @@
         "note": "Absorbing spray distinct from protective cream; selected ingredient only."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=46",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10592,7 +10600,15 @@
         "note": "Candidate Comedomed; 25% refers to branded extract, not purified molecule. Manufacturer page excludes oral isotretinoin in concurrent treatment claim; no clinical rule activated."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502372?currentPage=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10702,7 +10718,15 @@
         "note": "300 ml listed by manufacturer; local SKU pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -14478,7 +14502,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14528,7 +14559,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/moisturizers/cream-and-lotion/c/200701?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -14568,7 +14606,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14711,7 +14756,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=7",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14745,7 +14797,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "220623"
       },
       "categories": [
         "body"
@@ -14755,7 +14807,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/220623/avene-xeracalm-a.d-lipid-replenishing-cream-200-ml/",
         "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; explicit pre-discount price in snapshot. No live stock verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14775,7 +14827,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=16",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -14825,7 +14884,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15343,7 +15409,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15547,7 +15620,7 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
         "productUrl": "https://www.al-dawaa.com/en/p/241177/avene-a-oxitive-antioxidant-defense-serum-30-ml",
-        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.; explicit historical Was price from https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -15565,9 +15638,16 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
-        "priceStatus": "historical_explicit_regular",
+        "priceStatus": "historical_original_price_live_unverified",
         "availabilityStatus": "historical_sold_out_live_unverified",
-        "manufacturerMarketStatus": "discontinued_US_Saudi_unknown"
+        "manufacturerMarketStatus": "discontinued_US_Saudi_unknown",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15642,7 +15722,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15652,7 +15739,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "200379"
       },
       "categories": [
         "body"
@@ -15662,8 +15749,8 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
-        "productUrl": null,
-        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "productUrl": "https://www.al-dawaa.com/en/p/200379/avene-trixera-nutrition-nutri-fluid-balm-200-ml",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.; explicit historical Was price from https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -15681,8 +15768,15 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
-        "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "priceStatus": "historical_original_price_live_unverified",
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=113",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15713,7 +15807,7 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
         "productUrl": null,
-        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.; explicit historical Was price from https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -15731,8 +15825,15 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "priceStatus": "historical_original_price_live_unverified",
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15772,7 +15873,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {

@@ -180,3 +180,6 @@ Seven remaining records assessed. Body wash 500 ml historical sold out; two cart
 
 ## Avène preliminary retailer review — 2026-12-15
 13 existing records assessed: two indexed cart signals and 11 listing-only signals; three retailer SKU identities reconciled. Explicit historical original prices for mineral cream 50 ml (148.35 SAR) and adult spray 200 ml (194.35 SAR) recorded. No live stock or clinical eligibility confirmed. No records added or removed.
+
+## Avène second preliminary retailer review — 2026-12-15
+15 additional records assessed: four historical sold-out signals (A-Oxitive serum and night cream, Trixera balm and Nutri Fluide lotion), eleven listing-only signals. Three SKU matches (200379, 241176, 220623); three explicit historical original prices refreshed (228.85, 161, 189.75 SAR). No live stock or discontinuation established; no recommendations enabled. No additions or deletions.

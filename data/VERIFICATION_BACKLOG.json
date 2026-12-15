@@ -3833,17 +3833,22 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "241176"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Absorbing spray distinct from protective cream; selected ingredient only."
+      "formulationNote": "Absorbing spray distinct from protective cream; selected ingredient only.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=46",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-10",
@@ -3914,7 +3919,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate Comedomed; 25% refers to branded extract, not purified molecule. Manufacturer page excludes oral isotretinoin in concurrent treatment claim; no clinical rule activated."
+      "formulationNote": "Candidate Comedomed; 25% refers to branded extract, not purified molecule. Manufacturer page excludes oral isotretinoin in concurrent treatment claim; no clinical rule activated.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502372?currentPage=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-13",
@@ -3959,7 +3971,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "300 ml listed by manufacturer; local SKU pending."
+      "formulationNote": "300 ml listed by manufacturer; local SKU pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-15",
@@ -6048,7 +6067,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Current SPF30 family does not establish legacy SPF20 formula."
+      "formulationNote": "Current SPF30 family does not establish legacy SPF20 formula.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-19",
@@ -6067,7 +6093,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/moisturizers/cream-and-lotion/c/200701?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-20",
@@ -6086,7 +6119,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Two official lists differ; only shared selected ingredients recorded, exact local formulation unresolved."
+      "formulationNote": "Two official lists differ; only shared selected ingredients recorded, exact local formulation unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-21",
@@ -6122,7 +6162,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "25% refers to branded complex, not pure dimethicone. Manufacturer specifies healed skin; local label and independent review pending."
+      "formulationNote": "25% refers to branded complex, not pure dimethicone. Manufacturer specifies healed skin; local label and independent review pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=7",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-23",
@@ -6131,17 +6178,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "220623"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Reformulated cream candidate; exact legacy local formulation unknown."
+      "formulationNote": "Reformulated cream candidate; exact legacy local formulation unknown.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=16",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-24",
@@ -6160,7 +6212,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official 400 ml XeraCalm AD candidate; retailer generic name needs local match. Manufacturer states fragrance-free."
+      "formulationNote": "Official 400 ml XeraCalm AD candidate; retailer generic name needs local match. Manufacturer states fragrance-free.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-25",
@@ -6341,7 +6400,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official page lists both 200 and 400 ml; local version pending."
+      "formulationNote": "Official page lists both 200 and 400 ml; local version pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-34",
@@ -6420,7 +6486,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official US page explicitly discontinued; no inference of Saudi discontinuation. Manufacturer study noncomparative open-label n=29, 3 weeks; not independent evidence."
+      "formulationNote": "Official US page explicitly discontinued; no inference of Saudi discontinuation. Manufacturer study noncomparative open-label n=29, 3 weeks; not independent evidence.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-38",
@@ -6439,7 +6512,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-39",
@@ -6448,17 +6528,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "200379"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Family guidance mentions Trixera balm and plant lipids; exact product formula not established."
+      "formulationNote": "Family guidance mentions Trixera balm and plant lipids; exact product formula not established.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=113",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-40",
@@ -6477,7 +6562,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-41",
@@ -6496,7 +6588,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "arola-draft-moisturising-100",
