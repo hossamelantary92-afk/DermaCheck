@@ -2732,17 +2732,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "230620"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate match to generic cleansing gel; exact size/edition requires confirmation."
+      "formulationNote": "Candidate match to generic cleansing gel; exact size/edition requires confirmation.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/230620/vichy-normaderm-intensive-purifying-gel-for-oily-skin-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-11",
@@ -2846,17 +2851,22 @@
       "variant": {
         "size": 125,
         "unit": "ml",
-        "sku": null
+        "sku": "226801"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "125 ml; manufacturer states no aluminum salts or ethyl alcohol; do not equate moisture absorption with sweat suppression."
+      "formulationNote": "125 ml; manufacturer states no aluminum salts or ethyl alcohol; do not equate moisture absorption with sweat suppression.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/226801/vichy-deodorant-mineral-spray-125-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-17",
@@ -2875,7 +2885,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "50 ml regional INCI; Arabic page directs once daily on clean skin."
+      "formulationNote": "50 ml regional INCI; Arabic page directs once daily on clean skin.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/acne/c/200105?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-18",
@@ -2884,17 +2901,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "235256"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate H.A. Epidermic Serum; generic catalog title requires exact local match. No concentration or exact vitamin C chemical form adopted."
+      "formulationNote": "Candidate H.A. Epidermic Serum; generic catalog title requires exact local match. No concentration or exact vitamin C chemical form adopted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/235256/vichy-liftactiv-hyaluronic-acid-serum-for-wrinkles-30-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-19",
@@ -2903,17 +2925,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "236797"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official UK description; Saudi formula equivalence unconfirmed."
+      "formulationNote": "Official UK description; Saudi formula equivalence unconfirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/236797/vichy-mineral-89-probiotic-fraction-skin-serum-30-ml/",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-20",
@@ -2922,17 +2949,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "208737"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "30 ml; seven-day protection is manufacturer claim, not a dosing schedule."
+      "formulationNote": "30 ml; seven-day protection is manufacturer claim, not a dosing schedule.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/208737/vichy-deodorant-antiperspirant-7-day-treatment-cream-30-ml%3Fsrsltid%3DAfmBOorz9y4zgOtiOVN2cGW34x37uSuXHKLZCn1VNaXANnDpaUzZSZ57",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-21",
@@ -2941,17 +2973,22 @@
       "variant": {
         "size": 125,
         "unit": "ml",
-        "sku": null
+        "sku": "208741"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "125 ml; 48h is manufacturer claim."
+      "formulationNote": "125 ml; 48h is manufacturer claim.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/208741/vichy-spray-deodorant-48-hour-antiperspirant-125-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-22",
@@ -2960,17 +2997,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "237993"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official key ingredient description; full INCI not adopted."
+      "formulationNote": "Official key ingredient description; full INCI not adopted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/237993/vichy-liftactiv-specialist-b3-serum-with-niacinamide-30-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-23",
@@ -2989,7 +3031,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate official product identity; retrieved excerpt includes customer reviews rather than authoritative formula. No ingredients adopted."
+      "formulationNote": "Candidate official product identity; retrieved excerpt includes customer reviews rather than authoritative formula. No ingredients adopted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=30",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-24",
@@ -2998,17 +3047,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "250990"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "30 ml regional INCI includes alcohol denat.; manufacturer directions morning/night avoiding eyelids. Collagen marketing claims not independently validated."
+      "formulationNote": "30 ml regional INCI includes alcohol denat.; manufacturer directions morning/night avoiding eyelids. Collagen marketing claims not independently validated.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/250990/vichy-liftactiv-collagen-bonding-serum-30",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-1",
@@ -7082,17 +7136,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "257180"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/257180/vichy-liftactiv-hydrating-collagen-specialist-cream-50ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-exp-20261215-19",
@@ -7101,17 +7160,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "208735"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/208735/vichy-sunscreen-ideal-soleil-dry-touch-spf50-50-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-exp-20261215-20",
@@ -7120,17 +7184,22 @@
       "variant": {
         "size": 20,
         "unit": "ml",
-        "sku": null
+        "sku": "238717"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/238717/vichy-liftactiv-vitamin-c-serum-skin-anti-aging-20-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-exp-20261215-21",
@@ -7139,17 +7208,22 @@
       "variant": {
         "size": 40,
         "unit": "ml",
-        "sku": null
+        "sku": "238715"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/238715/vichy-capital-soleil-fluid-uv-protection-spf-50-40-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 month",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-1",

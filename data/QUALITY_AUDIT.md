@@ -159,3 +159,6 @@ Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exa
 
 ## Bioderma follow-up — 2026-12-15
 Ten previously pending records reviewed and Atoderm Intensive Baume 200 ml refreshed. Two exact SKUs/URLs and four historical original prices reconciled. Sebium H2O 250 ml shown sold out in retailer category fetched today; local live stock still unverified. Hydrabio Hyalu+ Serum 30 ml and Sebium Active Foaming Gel 200 ml remain pending exact evidence. No recommendation enabled. Sources recorded in availability evidence; no new products.
+
+## Vichy direct retailer identity pass — 2026-12-15
+14 records assessed, including 12 exact retailer product pages and two category listings. Indexed evidence only; no live stock, price or clinical eligibility changes. Earlier conversational batch not imported without source revalidation. No new products.
