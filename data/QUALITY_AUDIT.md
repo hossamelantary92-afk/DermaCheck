@@ -81,3 +81,6 @@ Eight Dercos records reviewed; five with selected official regional ingredients,
 
 ## Vichy pass 2 — 2026-12-15
 Eight skincare records linked to official regional or UK product pages; seven with selected ingredient evidence, one identity-only toner (retrieved excerpt insufficient for formula). Manufacturer explicitly states 89% volcanic water in Daily Booster and UK 4% niacinamide in Probiotic Fractions. UK formula equivalence and generic local catalog identity pending. No prices or availability changed. Clinical eligibility remains disabled.
+
+## Vichy pass 3 — 2026-12-15
+Eight sweat/odor records enriched from official UAE composition lists. Mineral spray distinguished from aluminum-salt antiperspirants. Sensitive 48h INCI has no fragrance listed; Intensive 48h INCI conflicts with image caption. Homme 72h remains candidate Invisible Resist; English description conflicts with listed composition, so only listed ingredients recorded. No concentrations disclosed; duration claims not dosing instructions. Initial Vichy pass complete, two Dercos records still without exact official match. Stats: {"records":24,"linked":22,"ingredients":20}. Clinical recommendations disabled.

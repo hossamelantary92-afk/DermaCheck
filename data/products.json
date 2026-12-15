@@ -6661,7 +6661,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/deodorants/deos-48-hour-soothing-anti-perspirant-roll-on-sensitive-skin"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Nymphaea alba flower extract",
+            "percent": null
+          },
+          {
+            "name": "Sodium palmitoyl proline",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "50 ml; no fragrance listed in INCI; contains iodopropynyl butylcarbamate."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-12",
@@ -6694,7 +6726,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/deodorants/deos---stress-resist-anti-perspirant-intensive-treatment-72-hour---roll-on"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          },
+          {
+            "name": "Rosa gallica flower extract",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "50 ml; 72h is manufacturer claim."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-13",
@@ -6727,7 +6791,31 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/deodorants/deos-48-hour-anti-perspirant-treatment-intense-perspiration-roll-on"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "50 ml; INCI lists fragrance despite image caption describing no fragrance; verify local label."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-14",
@@ -6760,7 +6848,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/deodorants/deos-beauty-deodorant-anti-perspirant-48hr-roll-on"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          },
+          {
+            "name": "Capryloyl salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Ascorbyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Mica",
+            "percent": null
+          },
+          {
+            "name": "Titanium dioxide",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "50 ml; pearl pigments and LHA listed, no independent lightening efficacy established."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-15",
@@ -6793,7 +6921,35 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/deodorants/deos--72h-invisible-resist-deodorant-men"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Candidate Invisible Resist, not confirmed same as generic Homme record; English marketing description mentions additional aluminum salt absent from composition; do not adopt that claim."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-16",
@@ -6826,7 +6982,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/deodorants/deos-mineral-deodorant-aerosol"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Magnesium oxide",
+            "percent": null
+          },
+          {
+            "name": "Magnesium gluconate",
+            "percent": null
+          },
+          {
+            "name": "Panthenol",
+            "percent": null
+          },
+          {
+            "name": "Coconut oil",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "deodorant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "125 ml; manufacturer states no aluminum salts or ethyl alcohol; do not equate moisture absorption with sweat suppression."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-17",
@@ -7039,7 +7227,31 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/deodorants/deos-anti-perspirant-7-day-treatment-cream"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "30 ml; seven-day protection is manufacturer claim, not a dosing schedule."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-21",
@@ -7072,7 +7284,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/deodorants/deos-48-hour-anti-perspiration-deodorant-aerosol"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Aluminum chlorohydrate",
+            "percent": null
+          },
+          {
+            "name": "Triethyl citrate",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "fragranceListed": true,
+        "productType": "antiperspirant",
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "125 ml; 48h is manufacturer claim."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-22",
