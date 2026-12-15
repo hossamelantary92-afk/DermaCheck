@@ -5417,6 +5417,812 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-1",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 453,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 141.45,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-2",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 100,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 79.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-3",
+      "brand": "Cetaphil",
+      "name": "Oily Skin Cleanser",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 79.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-4",
+      "brand": "Cetaphil",
+      "name": "Gentle Cleansing Bar",
+      "variant": {
+        "size": 127,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 36.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-5",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 109.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-6",
+      "brand": "Cetaphil",
+      "name": "Acne Prone Skin Moisturizing Lotion",
+      "variant": {
+        "size": 120,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified; conflicting displayed prices 155.25 and 126.50, left null",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-7",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion Normal Dry Sensitive Skin",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 167.9,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-8",
+      "brand": "Cetaphil",
+      "name": "Oily Skin Cleanser",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 112.7,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-9",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 59.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-10",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion All Skin Types",
+      "variant": {
+        "size": 118,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 82.8,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-11",
+      "brand": "Cetaphil",
+      "name": "Sun Lotion SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 111.55,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-12",
+      "brand": "Cetaphil",
+      "name": "Intensive Moisturizing Lotion",
+      "variant": {
+        "size": 225,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 120.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-13",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion All Skin Types",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 167.9,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-14",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Cream",
+      "variant": {
+        "size": 250,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 135.7,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-15",
+      "brand": "Cetaphil",
+      "name": "Lip Balm SPF50+",
+      "variant": {
+        "size": 8,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 34.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-16",
+      "brand": "Cetaphil",
+      "name": "Moisturizing Lotion Dry to Normal Skin",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 123.05,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-17",
+      "brand": "Cetaphil",
+      "name": "Light Gel Sunscreen SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 132.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-18",
+      "brand": "Cetaphil",
+      "name": "PRO Eczema Moisturizing Lotion",
+      "variant": {
+        "size": 236,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 126.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-19",
+      "brand": "Cetaphil",
+      "name": "Tinted Fluid Sunscreen SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 154.1,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-20",
+      "brand": "Cetaphil",
+      "name": "DermaControl Facial Wash",
+      "variant": {
+        "size": 235,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/cetaphil-products/c/5501084",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-21",
+      "brand": "Cetaphil",
+      "name": "Gentle Cleanser Normal Dry Sensitive Skin",
+      "variant": {
+        "size": 473,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-22",
+      "brand": "Cetaphil",
+      "name": "Ultra Gentle Fragrance Free Body Wash",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/cetaphil/c/990466?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-23",
+      "brand": "Cetaphil",
+      "name": "Gentle Skin Cleanser",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/cetaphil/c/990466",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "cetaphil-draft-24",
+      "brand": "Cetaphil",
+      "name": "Daily Face Moisturizing Cream SPF30",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/cetaphil-offers/c/5502441?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog accessed 2026-12-15; regular price candidate from listed first-unit price or explicit pre-discount amount; live stock not verified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }

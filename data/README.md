@@ -19,3 +19,6 @@
 
 ## V0.7.6 — Avène partial catalog
 16 provisional listings from Al-Dawaa indexed catalog results accessed 2026-12-15. Direct brand pages blocked; all new prices and SKUs null, stock unknown. Scientific review pending. No recommendations enabled.
+
+## V0.7.7 — Cetaphil partial catalog
+24 provisional listings from indexed Al-Dawaa pages, 17 candidate regular prices, 7 null including conflicting acne lotion price. Stock and clinical review unverified; recommendations remain disabled.
