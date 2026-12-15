@@ -74,3 +74,6 @@ Expand all 15 approved own/primary brands using Saudi Al-Dawaa listing evidence,
 
 ## Quality-first priority — 2026-12-15
 Pause catalog expansion at 377 records. Agent researches identity, SKU, formulation, local labels, safety and clinical evidence; user assists only with prices. Keep unresolved non-price fields in verification backlog, never invent them. Separate price review list; prioritize missing prices. No clinical enabling.
+
+## Availability-first gate — approved 2026-12-15
+Supersedes earlier formulation-first sequencing within quality review. Verify Saudi Al-Dawaa sale availability by brand, product line, exact SKU and pack size before prioritizing clinical enrichment. Prioritize verified available items; temporarily defer lines where all known variants are confirmed unavailable, without inferring unlisted variants or permanent discontinuation. Historical sold-out snapshots and inaccessible pages remain unverified for live stock. Retain unavailable and unknown records, exclude them from recommendations; discontinuation requires market-specific evidence. Store dated evidence and distinguish available, temporarily out of stock, discontinued, and unverified. User assists only with regular prices. No recommendation activation until commercial and clinical gates pass.
