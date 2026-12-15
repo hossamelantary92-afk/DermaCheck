@@ -21021,6 +21021,48 @@
           "liveVerified": false
         }
       }
+    },
+    {
+      "id": "lrp-exp-20261215-tinted-age-correct",
+      "brand": "La Roche-Posay",
+      "name": "Anthelios Age Correct SPF50 Tinted",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "238598"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com",
+        "productUrl": null,
+        "priceVerifiedDate": null,
+        "provenance": "User confirmed availability of exact SKU 238598 on 2026-12-15; stock location unspecified."
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "userAvailabilityConfirmation": {
+          "status": "available",
+          "date": "2026-12-15",
+          "source": "user confirmation",
+          "scope": "location unspecified"
+        },
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown"
+      }
     }
   ]
 }
