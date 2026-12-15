@@ -3125,7 +3125,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/intensive-pain"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Sodium palmate",
+            "percent": null
+          },
+          {
+            "name": "Sodium palm kernelate",
+            "percent": null
+          },
+          {
+            "name": "Shea oil",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI474",
+        "fragranceListed": false,
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Generic Pain listing; Intensive Pain candidate, soap salts present; exact size and identity pending."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-2",
@@ -3614,7 +3654,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/gel-douche"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Glyceryl oleate",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI548",
+        "fragranceListed": true,
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "500 ml catalog variant; rinse-off; official regional formula."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-13",
@@ -3648,7 +3728,43 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/intensive-gel-moussant"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Lauryl glucoside",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI731",
+        "fragranceListed": false,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "No fragrance listed in published INCI; rinse-off."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-14",
@@ -3715,7 +3831,43 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/intensive-gel-moussant"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Lauryl glucoside",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI731",
+        "fragranceListed": false,
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Generic ultra-soothing foaming gel name; candidate only, exact identity unresolved."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-16",
@@ -4203,7 +4355,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/ar/mntjatna/atoderm/alyn-almkthft"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official indexed product title confirms Intensive Eye; direct page inaccessible; no formula adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-24",
@@ -4237,7 +4404,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/sos-spray"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Squalane",
+            "percent": null
+          },
+          {
+            "name": "Glycyrrhetinic acid (Enoxolone)",
+            "percent": null
+          },
+          {
+            "name": "Tambourissa trichophylla leaf extract",
+            "percent": null
+          },
+          {
+            "name": "Camellia sinensis leaf extract",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI732",
+        "fragranceListed": false,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer states unfragranced; independent efficacy review pending."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-25",
@@ -4319,7 +4526,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/gel-douche"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Glyceryl oleate",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI548",
+        "fragranceListed": true,
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "1000 ml catalog variant; rinse-off; official regional formula."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-27",
