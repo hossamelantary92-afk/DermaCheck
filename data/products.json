@@ -13270,7 +13270,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "511259"
       },
       "categories": [
         "skin"
@@ -13280,8 +13280,8 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
-        "productUrl": null,
-        "provenance": "Indexed Al-Dawaa catalog/product evidence accessed 2026-12-15; displayed catalog price, historical candidate only. No live stock verified.",
+        "productUrl": "https://www.al-dawaa.com/ar/p/511259/avene-cleanance-a-h-a-exfoliating-serum-30ml",
+        "provenance": "Indexed individual retailer page, accessed 2026-12-15; crawled approximately two months earlier; original price 244.38 SAR, no live stock verified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -13299,7 +13299,7 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "priceStatus": "historical_candidate",
+        "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
       }
     },
@@ -13540,6 +13540,326 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-34",
+      "brand": "Avène",
+      "name": "Micellar Water Makeup Remover",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 109.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; price candidate or unknown. Live stock not verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-35",
+      "brand": "Avène",
+      "name": "Dry Touch Sunscreen Fluid SPF50+ Fragrance-Free",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; price candidate or unknown. Live stock not verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-36",
+      "brand": "Avène",
+      "name": "XeraCalm Moisturizing Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "511261"
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 175.95,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=4",
+        "productUrl": "https://www.al-dawaa.com/en/p/511261/avene-xeracalm-moisturizing-balm-200ml",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Live stock not verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-37",
+      "brand": "Avène",
+      "name": "A-Oxitive Antioxidant Defense Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "241177"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 228.85,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "productUrl": "https://www.al-dawaa.com/en/p/241177/avene-a-oxitive-antioxidant-defense-serum-30-ml",
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "historical_sold_out_live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-38",
+      "brand": "Avène",
+      "name": "A-Oxitive Peeling Night Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 228.85,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; price candidate or unknown. Snapshot marked sold out; not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_candidate",
+        "availabilityStatus": "historical_sold_out_live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-39",
+      "brand": "Avène",
+      "name": "Trixera Nutrition Nutri-Fluid Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 161,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "historical_sold_out_live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-40",
+      "brand": "Avène",
+      "name": "Nutri Fluide Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 189.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/96-super-saving/c/5504069?page=6",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; explicit original price. Snapshot marked sold out; not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "historical_sold_out_live_unverified"
+      }
+    },
+    {
+      "id": "avene-draft-41",
+      "brand": "Avène",
+      "name": "XeraCalm Moisturizing Lotion",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/offers/c/5503?page=163",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa snapshot accessed 2026-12-15; price candidate or unknown. Live stock not verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
         "availabilityStatus": "live_unverified"
       }
     }
