@@ -30,3 +30,6 @@ User decision: pause alternative-brand extraction; prioritize verification and e
 Arola, Dexpanthenol, then primary brands in approved order. Alternative extraction paused until user approves resumption. No UI changes.
 ## Known issues
 All historical prices require current confirmation. Arola Moisturising Cream / Sebium Hydra ambiguous identity; Filorga eye cream possible overlap; CeraVe 454 g cream variants possible overlap; Squanorm separate SKUs require variant reconciliation. These are review flags, not confirmed duplicates.
+
+## Arola — pass 1, 2026-12-15
+15 records enriched using indexed Al-Dawaa sources; 11 explicit historical regular prices located. {"records":21,"sku":13,"urls":13,"prices":12,"reviewed":15,"reportedOut":3}. Six records not enriched in this pass. Sebium Hydra identity corrected, older conflicting price not used. Gyn-Phy 500 ml and fragrance-free cream 500 ml shown sold out in month-old snapshots. Single displayed prices not assumed regular. No ingredient list verified; retailer marketing claims are not clinical evidence. Direct live access and manufacturer/packaging confirmation remain required. No product enabled.

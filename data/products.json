@@ -15,13 +15,14 @@
         "skin"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 129.95,
       "availability": "unknown",
       "source": {
-        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=28",
         "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last week. explicit was price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -32,7 +33,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-002",
@@ -47,13 +55,14 @@
         "skin"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 129.95,
       "availability": "unknown",
       "source": {
-        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "catalogUrl": "https://www.al-dawaa.com/en/landing-page/c/66?page=32",
         "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last week. explicit was price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -64,28 +73,36 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-003",
       "brand": "Arola",
-      "name": "Moisturising Cream / Sebium Hydra",
+      "name": "Sebium Hydra Moisturising Cream for Oily Skin",
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "250374"
       },
       "categories": [
         "skin"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 129.95,
       "availability": "unknown",
       "source": {
-        "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "catalogUrl": "https://www.al-dawaa.com/ar/skin-care/c/20?page=15",
+        "productUrl": "https://www.al-dawaa.com/ar/p/250374/arola-sebium-hydra-moisturising-cream-oily-skin",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last week price; three months identity. explicit was price; older listing 118.45 not used. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -96,7 +113,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-004",
@@ -137,19 +161,20 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250380"
       },
       "categories": [
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250380/arola-roll-on-deodorant-beauty-pearl-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -160,7 +185,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-006",
@@ -169,19 +201,20 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250378"
       },
       "categories": [
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250378/arola-roll-on-deodorant-elder-rose-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -192,7 +225,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-007",
@@ -201,19 +241,20 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250381"
       },
       "categories": [
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/ar/p/250381/arola-roll-on-deodorant-invisible-touch-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: two months. explicit original price from indexed product snapshot. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -224,7 +265,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-008",
@@ -261,11 +309,11 @@
     {
       "id": "draft-009",
       "brand": "Arola",
-      "name": "Free Roll-On",
+      "name": "Free Fragrance-Free Antiperspirant Roll-On",
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250383"
       },
       "categories": [
         "sweat"
@@ -275,9 +323,10 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/ar/p/250383/arola-roll-on-deodorant-free-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. identity only. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -288,7 +337,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unverified",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-010",
@@ -297,19 +353,20 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250384"
       },
       "categories": [
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250384/arola-roll-on-deodorant-super-dry-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -320,7 +377,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-011",
@@ -335,13 +399,14 @@
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250379/arola-roll-on-deodorant-arabian-oud-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: two months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -352,7 +417,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-012",
@@ -367,13 +439,14 @@
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250382/arola-roll-on-deodorant-sport-pulse-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: two months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -384,7 +457,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-013",
@@ -399,13 +479,14 @@
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250377/arola-roll-on-deodorant-cool-breeze-50ml",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -416,7 +497,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-014",
@@ -425,19 +513,20 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "250376"
       },
       "categories": [
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/Category/Personal-Care/Deodorants/Deodorant-Roll-On/Arola%2C-Roll-On-Deodorant%2C-Pacific-Islands%2C-Anti-Perspirant---50-Ml/p/250376",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: two to three months. explicit original price. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -448,7 +537,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-015",
@@ -457,7 +553,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "250372"
       },
       "categories": [
         "body"
@@ -467,9 +563,10 @@
       "availability": "reported_out_of_stock",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250372/arola-moisturizing-cream-all-skin-types-fragrance-free",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last month. single displayed price 130 not verified as regular. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -480,7 +577,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unverified",
+        "availabilityStatus": "indexed_sold_out_last_month"
+      }
     },
     {
       "id": "draft-016",
@@ -517,7 +621,7 @@
     {
       "id": "draft-017",
       "brand": "Arola",
-      "name": "Anti-Hair Loss Shampoo",
+      "name": "Fragrance-Free Anti-Hair Loss Shampoo",
       "variant": {
         "size": 200,
         "unit": "ml",
@@ -531,9 +635,10 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/250363/arola-anti-hair-loss-shampoo-all-hair-types-fragrance-free",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last month. single displayed price 85 not verified as regular. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -544,7 +649,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unverified",
+        "availabilityStatus": "live_unverified"
+      }
     },
     {
       "id": "draft-018",
@@ -624,12 +736,13 @@
       ],
       "priority": "own",
       "regularPriceSar": null,
-      "availability": "unknown",
+      "availability": "reported_out_of_stock",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/en/p/253434/arola-gyn-phy-gentle-foaming-gel-intimate-area-soap-free",
+        "provenance": "Indexed Al-Dawaa evidence, snapshot age: last month. single displayed price 149.50 not verified as regular. Not live.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -640,7 +753,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unverified",
+        "availabilityStatus": "indexed_sold_out_last_month"
+      }
     },
     {
       "id": "draft-021",
