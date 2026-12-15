@@ -210,3 +210,6 @@ Remaining 13 records matched to last-week indexed Al-Dawaa brand page https://ww
 
 ## Final cleanup evidence revalidation — 2026-12-15
 Revalidated 16 Filorga listings against https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462 (two-week indexed snapshot), including exact individual SKU 220608 and 243749 with historical cart signals. Bioderma Hydrabio Hyalu+ 30 ml and Sebium Active Foaming Gel 200 ml matched to last-week brand category pages 2 and 3 respectively. Eighteen previously missing structured evidence entries added; 15 remain missing. Backlog synchronized. No price or clinical changes; no live stock verified; no additions or deletions. Recommendations remain disabled.
+
+## Final retail identity cleanup — 2026-12-15
+11 previously missing indexed listing records resolved, six new SKUs and one existing Oilatum SKU reconfirmed. CeraVe barrier cream 251942 distinct retail SKU from standard 236750 and pump 245658; retain separately, formula equivalence unknown. Age Correct untinted 238597 matched; tinted 238598 is coverage candidate pending reconciliation. Oilatum 509446 exact listing reconfirmed, potential 511412 overlap unresolved. All signals listing-only, no live stock verified. Four records still lack structured retail evidence. Catalog 377; backlog synchronized; recommendations disabled.
