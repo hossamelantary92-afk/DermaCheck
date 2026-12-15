@@ -4424,11 +4424,9 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "243750"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
@@ -4771,11 +4769,9 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "222696"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
@@ -4846,11 +4842,9 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "103441"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
@@ -4884,11 +4878,9 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "103440"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
@@ -6708,6 +6700,380 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-1",
+      "brand": "Ducray",
+      "name": "Neoptide Hair Strengthening Serum",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-2",
+      "brand": "Ducray",
+      "name": "Creastim Anti-Hair Loss Lotion",
+      "variant": {
+        "size": 60,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-3",
+      "brand": "Ducray",
+      "name": "Melascreen Rich Cream for Dark Spots",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-4",
+      "brand": "Ducray",
+      "name": "Nutricerat Nourishing Repair Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-5",
+      "brand": "Ducray",
+      "name": "Foaming Gel for Oily Face and Body",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-6",
+      "brand": "Ducray",
+      "name": "Hair Loss Tonic Gel",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-7",
+      "brand": "Ducray",
+      "name": "Nutricerat Repair Hair Mask",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-8",
+      "brand": "Ducray",
+      "name": "Ictyane Moisturising Body Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-9",
+      "brand": "Ducray",
+      "name": "Ictyane Lip Moisturiser",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-10",
+      "brand": "Ducray",
+      "name": "Melascreen Protective Anti-Spot Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-11",
+      "brand": "Ducray",
+      "name": "Melascreen Anti-Spot Serum",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-12",
+      "brand": "Ducray",
+      "name": "Face and Body Cleansing Shower Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "ducray-exp-20261215-13",
+      "brand": "Ducray",
+      "name": "Melascreen Night Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-14",
+      "brand": "Filorga",
+      "name": "Hydra-Filler Boosting Moisturizer",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "213367"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-15",
+      "brand": "Filorga",
+      "name": "Hydra-Hyal Hydrating Plumping Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "243748"
+      },
+      "issues": [
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-16",
+      "brand": "Filorga",
+      "name": "Lift-Designer Intensive Lifting Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-17",
+      "brand": "Filorga",
+      "name": "Lift Mask",
+      "variant": {
+        "size": 1,
+        "unit": "pieces",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-18",
+      "brand": "Filorga",
+      "name": "Neocica Moisturising Repair Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "filorga-exp-20261215-19",
+      "brand": "Filorga",
+      "name": "UV-Bronze Sunscreen Fluid",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "foltene-exp-20261215-20",
+      "brand": "Foltene",
+      "name": "Eyelash and Eyebrow Serum",
+      "variant": {
+        "size": 6.5,
+        "unit": "ml",
+        "sku": "240848"
+      },
+      "issues": [
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",

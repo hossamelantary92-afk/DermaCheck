@@ -11921,7 +11921,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "243750"
       },
       "categories": [
         "skin"
@@ -11931,7 +11931,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/filorga-paris/c/991005",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/243750/filorga-time-filler-cream-gel-types-of-wrinkles-50-ml",
         "provenance": "Al-Dawaa indexed listing; regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12552,7 +12552,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "222696"
       },
       "categories": [
         "hair"
@@ -12562,7 +12562,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/hair-care/shampoo-and-conditioner/c/3004?page=9",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/222696/foltene-sebum-regulating-shampoo-200-ml",
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12685,7 +12685,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "103441"
       },
       "categories": [
         "hair"
@@ -12695,7 +12695,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/103441/priorin-revitalising-shampoo-for-normal-dry-hair-200-ml",
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12751,7 +12751,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "103440"
       },
       "categories": [
         "hair"
@@ -12761,7 +12761,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/103440/priorin-revitalising-shampoo-for-oily-hair-200-ml",
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -16617,6 +16617,806 @@
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-concerns/eczema-and-dryness/c/200110?page=5",
         "productUrl": null,
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to three months old. Live inventory and local formula unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-1",
+      "brand": "Ducray",
+      "name": "Neoptide Hair Strengthening Serum",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 337.57,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-2",
+      "brand": "Ducray",
+      "name": "Creastim Anti-Hair Loss Lotion",
+      "variant": {
+        "size": 60,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 290.34,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-3",
+      "brand": "Ducray",
+      "name": "Melascreen Rich Cream for Dark Spots",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 104.45,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-4",
+      "brand": "Ducray",
+      "name": "Nutricerat Nourishing Repair Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 98.99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-5",
+      "brand": "Ducray",
+      "name": "Foaming Gel for Oily Face and Body",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 109.92,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-6",
+      "brand": "Ducray",
+      "name": "Hair Loss Tonic Gel",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 89.06,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-7",
+      "brand": "Ducray",
+      "name": "Nutricerat Repair Hair Mask",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 132.02,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-8",
+      "brand": "Ducray",
+      "name": "Ictyane Moisturising Body Lotion",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 117.66,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-9",
+      "brand": "Ducray",
+      "name": "Ictyane Lip Moisturiser",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 63.73,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-10",
+      "brand": "Ducray",
+      "name": "Melascreen Protective Anti-Spot Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 104.45,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-11",
+      "brand": "Ducray",
+      "name": "Melascreen Anti-Spot Serum",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 230,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/Brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-12",
+      "brand": "Ducray",
+      "name": "Face and Body Cleansing Shower Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 77.02,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "ducray-exp-20261215-13",
+      "brand": "Ducray",
+      "name": "Melascreen Night Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 219.36,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-14",
+      "brand": "Filorga",
+      "name": "Hydra-Filler Boosting Moisturizer",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "213367"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/213367/filorga-hydra-filler-boosting-moisturizer-50-ml",
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Original price unverified. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-15",
+      "brand": "Filorga",
+      "name": "Hydra-Hyal Hydrating Plumping Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "243748"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/243748/filorga-hydra-hyal-hydrating-plumping-serum-30-ml/",
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Original price unverified. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-16",
+      "brand": "Filorga",
+      "name": "Lift-Designer Intensive Lifting Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 511.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/care-today/c/5501289?currentPage=2&page=5",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-17",
+      "brand": "Filorga",
+      "name": "Lift Mask",
+      "variant": {
+        "size": 1,
+        "unit": "pieces",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 73.6,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/care-today/c/5501289?currentPage=2&page=5",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-18",
+      "brand": "Filorga",
+      "name": "Neocica Moisturising Repair Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 221.95,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/care-today/c/5501289?currentPage=2&page=5",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "filorga-exp-20261215-19",
+      "brand": "Filorga",
+      "name": "UV-Bronze Sunscreen Fluid",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 208.15,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/banners/care-today/c/5501289?currentPage=2&page=5",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "foltene-exp-20261215-20",
+      "brand": "Foltene",
+      "name": "Eyelash and Eyebrow Serum",
+      "variant": {
+        "size": 6.5,
+        "unit": "ml",
+        "sku": "240848"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/foltene/c/991060",
+        "productUrl": "https://www.al-dawaa.com/en/p/240848/foltene-eye-lash-eyebrow-serum-extra-volume-and-longer-6-5-ml%3Fsrsltid%3DAfmBOoq5vFoAnf4nsjppT37JosQTz-6U1fEH90bepG8JHPfjXnwpMU8H",
+        "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Original price unverified. Live stock and local formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
