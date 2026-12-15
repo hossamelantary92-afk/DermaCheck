@@ -60,3 +60,6 @@ Reviewed remaining 11 records. Nine linked to manufacturer pages, six with candi
 
 ## Eucerin pass 1 — 2026-12-15
 Nine of 17 records enriched with partial official Middle East manufacturer evidence: three Even Pigment Perfector, four UreaRepair and two AtopiControl. Explicit 5% and 10% urea strengths recorded; other concentrations unknown. Manufacturer cumulative Thiamidol four applications/day instruction recorded separately, not activated as clinical rule. Full INCI, local package matching, clinical review and stock/price checks pending. No recommendations enabled.
+
+## Eucerin pass 2 — 2026-12-15
+Eight remaining records reviewed against official manufacturer pages; six candidate ingredient records, two identity-only records (Aquaporin, Aquaphor). New DermoPure Clinical formulas not assumed equivalent to legacy products. US Roughness Relief 10% urea candidate flagged for local label match. Eucerin initial manufacturer search covers 17/17 records; 15 have partial ingredient evidence, none clinically enabled. No prices or stock changed.

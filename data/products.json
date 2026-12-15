@@ -4262,7 +4262,33 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/sun-protection/sun-gel-creme-oil-control-dry-touch-spf-50plus"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Licochalcone A",
+            "percent": null
+          },
+          {
+            "name": "Glycyrrhetinic acid",
+            "percent": null
+          },
+          {
+            "name": "Carnitine",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Current regional 50 ml SPF50+ candidate; manufacturer states no octocrylene; full UV filter list not extracted."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-2",
@@ -4295,7 +4321,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/aquaporin-active-face-care"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "partial_manufacturer_identity_only",
+        "note": "Two 50 ml variants for dry and normal/combination skin; exact variant unresolved."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "euc-draft-3",
@@ -4328,7 +4367,33 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/hyaluron-filler/day-cream-spf-15-dry-skin"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Glycine saponin",
+            "percent": null
+          },
+          {
+            "name": "Enoxolone",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Candidate dry-skin +3x Effect SPF15 50 ml, NART 63485-09924-22; generic catalog record does not identify variant."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-4",
@@ -4361,7 +4426,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/body-care"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official regional catalog confirms Aquaphor Ointment Body Spray 250 ml; no exact formula extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "euc-draft-5",
@@ -4462,7 +4540,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/dermopure-clinical/purifying-cleanser"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "New Clinical 400 ml candidate NART 88982-09924-28; fragrance and soap free; eight ingredients according to manufacturer. Not assumed equivalent to legacy DermoPure."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-7",
@@ -4495,7 +4591,41 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.eucerinus.com/products/roughness-relief/roughness-relief-lotion"
+        ],
+        "market": "US",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 10
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Sodium lactate",
+            "percent": null
+          },
+          {
+            "name": "Lactic acid",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "US 16.9 fl oz candidate; fragrance free; local package match pending."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-8",
@@ -4809,7 +4939,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/hyaluron-filler/hyaluron-filler--3x-effect-night-cream"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Glycine saponin",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Current +3x Effect candidate; local edition pending."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-14",
@@ -4944,7 +5096,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/dermopure-clinical/toner"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycolic acid",
+            "percent": null
+          },
+          {
+            "name": "Gluconolactone",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "New Clinical Toner 200 ml NART 88983-09924-28; fragrance free; NOT confirmed equivalent to legacy Oil Control Toner."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-17",
