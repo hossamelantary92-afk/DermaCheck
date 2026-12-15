@@ -1400,7 +1400,15 @@
         "note": "40 ml; African manufacturer INCI; labeled morning facial/neck/decollete use. Local formula not established."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/dark-spots-and-whitening/c/200106?page=3",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -1513,7 +1521,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "235261"
       },
       "categories": [
         "skin"
@@ -1523,7 +1531,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/235261/la-roche-posay-serum-effaclar-anti-imperfection-peeling-oily-skin-30",
         "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -1566,7 +1574,15 @@
         "note": "Manufacturer identifies alcohol denat. and fragrance in INCI; exact regional SKU match pending."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/235261/la-roche-posay-serum-effaclar-anti-imperfection-peeling-oily-skin-30",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -1779,7 +1795,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "238597"
       },
       "categories": [
         "skin"
@@ -1789,7 +1805,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/238597/la-roche-posay-anthelios-age-correct-sunblock-spf-50-50-ml",
         "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -1815,7 +1831,15 @@
         "note": "Manufacturer highlights hyaluronic acid, Phe-resorcinol and niacinamide, but displayed INCI lacks UV filters and some highlighted ingredients. Do not adopt formulation. EAN 3337875761031."
       },
       "audit": {
-        "formulationStatus": "conflicting_manufacturer_information"
+        "formulationStatus": "conflicting_manufacturer_information",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/238597/la-roche-posay-anthelios-age-correct-sunblock-spf-50-50-ml",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -2173,7 +2197,7 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "243740"
       },
       "categories": [
         "skin"
@@ -2183,7 +2207,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/243740/la-roche-posay-effaclar-refill-gel-400-ml",
         "provenance": "Archived catalog snapshot crawled approximately 10 months before 2026-12-15; regular price shown beside offer; current price and stock unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -2201,7 +2225,15 @@
       "audit": {
         "formulationStatus": "exact_manufacturer_variant_not_found",
         "reviewedDate": "2026-12-15",
-        "note": "No exact official Effaclar Gel Refill 400 ml formulation retrieved. Do not copy bottled or Lipikar refill INCI."
+        "note": "No exact official Effaclar Gel Refill 400 ml formulation retrieved. Do not copy bottled or Lipikar refill INCI.",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/243740/la-roche-posay-effaclar-refill-gel-400-ml",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -3160,7 +3192,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "256652"
       },
       "categories": [
         "skin"
@@ -3170,7 +3202,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/la-roche-posay/c/991429?currentPage=3",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/256652/la-roche-posay-uvair-serum-sunscreen-spf50-deep",
         "provenance": "Indexed catalog listing; product identity and variant require verification",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -3241,7 +3273,15 @@
         "note": "Deep Natural 50 ml; shade-specific INCI; labeled reapplication every 2 hours outdoors and after swimming/sweating/towel drying."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/256652/la-roche-posay-uvair-serum-sunscreen-spf50-deep",
+          "snapshotAge": "3 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -3287,7 +3327,15 @@
         "note": "Possible Supramolecular Cleanser match, official indexed description mentions salicylic acid and niacinamide, but page title references 400 ml and catalog record is 200 ml Oil & Pore Jelly Cleanser. Direct page inaccessible; identity not established; no ingredients adopted."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004?page=17",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -6184,7 +6232,15 @@
         "note": "New Clinical 400 ml candidate NART 88982-09924-28; fragrance and soap free; eight ingredients according to manufacturer. Not assumed equivalent to legacy DermoPure."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=4",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -8729,7 +8785,7 @@
       "variant": {
         "size": 454,
         "unit": "g",
-        "sku": null
+        "sku": "251942"
       },
       "categories": [
         "skin",
@@ -8740,7 +8796,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/251942/cerave-cream-ceramides-restore-skin-barrier",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -8759,7 +8815,15 @@
         "formulationStatus": "exact_manufacturer_variant_not_found",
         "reviewedDate": "2026-12-15",
         "candidateSource": "https://www.ceravearabia.com/en/skincare",
-        "note": "Official range includes cream/refill 454 g; exact generic barrier cream identity unresolved, potential overlap with draft 8 or 20."
+        "note": "Official range includes cream/refill 454 g; exact generic barrier cream identity unresolved, potential overlap with draft 8 or 20.",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/251942/cerave-cream-ceramides-restore-skin-barrier",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -9554,7 +9618,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "239323"
       },
       "categories": [
         "skin",
@@ -9565,7 +9629,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/239323/cerave-moisturizing-cream-dry-very-dry-skin-50-ml",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -9600,7 +9664,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/239323/cerave-moisturizing-cream-dry-very-dry-skin-50-ml",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -12807,7 +12879,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
-        "productUrl": "https://www.al-dawaa.com/en/p/509446/manifest.webmanifest",
+        "productUrl": "https://www.al-dawaa.com/en/p/509446/oilatum-baby-soothing-bath-bubbles-eczema-skin-300-ml",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12827,6 +12899,14 @@
           "sku": "511412",
           "url": "https://www.al-dawaa.com/en/p/511412/oilatum-baby-head-to-toe-wash-gentle-cleanser-300ml",
           "note": "Page title Bath Bubbles, URL head-to-toe wash, different SKU from existing 509446; exact identity unresolved."
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/509446/oilatum-baby-soothing-bath-bubbles-eczema-skin-300-ml",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
         }
       }
     },
@@ -17825,7 +17905,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     },
     {
