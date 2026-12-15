@@ -6621,6 +6621,1269 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-1",
+      "brand": "Oilatum",
+      "name": "Intense Moisturising Cream Eczema-Prone Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 159,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-2",
+      "brand": "Oilatum",
+      "name": "Gentle Moisturising Cream Dry Skin",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 96,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-3",
+      "brand": "Oilatum",
+      "name": "Rich Moisturising Cream Dry Skin",
+      "variant": {
+        "size": 450,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 197.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-4",
+      "brand": "Oilatum",
+      "name": "Hydrating Body Wash",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 99,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-5",
+      "brand": "Oilatum",
+      "name": "Gentle Moisturising Lotion",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 109,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-6",
+      "brand": "Oilatum",
+      "name": "Anti-Pigment Sun Defence Face Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 159.05,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-7",
+      "brand": "Oilatum",
+      "name": "Baby Protecting Sun Defence Spray",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 149.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-8",
+      "brand": "Oilatum",
+      "name": "Baby Soothing Bath Bubbles",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 89,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-9",
+      "brand": "Oilatum",
+      "name": "Intense Hydrating Cleanser Eczema-Prone Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 89.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-10",
+      "brand": "Oilatum",
+      "name": "Gentle Hydrating Face Cleanser",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 86.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-11",
+      "brand": "Oilatum",
+      "name": "Restoring Overnight Face Cream",
+      "variant": {
+        "size": 75,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 129.95,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-12",
+      "brand": "Oilatum",
+      "name": "Nourishing Face Cream",
+      "variant": {
+        "size": 75,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 129.95,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-13",
+      "brand": "Oilatum",
+      "name": "Caring Defence Sunscreen Face Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 149.11,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-14",
+      "brand": "Oilatum",
+      "name": "Sun Defence Face & Lips Cream SPF50",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 159.05,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-15",
+      "brand": "Oilatum",
+      "name": "Caring Sun Defence Spray",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 179.01,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-16",
+      "brand": "Oilatum",
+      "name": "Soothing Moisture Rich Cream For Babies",
+      "variant": {
+        "size": 200,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/promotions/c/55?page=227",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "oilatum-draft-17",
+      "brand": "Oilatum",
+      "name": "Intense Moisturizing Cream Very Dry Skin",
+      "variant": {
+        "size": 475,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=9",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-1",
+      "brand": "Filorga",
+      "name": "Optim Eyes Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": "213361"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 437,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": "https://www.al-dawaa.com/ar/p/213361/filorga-optim-eye-cream-dark-circles-wrinkles-15-ml",
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-2",
+      "brand": "Filorga",
+      "name": "Time Filler Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": "213370"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 529,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": "https://www.al-dawaa.com/en/p/213370/filorga-time-filler-cream-wrinkles-anti-aging-50-ml",
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-3",
+      "brand": "Filorga",
+      "name": "Eye Cream All Types of Wrinkles",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 437,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-4",
+      "brand": "Filorga",
+      "name": "Oxygen Glow Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 308.2,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-5",
+      "brand": "Filorga",
+      "name": "UV Defence SPF50+ Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 215.05,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-6",
+      "brand": "Filorga",
+      "name": "Global Repair Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 690,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-7",
+      "brand": "Filorga",
+      "name": "Cleansing Foam",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 178.25,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-8",
+      "brand": "Filorga",
+      "name": "C-Recover Serum",
+      "variant": {
+        "size": 1,
+        "unit": "pack",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 557.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-9",
+      "brand": "Filorga",
+      "name": "NCEF Reverse Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 552,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-10",
+      "brand": "Filorga",
+      "name": "Cleansing Gel",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 166.75,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-11",
+      "brand": "Filorga",
+      "name": "NCEF Supreme Multi-Correction Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 552,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-12",
+      "brand": "Filorga",
+      "name": "Oxygen Glow Eye Cream",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 230,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-13",
+      "brand": "Filorga",
+      "name": "Meso Mask",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 391,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-14",
+      "brand": "Filorga",
+      "name": "Skin Unify Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 402.5,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-15",
+      "brand": "Filorga",
+      "name": "Oxygen Peel Lotion",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 230,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-16",
+      "brand": "Filorga",
+      "name": "Sleep & Peel Night Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 377.2,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/our-selection-for-you/filorga-offers/c/5502462",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-17",
+      "brand": "Filorga",
+      "name": "NCEF-Shot Serum",
+      "variant": {
+        "size": 15,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/filorga-paris/c/991005",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-18",
+      "brand": "Filorga",
+      "name": "Time Filler Cream-Gel",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/filorga-paris/c/991005",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-19",
+      "brand": "Filorga",
+      "name": "Time Filler Intensive Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/care-today/c/5501289?currentPage=7",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-20",
+      "brand": "Filorga",
+      "name": "Optim Eye Lash & Brow",
+      "variant": {
+        "size": 13,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/care-today/c/5501289?currentPage=7",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "filorga-draft-21",
+      "brand": "Filorga",
+      "name": "Hydra-Hyal Hydrating Plumping Cream",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=11",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }

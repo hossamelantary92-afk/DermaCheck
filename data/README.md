@@ -25,3 +25,6 @@
 
 ## V0.7.8 — ISISPHARMA partial catalog
 12 provisional listings from indexed Al-Dawaa sources. One explicit pre-discount price candidate and SKU (203856); 11 prices null. Live inventory and clinical suitability unverified. No recommendations enabled.
+
+## V0.7.9 — Oilatum and Filorga
+17 Oilatum and 21 Filorga provisional records, 31 explicit pre-discount price candidates. Two identical-size Oilatum bath bubble listings consolidated pending SKU reconciliation. Live inventory and clinical suitability not verified. No recommendations enabled.
