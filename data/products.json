@@ -4884,6 +4884,539 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-1",
+      "brand": "Avène",
+      "name": "Mineral Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-2",
+      "brand": "Avène",
+      "name": "Sunscreen Spray SPF50+ for Sensitive Skin",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=2",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-3",
+      "brand": "Avène",
+      "name": "Spray for Children SPF50+",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-4",
+      "brand": "Avène",
+      "name": "B-Protect SPF50+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/landing-page-1/c/landing-page-1?page=5",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-5",
+      "brand": "Avène",
+      "name": "Antioxidant Sunscreen Cream SPF50+",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-6",
+      "brand": "Avène",
+      "name": "Dry Touch Sunscreen Fluid SPF50+ Fragranced",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/magazine-offers/avene-offers/c/5507219",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-7",
+      "brand": "Avène",
+      "name": "Cicalfate Repairing Protective Skin Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-8",
+      "brand": "Avène",
+      "name": "Cicalfate+ Cream",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-9",
+      "brand": "Avène",
+      "name": "Cicalfate+ Absorbing Repair Spray",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=5",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-10",
+      "brand": "Avène",
+      "name": "Cleanance Soapless Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-11",
+      "brand": "Avène",
+      "name": "Cleanance Hydra Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-12",
+      "brand": "Avène",
+      "name": "Cleanance Anti-Blemish Concentrate",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=5",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-13",
+      "brand": "Avène",
+      "name": "Thermal Spring Water Face Mist",
+      "variant": {
+        "size": 150,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018?page=2",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-14",
+      "brand": "Avène",
+      "name": "Thermal Spring Water Face Mist",
+      "variant": {
+        "size": 300,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=3",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-15",
+      "brand": "Avène",
+      "name": "Hyaluron Activ B3 Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "avene-draft-16",
+      "brand": "Avène",
+      "name": "XeraCalm A.D Soothing Moisturizing Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1&page=2",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }

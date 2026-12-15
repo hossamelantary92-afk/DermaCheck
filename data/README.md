@@ -16,3 +16,6 @@
 
 ## V0.7.5 — CeraVe partial catalog
 20 provisional records, 16 historical price candidates from brand catalog snapshot crawled four months earlier; 4 prices null. Page 2 not directly accessible. Similar 454 g creams need SKU reconciliation. Current stock and clinical suitability unverified. No recommendation enabled.
+
+## V0.7.6 — Avène partial catalog
+16 provisional listings from Al-Dawaa indexed catalog results accessed 2026-12-15. Direct brand pages blocked; all new prices and SKUs null, stock unknown. Scientific review pending. No recommendations enabled.
