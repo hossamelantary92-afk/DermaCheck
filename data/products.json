@@ -4395,7 +4395,41 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/atopicontrol/acute-care-cream"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Licochalcone A",
+            "percent": null
+          },
+          {
+            "name": "Decandiol",
+            "percent": null
+          },
+          {
+            "name": "Menthoxypropanediol",
+            "percent": null
+          },
+          {
+            "name": "Evening primrose oil",
+            "percent": null
+          },
+          {
+            "name": "Grape seed oil",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer key ingredient description, not independent efficacy evidence."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-6",
@@ -4494,7 +4528,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/even-pigment-perfector/dual-serum"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Thiamidol",
+            "percent": null
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Licochalcone A",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer 30 ml, NART 66883-04500-27; does not provide sun protection.",
+        "labeledRoutineLimit": {
+          "ingredient": "Thiamidol",
+          "maximumApplicationsPerDayAcrossProducts": 4,
+          "source": "https://www.ar.eucerin-me.com/products/even-pigment-perfector/dual-serum",
+          "status": "manufacturer_instruction_pending_clinical_review"
+        }
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-9",
@@ -4527,7 +4593,31 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/even-pigment-perfector"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Thiamidol",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Regional range page lists day SPF30 50 ml; exact UV filters unknown; catalog SPF not specified.",
+        "labeledRoutineLimit": {
+          "ingredient": "Thiamidol",
+          "maximumApplicationsPerDayAcrossProducts": 4,
+          "source": "https://www.ar.eucerin-me.com/products/even-pigment-perfector/dual-serum",
+          "status": "manufacturer_instruction_pending_clinical_review"
+        }
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-10",
@@ -4560,7 +4650,31 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/even-pigment-perfector/skin-illuminating-serum"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Thiamidol",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Partial key ingredient evidence; exact local product match pending.",
+        "labeledRoutineLimit": {
+          "ingredient": "Thiamidol",
+          "maximumApplicationsPerDayAcrossProducts": 4,
+          "source": "https://www.ar.eucerin-me.com/products/even-pigment-perfector/dual-serum",
+          "status": "manufacturer_instruction_pending_clinical_review"
+        }
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-11",
@@ -4593,7 +4707,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/urea-repair/hand-cream-5-percent-urea"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 5
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer hand cream for dry rough hands; 75 ml supported by range page."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-12",
@@ -4626,7 +4758,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ar.eucerin-me.com/products/urea-repair/urea-repair-face-cream"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 5
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer 50 ml face cream; other ingredients not extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-13",
@@ -4692,7 +4842,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/urea-repair/plus-lotion-5percent-urea"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 5
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer range lists 250 ml."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-15",
@@ -4725,7 +4893,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/our-research/ingredients/urea"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Urea",
+            "percent": 10
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official ingredient page lists 250 ml 10% lotion; full product INCI not extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-16",
@@ -4791,7 +4977,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.en.eucerin-me.com/products/atopicontrol/shower-oil"
+        ],
+        "market": "Middle East",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Omega-3 oils",
+            "percent": null
+          },
+          {
+            "name": "Omega-6 oils",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer 400 ml soap-free rinse-off oil; exact oils and concentrations not extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-1",

@@ -57,3 +57,6 @@ Five catalog records linked to four official Middle East pages (Syndet AP+ 200/4
 
 ## LRP pass 5 — 2026-12-15
 Reviewed remaining 11 records. Nine linked to manufacturer pages, six with candidate key ingredients; three linked records have no adopted ingredients (pediatric spray partial identity, UVAIR unspecified shade, possible supramolecular cleanser mismatch). Two records unresolved (Effaclar refill, legacy Lipikar AP+). Official African Mela B3 cream data is not confirmed Saudi formula. UVAIR shade-specific INCI distinguished. First manufacturer search pass complete, not full clinical/commercial verification. Stats: {"records":33,"manufacturerLinked":31,"withIngredients":27,"ready":0}. No recommendations enabled.
+
+## Eucerin pass 1 — 2026-12-15
+Nine of 17 records enriched with partial official Middle East manufacturer evidence: three Even Pigment Perfector, four UreaRepair and two AtopiControl. Explicit 5% and 10% urea strengths recorded; other concentrations unknown. Manufacturer cumulative Thiamidol four applications/day instruction recorded separately, not activated as clinical rule. Full INCI, local package matching, clinical review and stock/price checks pending. No recommendations enabled.
