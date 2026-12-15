@@ -14333,7 +14333,7 @@
       "variant": {
         "size": 24,
         "unit": "ampoules",
-        "sku": null
+        "sku": "240851"
       },
       "categories": [
         "hair"
@@ -14343,7 +14343,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/foltene/c/991060",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/240851/foltene-hair-ampoules-women-24-ampolues",
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14357,7 +14357,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/240851/foltene-hair-ampoules-women-24-ampolues",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-2",
@@ -14390,7 +14400,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/stay-focused-products/c/5502296",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-3",
@@ -14423,7 +14443,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/hair-care/hair-nourishment/hair-ampoules-and-spray/c/300506?page=2",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-4",
@@ -14456,7 +14486,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/hair-care/hair-nourishment/hair-ampoules-and-spray/c/300506?page=2",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-5",
@@ -14489,7 +14529,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/hair-care/shampoo-and-conditioner/shampoo/c/300401?page=16",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-6",
@@ -14522,7 +14572,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/foltene/c/991060",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "foltene-draft-7",
@@ -14588,7 +14648,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/foltene/c/991060",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "priorin-draft-1",
@@ -14622,7 +14692,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/priorin/c/992105",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "priorin-draft-2",
@@ -14655,7 +14735,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/priorin/c/992105",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "priorin-draft-3",
@@ -14664,7 +14754,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "103442"
       },
       "categories": [
         "hair"
@@ -14674,7 +14764,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/103442/priorin-l-liquid-spray-strength-hair-50-ml",
         "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14688,7 +14778,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/hair-care-offers/c/hair-care-offers-page",
+          "signal": "add_to_cart",
+          "snapshotAge": "1 week",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "priorin-draft-4",
@@ -14721,7 +14821,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/priorin/c/992105",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "priorin-draft-5",
@@ -14755,7 +14865,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/priorin/c/992105",
+          "signal": "listing_only",
+          "snapshotAge": "3 weeks",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "dex-baby-250868",
@@ -20537,7 +20657,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/240848/foltene-eye-lash-eyebrow-serum-extra-volume-and-longer-6-5-ml",
+          "signal": "listing_only",
+          "snapshotAge": "3 months",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
       }
     }
   ]
