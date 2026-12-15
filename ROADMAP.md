@@ -65,3 +65,6 @@ AI chatbot, photo diagnosis, patient accounts or stored health data, unrelated s
 4. Integrate existing-products, budget, rationale, avoid and follow-up features into results.
 5. Regression, independent review, personal testing, then approved pilot.
 6. Maintain the catalog and evidence rules after release.
+
+## Manufacturer-first source policy — approved 2026-12-15
+For product identity, formulation, disclosed concentrations, labeled indications and directions, prioritize the official Saudi/Middle East manufacturer site, then the official global site with market differences flagged. Confirm local packaging/label when formulations conflict or exact variant matching is uncertain; the actual local label takes precedence for the marketed formulation. Use independent clinical guidelines and evidence to evaluate efficacy, safety and matching rather than treating manufacturer marketing as proof. Use SFDA for regulatory identity and Al-Dawaa primarily for commercial SKU, listed sizes, regular price and availability. Keep missing values unknown, date and cite each source, do not assume regional equivalence or live stock. Own-brand label gaps remain open. Alternative brands remain paused; recommendations remain disabled pending review.
