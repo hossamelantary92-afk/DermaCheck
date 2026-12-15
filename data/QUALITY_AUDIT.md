@@ -162,3 +162,6 @@ Ten previously pending records reviewed and Atoderm Intensive Baume 200 ml refre
 
 ## Vichy direct retailer identity pass — 2026-12-15
 14 records assessed, including 12 exact retailer product pages and two category listings. Indexed evidence only; no live stock, price or clinical eligibility changes. Earlier conversational batch not imported without source revalidation. No new products.
+
+## Vichy remaining retail evidence — 2026-12-15
+14 remaining records assessed from indexed Al-Dawaa pages: four cart signals, three quantity controls and seven listing-only. Six SKU/product URLs matched; Aminexil Regen Booster name normalized. Explicit historical reference prices for Dry Hair 200 ml (102.91), Oily Hair 200 ml (97.30), Mineral 89 50 ml (149.94), and deodorant variants (77.89) consistent with existing values; no price changes. No live stock or clinical eligibility verified. Vichy 28/28 preliminary retail review, not complete inventory coverage.

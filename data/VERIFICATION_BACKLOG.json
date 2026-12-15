@@ -2571,7 +2571,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional ingredient list and indexed description; 1% salicylic acid in indexed description; selenium strength not confirmed in regional page."
+      "formulationNote": "Regional ingredient list and indexed description; 1% salicylic acid in indexed description; selenium strength not confirmed in regional page.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/vichy-and-lrp-products/c/5501148",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-2",
@@ -2580,17 +2587,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "208745"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional 200 ml page; labeled two-minute contact, three times weekly for four weeks, then once weekly maintenance."
+      "formulationNote": "Regional 200 ml page; labeled two-minute contact, three times weekly for four weeks, then once weekly maintenance.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/hair-care/shampoo-and-conditioner/shampoo/c/300401",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-3",
@@ -2609,7 +2621,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional 200 ml INCI; manufacturer claim concerns breakage, not demonstrated treatment of androgenetic alopecia."
+      "formulationNote": "Regional 200 ml INCI; manufacturer claim concerns breakage, not demonstrated treatment of androgenetic alopecia.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/banners/vichy-and-lrp-products/c/5501148",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-4",
@@ -2618,36 +2637,46 @@
       "variant": {
         "size": 250,
         "unit": "ml",
-        "sku": null
+        "sku": "226965"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional 250 ml INCI; manufacturer consumer study concerns full range, not isolated shampoo."
+      "formulationNote": "Regional 250 ml INCI; manufacturer consumer study concerns full range, not isolated shampoo.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-5",
       "brand": "Vichy",
-      "name": "Dercos Aminexil Regain",
+      "name": "Dercos Aminexil Regen Booster Hair Renewal Serum",
       "variant": {
         "size": 90,
         "unit": "ml",
-        "sku": null
+        "sku": "243959"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/243959/vichy-dercos-aminexil-regen-booster-hair-renewal-serum-90-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-6",
@@ -2656,17 +2685,22 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "226967"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional 100 ml leave-on concentrate, candidate match to spray; contains fragrance."
+      "formulationNote": "Regional 100 ml leave-on concentrate, candidate match to spray; contains fragrance.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-7",
@@ -2675,17 +2709,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "208752"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Regional indexed title and package image support 200 ml identity; ingredient list not extracted."
+      "formulationNote": "Regional indexed title and package image support 200 ml identity; ingredient list not extracted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/208752/vichy-dercos-oil-control-shampoo-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-8",
@@ -2704,7 +2743,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-9",
@@ -2723,7 +2769,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official page lists 50 ml packaging and explicitly states alcohol and fragrance free. 89% refers to volcanic water, not HA."
+      "formulationNote": "Official page lists 50 ml packaging and explicitly states alcohol and fragrance free. 89% refers to volcanic water, not HA.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "quantity_control",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-10",
@@ -2766,7 +2819,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "50 ml; no fragrance listed in INCI; contains iodopropynyl butylcarbamate."
+      "formulationNote": "50 ml; no fragrance listed in INCI; contains iodopropynyl butylcarbamate.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-12",
@@ -2785,7 +2845,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "50 ml; 72h is manufacturer claim."
+      "formulationNote": "50 ml; 72h is manufacturer claim.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-13",
@@ -2804,7 +2871,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "50 ml; INCI lists fragrance despite image caption describing no fragrance; verify local label."
+      "formulationNote": "50 ml; INCI lists fragrance despite image caption describing no fragrance; verify local label.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-14",
@@ -2823,7 +2897,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "50 ml; pearl pigments and LHA listed, no independent lightening efficacy established."
+      "formulationNote": "50 ml; pearl pigments and LHA listed, no independent lightening efficacy established.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-15",
@@ -2832,17 +2913,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "208743"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate Invisible Resist, not confirmed same as generic Homme record; English marketing description mentions additional aluminum salt absent from composition; do not adopt that claim."
+      "formulationNote": "Candidate Invisible Resist, not confirmed same as generic Homme record; English marketing description mentions additional aluminum salt absent from composition; do not adopt that claim.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/208743/vichy-roll-on-deodorant-homme-72-hour-anti-perspirant-men-50-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "vichy-draft-16",

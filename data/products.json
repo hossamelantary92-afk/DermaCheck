@@ -6949,7 +6949,15 @@
         "fragranceListed": true
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/vichy-and-lrp-products/c/5501148",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -6959,7 +6967,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "208745"
       },
       "categories": [
         "hair"
@@ -6969,7 +6977,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/208745/manifest.webmanifest",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7017,7 +7025,15 @@
         "fragranceListed": true
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/hair-care/shampoo-and-conditioner/shampoo/c/300401",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7081,7 +7097,15 @@
         "fragranceListed": true
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/vichy-and-lrp-products/c/5501148",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -7091,7 +7115,7 @@
       "variant": {
         "size": 250,
         "unit": "ml",
-        "sku": null
+        "sku": "226965"
       },
       "categories": [
         "hair"
@@ -7101,7 +7125,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/226965/vichy-dercos-densi-solutions-hair-thickening-shampoo-250-ml",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7149,17 +7173,25 @@
         "fragranceListed": true
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
       "id": "vichy-draft-5",
       "brand": "Vichy",
-      "name": "Dercos Aminexil Regain",
+      "name": "Dercos Aminexil Regen Booster Hair Renewal Serum",
       "variant": {
         "size": 90,
         "unit": "ml",
-        "sku": null
+        "sku": "243959"
       },
       "categories": [
         "hair"
@@ -7169,7 +7201,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/243959/vichy-dercos-aminexil-regen-booster-hair-renewal-serum",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7187,7 +7219,15 @@
       "audit": {
         "formulationStatus": "exact_manufacturer_variant_not_found",
         "reviewedDate": "2026-12-15",
-        "note": "Exact Aminexil Regain 90 ml official match not established; do not substitute Clinical 5."
+        "note": "Exact Aminexil Regain 90 ml official match not established; do not substitute Clinical 5.",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/243959/vichy-dercos-aminexil-regen-booster-hair-renewal-serum-90-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -7197,7 +7237,7 @@
       "variant": {
         "size": 100,
         "unit": "ml",
-        "sku": null
+        "sku": "226967"
       },
       "categories": [
         "hair"
@@ -7207,7 +7247,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/226967/vichy-dercos-densi-solutions-hair-recreating-spray-100-ml",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7259,7 +7299,15 @@
         "fragranceListed": true
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7269,7 +7317,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "208752"
       },
       "categories": [
         "hair"
@@ -7279,7 +7327,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/208752/vichy-dercos-oil-control-shampoo-200-ml",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7305,7 +7353,15 @@
         "note": "Regional indexed title and package image support 200 ml identity; ingredient list not extracted."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/208752/vichy-dercos-oil-control-shampoo-200-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -7343,7 +7399,15 @@
       "audit": {
         "formulationStatus": "exact_manufacturer_variant_not_found",
         "reviewedDate": "2026-12-15",
-        "note": "Exact dry hair refill 390 ml not established; do not transfer bottled formula."
+        "note": "Exact dry hair refill 390 ml not established; do not transfer bottled formula.",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -7399,7 +7463,15 @@
         "note": "Official page lists 50 ml packaging and explicitly states alcohol and fragrance free. 89% refers to volcanic water, not HA."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/vichy/c/992702",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7532,7 +7604,15 @@
         "note": "50 ml; no fragrance listed in INCI; contains iodopropynyl butylcarbamate."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -7597,7 +7677,15 @@
         "note": "50 ml; 72h is manufacturer claim."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7654,7 +7742,15 @@
         "note": "50 ml; INCI lists fragrance despite image caption describing no fragrance; verify local label."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7727,7 +7823,15 @@
         "note": "50 ml; pearl pigments and LHA listed, no independent lightening efficacy established."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/vichy-products/c/5502079",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -7737,7 +7841,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "208743"
       },
       "categories": [
         "sweat"
@@ -7747,7 +7851,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/vichy/c/992702",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/208743/vichy-roll-on-deodorant-homme-72-hour-anti-perspirant-men-50-ml",
         "provenance": "Indexed Arabic retailer catalog crawled approximately two weeks before access; crossed-out original price when discounted, otherwise listed non-promotional price; live stock and price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -7788,7 +7892,15 @@
         "note": "Candidate Invisible Resist, not confirmed same as generic Homme record; English marketing description mentions additional aluminum salt absent from composition; do not adopt that claim."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/208743/vichy-roll-on-deodorant-homme-72-hour-anti-perspirant-men-50-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
