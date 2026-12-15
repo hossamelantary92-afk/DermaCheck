@@ -72,3 +72,6 @@ Eight records enriched: four with selected official UAE INCI ingredients (H2O, I
 
 ## Bioderma pass 3 — 2026-12-15
 Seven Atoderm records linked to official UAE sources: Gel Douche 500/1000 ml (BI548), Intensive Gel Moussant (BI731) and generic ultra-soothing gel candidate, SOS Spray (BI732), generic Pain candidate (BI474), Intensive Eye identity only. Six records contain selected INCI ingredients, including candidate variants. Fragrance distinctions recorded; Pain contains soap salts. Intensive Eye direct page inaccessible. Local label match, exact variant sizes and independent review pending. No prices or stock changed; recommendations disabled.
+
+## Bioderma pass 4 — 2026-12-15
+Remaining eight records reviewed against retrieved official UAE pages. Six contain selected ingredient information (including Hydrabio range-only evidence); two identity only (Brume SPF50+ direct access failed, tinted Aquafluide shade formula not retrieved). Cicabio BI561 is not assumed equivalent to Creme+. All local labels, clinical review, prices and stock remain pending. Stats: {"records":27,"linked":27,"ingredients":20}. Recommendations disabled.

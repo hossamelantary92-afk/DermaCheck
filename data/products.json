@@ -3259,7 +3259,51 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/pigmentbio/c-concentrate"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycolic acid",
+            "percent": null
+          },
+          {
+            "name": "Ascorbyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Azelaic acid",
+            "percent": null
+          },
+          {
+            "name": "Tocopheryl acetate",
+            "percent": null
+          },
+          {
+            "name": "Licorice root extract",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI758",
+        "fragranceListed": true,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Selected INCI; concentrations undisclosed in retrieved page."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-4",
@@ -3340,7 +3384,27 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/serum"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          }
+        ],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official range description only; exact formula not retrieved."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-6",
@@ -3484,7 +3548,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/photoderm/spot-age-spf50"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Diethylhexyl butamido triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Diethylamino hydroxybenzoyl hexyl benzoate",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Ascorbyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Tocopherol",
+            "percent": null
+          }
+        ],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Selected INCI from current page; separate official older page exists; local edition pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-9",
@@ -3517,7 +3621,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/ar/mntjatna/photoderm/brwm-ghyr-mryy-spf50"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "SPF50+ identity supported by indexed title; direct page inaccessible, no formula adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-10",
@@ -3620,7 +3739,59 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/cicabio/creme"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Zinc oxide (nano)",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Asiaticoside",
+            "percent": null
+          },
+          {
+            "name": "Madecassic acid",
+            "percent": null
+          },
+          {
+            "name": "Asiatic acid",
+            "percent": null
+          },
+          {
+            "name": "Acetyl dipeptide-1 cetyl ester",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI561",
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate regional Creme formula; 100 ml pack match pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-12",
@@ -3797,7 +3968,59 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/cicabio/creme"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Zinc oxide (nano)",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Asiaticoside",
+            "percent": null
+          },
+          {
+            "name": "Madecassic acid",
+            "percent": null
+          },
+          {
+            "name": "Asiatic acid",
+            "percent": null
+          },
+          {
+            "name": "Acetyl dipeptide-1 cetyl ester",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI561",
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate regional Creme formula; 40 ml pack match pending; not Creme+."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-15",
@@ -3900,7 +4123,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/photoderm/aquafluide-spf50"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official page lists light and golden tinted variants but retrieved BI642 INCI is invisible version; do not assign to tinted record."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-17",
@@ -4599,7 +4837,47 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sensibio/gel-moussant"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Sodium cocoamphoacetate",
+            "percent": null
+          },
+          {
+            "name": "Sodium lauroyl sarcosinate",
+            "percent": null
+          },
+          {
+            "name": "Coco-glucoside",
+            "percent": null
+          },
+          {
+            "name": "Glyceryl oleate",
+            "percent": null
+          },
+          {
+            "name": "Propanediol",
+            "percent": null
+          },
+          {
+            "name": "Tocopherol",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI722",
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Soap-free rinse-off cleanser; manufacturer describes unfragranced; 500 ml local match pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-31",
