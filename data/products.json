@@ -4357,7 +4357,15 @@
         "note": "500 ml catalog variant; rinse-off; official regional formula."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -4520,7 +4528,15 @@
         "note": "Candidate regional Creme formula; 40 ml pack match pending; not Creme+."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -4819,7 +4835,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "227128"
       },
       "categories": [
         "skin",
@@ -4830,7 +4846,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/227128/bioderma-atoderm-intensive-baume-200-ml",
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -4899,7 +4915,15 @@
         "note": "Manufacturer labels once or twice daily, family except premature infants."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -5049,7 +5073,15 @@
         "note": "Soap-free rinse-off cleanser for combination/oily skin according to manufacturer. Manufacturer says latest online formulation may differ from stock; consult local packaging."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502489",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -5170,7 +5202,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "256461"
       },
       "categories": [
         "skin",
@@ -5181,7 +5213,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/256461/bioderma-atoderm-sos-spray-anti-itching-dry-to-irritated-skin-200-ml",
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -5234,7 +5266,15 @@
         "note": "Manufacturer states unfragranced; independent efficacy review pending."
       },
       "audit": {
-        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+        "formulationStatus": "manufacturer_documented_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -5282,7 +5322,15 @@
         "note": "Official range confirms Hydra cleanser identity only."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_identity_only"
+        "formulationStatus": "partial_manufacturer_identity_only",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -5356,7 +5404,15 @@
         "note": "1000 ml catalog variant; rinse-off; official regional formula."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -5366,7 +5422,7 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "242063"
       },
       "categories": [
         "skin"
@@ -5376,7 +5432,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/push-notification/beauty-care-offers/c/5504487",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/242063/bioderma-sensibio-cleansing-foaming-gel-sensitive-skin-500-ml",
         "provenance": "Indexed retailer listing crawled roughly 1–4 weeks before access; exact SKU and stock not verified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -5429,7 +5485,15 @@
         "note": "Soap-free rinse-off cleanser; manufacturer describes unfragranced; 500 ml local match pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -16253,7 +16317,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16373,7 +16444,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16413,7 +16491,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16630,7 +16715,7 @@
       "variant": {
         "size": 75,
         "unit": "ml",
-        "sku": null
+        "sku": "233271"
       },
       "categories": [
         "body"
@@ -16640,7 +16725,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/233271/bioderma-pigmentbio-sensitive-areas-brightening-dark-spots-cream-75-ml",
         "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit historical Was price. Exact SKU and live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -16660,7 +16745,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16752,7 +16844,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -16792,7 +16891,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {

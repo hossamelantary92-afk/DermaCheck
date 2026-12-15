@@ -1,8 +1,8 @@
 # Verification summary — 2026-12-15
 377 provisional records; availability-first review.
 
-- SKU_missing: 289
-- exact_retailer_url_missing: 291
+- SKU_missing: 285
+- exact_retailer_url_missing: 287
 - regular_price_not_currently_verified: 206
 - live_stock_unverified: 374
 - manufacturer_ingredients_missing_or_unconfirmed: 258

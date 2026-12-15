@@ -153,3 +153,6 @@ Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exa
 
 ## Bioderma first availability pass — 2026-12-15
 18 existing records reviewed against indexed retailer pages: seven historical sold-out signals, eight explicit cart signals and three quantity-control signals. Eight exact SKU identities reconciled and six historical original prices recorded. Photoderm legacy Spot-Age and tinted Aquafluide sold out last week; XDefense invisible quantity control three weeks ago. Do not exclude the full Photoderm line. No live stock verified; no new records or recommendations.
+
+## Bioderma second availability pass — 2026-12-15
+14 further records checked using indexed Al-Dawaa snippets: eight explicit cart signals, six listing-only. Four exact product URLs/SKUs reconciled from individual indexed pages. No live stock or new prices verified. No recommendations enabled.

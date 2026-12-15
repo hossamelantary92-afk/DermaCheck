@@ -1654,7 +1654,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "500 ml catalog variant; rinse-off; official regional formula."
+      "formulationNote": "500 ml catalog variant; rinse-off; official regional formula.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-13",
@@ -1699,7 +1706,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Candidate regional Creme formula; 40 ml pack match pending; not Creme+."
+      "formulationNote": "Candidate regional Creme formula; 40 ml pack match pending; not Creme+.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-15",
@@ -1803,17 +1817,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "227128"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer labels once or twice daily, family except premature infants."
+      "formulationNote": "Manufacturer labels once or twice daily, family except premature infants.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-20",
@@ -1856,7 +1875,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Soap-free rinse-off cleanser for combination/oily skin according to manufacturer. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      "formulationNote": "Soap-free rinse-off cleanser for combination/oily skin according to manufacturer. Manufacturer says latest online formulation may differ from stock; consult local packaging.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502489",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-22",
@@ -1910,17 +1936,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "256461"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer states unfragranced; independent efficacy review pending."
+      "formulationNote": "Manufacturer states unfragranced; independent efficacy review pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-25",
@@ -1939,7 +1970,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official range confirms Hydra cleanser identity only."
+      "formulationNote": "Official range confirms Hydra cleanser identity only.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-26",
@@ -1958,7 +1996,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "1000 ml catalog variant; rinse-off; official regional formula."
+      "formulationNote": "1000 ml catalog variant; rinse-off; official regional formula.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-27",
@@ -1967,17 +2012,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "242063"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Soap-free rinse-off cleanser; manufacturer describes unfragranced; 500 ml local match pending."
+      "formulationNote": "Soap-free rinse-off cleanser; manufacturer describes unfragranced; 500 ml local match pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-31",
@@ -6606,7 +6656,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-3",
@@ -6663,7 +6720,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-6",
@@ -6682,7 +6746,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-7",
@@ -6791,17 +6862,22 @@
       "variant": {
         "size": 75,
         "unit": "ml",
-        "sku": null
+        "sku": "233271"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=3",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-13",
@@ -6846,7 +6922,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?currentPage=2&page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-15",
@@ -6865,7 +6948,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-deals/c/5502410",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-16",
