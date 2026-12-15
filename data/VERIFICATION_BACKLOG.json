@@ -4952,10 +4952,10 @@
       "issues": [
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Current light cream candidate; legacy Optimale equivalence unresolved."
     },
     {
       "id": "avene-draft-18",
@@ -4974,7 +4974,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Current SPF30 family does not establish legacy SPF20 formula."
     },
     {
       "id": "avene-draft-19",
@@ -5009,10 +5009,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Two official lists differ; only shared selected ingredients recorded, exact local formulation unresolved."
     },
     {
       "id": "avene-draft-21",
@@ -5026,10 +5026,10 @@
       "issues": [
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Candidate lip balm; stick size and local formula not confirmed."
     },
     {
       "id": "avene-draft-22",
@@ -5045,10 +5045,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "25% refers to branded complex, not pure dimethicone. Manufacturer specifies healed skin; local label and independent review pending."
     },
     {
       "id": "avene-draft-23",
@@ -5083,10 +5083,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official 400 ml XeraCalm AD candidate; retailer generic name needs local match. Manufacturer states fragrance-free."
     },
     {
       "id": "avene-draft-25",
@@ -5102,10 +5102,10 @@
         "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Candidate eye care; HA concentration not disclosed in retrieved excerpt."
     },
     {
       "id": "avene-draft-26",
@@ -5119,10 +5119,10 @@
       "issues": [
         "regular_price_missing",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Candidate cellular renewal cream; distinguish gel and night cream variants."
     },
     {
       "id": "avene-draft-27",
@@ -5136,10 +5136,10 @@
       "issues": [
         "regular_price_not_currently_verified",
         "live_stock_unverified",
-        "manufacturer_ingredients_missing_or_unconfirmed",
+        "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Acid concentrations not disclosed; manufacturer comparative ex vivo claim is not clinical superiority evidence."
     },
     {
       "id": "avene-draft-28",
@@ -5158,7 +5158,7 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Official product identity candidate; ingredient excerpt insufficient."
     },
     {
       "id": "avene-draft-29",

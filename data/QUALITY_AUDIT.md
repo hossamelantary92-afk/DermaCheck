@@ -123,3 +123,6 @@ Added 13 Ducray, six Filorga and one Foltene provisional product/size listings b
 
 ## Own-brand identity and price reconciliation — 2026-12-15
 Arola anti-dandruff dry/normal fragrance-free 200 ml exact SKU 250368 reconciled; historical sold-out evidence, active ingredient unknown. Dexpanthenol nipple cream 30 ml title corrected. Five explicit original prices recovered from indexed retailer offers. No new products or clinical claims. Direct product access failed; full INCI still unknown. User will assist only with prices; pause catalog expansion and prioritize non-price evidence. Separate price review CSV created.
+
+## Avène expanded catalog quality pass — 2026-12-15
+Ten records linked to official UK/US sources; eight with selected ingredient evidence. Hand cream official lists conflict, shared ingredients only; Hydrance SPF20 not equated with SPF30. Scar gel 25% refers to silicone complex, eye cream niacinamide 6%, cellular renewal cream HA 0.2% and niacinamide 6%. Local label and clinical review pending. No prices or stock changed, no recommendations enabled.

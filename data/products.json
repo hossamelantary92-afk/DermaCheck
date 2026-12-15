@@ -12947,9 +12947,28 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/hydrance-light-hydrating-cream-3282770399905-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Cohederm complex",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Current light cream candidate; legacy Optimale equivalence unresolved."
       }
     },
     {
@@ -12987,9 +13006,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/range/hydrance"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Current SPF30 family does not establish legacy SPF20 formula."
       }
     },
     {
@@ -13067,9 +13096,37 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.aveneusa.com/skin-care/hand-care/cold-cream-concentrated-hand-cream-50ml",
+          "https://www.aveneusa.com/cold-cream-concentrated-hand-cream?bvstate=pg%3A3%2Fct%3Ar"
+        ],
+        "market": "US",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Beeswax",
+            "percent": null
+          },
+          {
+            "name": "Bisabolol",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Two official lists differ; only shared selected ingredients recorded, exact local formulation unresolved."
       }
     },
     {
@@ -13107,9 +13164,44 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.aveneusa.com/holidays/cold-cream-lip-balm"
+        ],
+        "market": "US",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Castor seed oil",
+            "percent": null
+          },
+          {
+            "name": "Beeswax",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Jojoba seed oil",
+            "percent": null
+          },
+          {
+            "name": "Bisabolol",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate lip balm; stick size and local formula not confirmed."
       }
     },
     {
@@ -13147,9 +13239,33 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.aveneusa.com/collections/cicalfate/cicalfate-scar-gel",
+          "https://www.avene.co.uk/p/cicalfate-remodeling-scar-gel-3282771000985-b5405ca4"
+        ],
+        "market": "UK/US",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Dermo-Silicone Complex",
+            "percent": 25
+          },
+          {
+            "name": "C+-Restore",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "25% refers to branded complex, not pure dimethicone. Manufacturer specifies healed skin; local label and independent review pending."
       }
     },
     {
@@ -13227,9 +13343,40 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/xeracalm-a-d-huile-lavante-relipidante-3282770389883-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Decyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Aquaphilus dolomiae extract",
+            "percent": null
+          },
+          {
+            "name": "Evening primrose oil/palm oil aminopropanediol esters",
+            "percent": null
+          },
+          {
+            "name": "Jojoba seed oil",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official 400 ml XeraCalm AD candidate; retailer generic name needs local match. Manufacturer states fragrance-free."
       }
     },
     {
@@ -13267,9 +13414,32 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/hyaluron-activ-b3-triple-correction-eye-care-3282770153217-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": 6
+          },
+          {
+            "name": "Hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Dextran sulfate",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate eye care; HA concentration not disclosed in retrieved excerpt."
       }
     },
     {
@@ -13307,9 +13477,28 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "unknown",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/hyaluron-activ-b3-cellular-renewal-cream-3282770153187-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": 6
+          },
+          {
+            "name": "Hyaluronic acid (high and low molecular weight)",
+            "percent": 0.2
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate cellular renewal cream; distinguish gel and night cream variants."
       }
     },
     {
@@ -13347,9 +13536,32 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cleanance-a-h-a-exfoliating-serum-3282770390469-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Lactic acid",
+            "percent": null
+          },
+          {
+            "name": "Succinic acid",
+            "percent": null
+          },
+          {
+            "name": "Avène thermal spring water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Acid concentrations not disclosed; manufacturer comparative ex vivo claim is not clinical superiority evidence."
       }
     },
     {
@@ -13387,9 +13599,19 @@
       "audit": {
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
-        "formulationStatus": "unverified",
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
         "priceStatus": "historical_candidate",
         "availabilityStatus": "live_unverified"
+      },
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cleanance-micellar-water-3282770390315-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Official product identity candidate; ingredient excerpt insufficient."
       }
     },
     {
