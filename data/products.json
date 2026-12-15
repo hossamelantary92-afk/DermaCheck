@@ -12482,7 +12482,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-2",
@@ -12516,7 +12526,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-type/dry-skin/c/200301",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-3",
@@ -12525,7 +12545,7 @@
       "variant": {
         "size": 450,
         "unit": "ml",
-        "sku": null
+        "sku": "509439"
       },
       "categories": [
         "skin",
@@ -12536,7 +12556,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/509439/oilatum-rich-moisturising-cream-dry-skin-450-ml",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12550,7 +12570,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/509439/oilatum-rich-moisturising-cream-dry-skin-450-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-4",
@@ -12570,7 +12600,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
-        "productUrl": "https://www.al-dawaa.com/ar/p/509440/oilatum-body-wash-hydrating-dry-skin-250-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/509440/oilatum-body-wash-hydrating-dry-skin-250-ml",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12584,7 +12614,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/509440/oilatum-body-wash-hydrating-dry-skin-250-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-5",
@@ -12618,7 +12658,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=18",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-6",
@@ -12651,7 +12701,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/beauty-care/c/5507001?page=88",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-7",
@@ -12684,7 +12744,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/kids-sunscreen/c/200202",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-8",
@@ -12718,7 +12788,14 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "identityCandidate": {
+          "sku": "511412",
+          "url": "https://www.al-dawaa.com/en/p/511412/oilatum-baby-head-to-toe-wash-gentle-cleanser-300ml",
+          "note": "Page title Bath Bubbles, URL head-to-toe wash, different SKU from existing 509446; exact identity unresolved."
+        }
+      }
     },
     {
       "id": "oilatum-draft-9",
@@ -12727,7 +12804,7 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "509442"
       },
       "categories": [
         "skin",
@@ -12738,7 +12815,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/509442/oilatum-intense-hydrating-cleanser-eczema-prone-skin-200-ml/",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12752,7 +12829,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/509442/oilatum-intense-hydrating-cleanser-eczema-prone-skin-200-ml/",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-10",
@@ -12785,7 +12872,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-care-offers/c/2011?page=22",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-11",
@@ -12818,7 +12915,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=30",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-12",
@@ -12827,7 +12934,7 @@
       "variant": {
         "size": 75,
         "unit": "g",
-        "sku": null
+        "sku": "511550"
       },
       "categories": [
         "skin"
@@ -12837,7 +12944,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/oilatum/c/991889",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/511550/oilatum-face-cream-nourishing-dry-skin-75",
         "provenance": "Al-Dawaa indexed catalog, crawled approximately 2–3 weeks before access; explicit pre-discount price; live price and inventory unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12851,7 +12958,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/511550/oilatum-face-cream-nourishing-dry-skin-75",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-13",
@@ -12884,7 +13001,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/sunscreen/c/200201?page=8",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-14",
@@ -12917,7 +13044,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=6",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-15",
@@ -12950,7 +13087,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=97",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-16",
@@ -12959,19 +13106,19 @@
       "variant": {
         "size": 200,
         "unit": "g",
-        "sku": null
+        "sku": "509447"
       },
       "categories": [
         "skin",
         "body"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 109.5,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/promotions/c/55?page=227",
-        "productUrl": null,
-        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/509447/oilatum-soothing-moisture-rich-cream-for-babies-200-gm",
+        "provenance": "Al-Dawaa indexed listing; regular price unverified; explicit historical Was price from https://www.al-dawaa.com/ar/p/509447/oilatum-soothing-moisture-rich-cream-for-babies-200-gm",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12984,7 +13131,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/509447/oilatum-soothing-moisture-rich-cream-for-babies-200-gm",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-17",
@@ -12993,19 +13151,19 @@
       "variant": {
         "size": 475,
         "unit": "g",
-        "sku": null
+        "sku": "511547"
       },
       "categories": [
         "skin",
         "body"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 249.9,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=9",
-        "productUrl": null,
-        "provenance": "Al-Dawaa indexed listing; regular price unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/511547/oilatum-intense-cream-dry-skin-475",
+        "provenance": "Al-Dawaa indexed listing; regular price unverified; explicit historical Was price from https://www.al-dawaa.com/ar/p/511547/oilatum-intense-cream-dry-skin-475",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -13018,7 +13176,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/511547/oilatum-intense-cream-dry-skin-475",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "filorga-draft-1",

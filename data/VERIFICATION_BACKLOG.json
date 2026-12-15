@@ -18,7 +18,8 @@
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
-        "own_brand_packaging_logo_verification_pending"
+        "own_brand_packaging_logo_verification_pending",
+        "retailer_variant_identity_pending"
       ],
       "formulationNote": null,
       "availabilityEvidence": {
@@ -4960,7 +4961,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-2",
@@ -4979,7 +4987,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-type/dry-skin/c/200301",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-3",
@@ -4988,17 +5003,22 @@
       "variant": {
         "size": 450,
         "unit": "ml",
-        "sku": null
+        "sku": "509439"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/509439/oilatum-rich-moisturising-cream-dry-skin-450-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-4",
@@ -5015,7 +5035,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/509440/oilatum-body-wash-hydrating-dry-skin-250-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-5",
@@ -5032,7 +5059,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=18",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-6",
@@ -5051,7 +5085,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/magazine-offers/beauty-care/c/5507001?page=88",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-7",
@@ -5070,7 +5111,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/kids-sunscreen/c/200202",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-8",
@@ -5097,17 +5145,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "509442"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/509442/oilatum-intense-hydrating-cleanser-eczema-prone-skin-200-ml/",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-10",
@@ -5126,7 +5179,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-care-offers/c/2011?page=22",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-11",
@@ -5145,7 +5205,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=30",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-12",
@@ -5154,17 +5221,22 @@
       "variant": {
         "size": 75,
         "unit": "g",
-        "sku": null
+        "sku": "511550"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/511550/oilatum-face-cream-nourishing-dry-skin-75",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-13",
@@ -5183,7 +5255,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/sunscreen/c/200201?page=8",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-14",
@@ -5202,7 +5281,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=6",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-15",
@@ -5221,7 +5307,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=97",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-16",
@@ -5230,17 +5323,22 @@
       "variant": {
         "size": 200,
         "unit": "g",
-        "sku": null
+        "sku": "509447"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "regular_price_not_currently_verified"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/509447/oilatum-soothing-moisture-rich-cream-for-babies-200-gm",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "oilatum-draft-17",
@@ -5249,17 +5347,22 @@
       "variant": {
         "size": 475,
         "unit": "g",
-        "sku": null
+        "sku": "511547"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
-        "clinical_eligibility_pending"
+        "clinical_eligibility_pending",
+        "regular_price_not_currently_verified"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/511547/oilatum-intense-cream-dry-skin-475",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "filorga-draft-1",

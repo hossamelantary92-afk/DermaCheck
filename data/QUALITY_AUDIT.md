@@ -192,3 +192,6 @@ Seven remaining records assessed. Body wash 500 ml historical sold out; two cart
 
 ## ISISPHARMA final preliminary retailer pass — 2026-12-15
 Six remaining records assessed from direct indexed Al-Dawaa product pages, five newly matched SKUs and one reconfirmation. Two cart signals from last-week indexed offers, three listing-only, one historical sold-out signal for Secalia Ultra Milk 200 ml from two-month-old snapshot. Historical original prices Hydra 117.30 and Sensitive Gel 143.75 from last-week offers supersede older snapshots 112.70 and 140.30; Eye Contour 189.75 from month-old product page. No live stock or clinical eligibility verified. 21/21 preliminary review.
+
+## Oilatum preliminary retailer pass — 2026-12-15
+16 existing records matched to indexed Al-Dawaa evidence; five newly reconciled SKU IDs (509439, 509442, 511550, 509447, 511547), one existing SKU rechecked. Last-week direct pages show baby cream 200 g sold out online and intense cream 475 g cart signal, historical Was prices 109.50 and 249.90 SAR respectively. Other 14 listing-only. Bath Bubbles 300 ml remains pending: indexed page SKU 511412 title conflicts with URL and existing SKU 509446; no merge or assignment. Brand page direct retrieval failed. No live stock, formula or clinical eligibility changes.
