@@ -3258,7 +3258,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Indexed Saudi title supports SPF50 identity only; direct page inaccessible and filter INCI not retrieved."
+      "formulationNote": "Indexed Saudi title supports SPF50 identity only; direct page inaccessible and filter INCI not retrieved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-6",
@@ -3293,17 +3300,22 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "236740"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/236740/cerave-day-facial-moisturizing-lotion-spf25-52-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-8",
@@ -3348,7 +3360,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Saudi INCI excerpt; 22-piece count pending package confirmation."
+      "formulationNote": "Saudi INCI excerpt; 22-piece count pending package confirmation.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=11",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-10",
@@ -3498,17 +3517,22 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "250988"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official 52 ml page; daily application, avoid eyes, use sunscreen in morning."
+      "formulationNote": "Official 52 ml page; daily application, avoid eyes, use sunscreen in morning.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/250988/cerave-gel-cream-control-oily-skin-52",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-17",
@@ -3595,17 +3619,22 @@
       "variant": {
         "size": 454,
         "unit": "g",
-        "sku": null
+        "sku": "245658"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/245658/cerave-moisturizing-cream-pump-454-gm",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-1",
@@ -7407,7 +7436,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-2",
@@ -7416,17 +7452,22 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "246451"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/246451/cerave-renewing-sa-cleanser-473-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-3",
@@ -7495,7 +7536,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-6",
@@ -7514,7 +7562,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=34",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-7",

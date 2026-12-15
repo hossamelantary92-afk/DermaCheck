@@ -168,3 +168,6 @@ Ten previously pending records reviewed and Atoderm Intensive Baume 200 ml refre
 
 ## CeraVe retailer identity pass — 2026-12-15
 18 existing records matched to indexed Al-Dawaa listings, including nine direct product pages and eight newly reconciled SKU IDs. Listing-only evidence, no live stock or price changes. Generic barrier cream and pump cream 454 g remain distinct pending SKU reconciliation against standard moisturizing cream. No recommendations enabled.
+
+## CeraVe remaining retail evidence — 2026-12-15
+Nine more records reviewed; four exact retailer IDs matched, three historical cart signals and six listing-only signals. Pump cream 454 g has separate SKU 245658; generic barrier cream 454 g and moisturizing cream 50 ml remain unresolved. No price, live stock or clinical eligibility changes. 27 of 29 CeraVe records reviewed preliminarily.
