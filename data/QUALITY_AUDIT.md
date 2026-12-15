@@ -54,3 +54,6 @@ Six records linked to official regional sources. Five candidate formulations; ex
 
 ## Lipikar and Toleriane pass 4 — 2026-12-15
 Five catalog records linked to four official Middle East pages (Syndet AP+ 200/400 ml candidate, Baume AP+M, Lait Urea 5+, Ultra Fluid). Published formula codes and three EANs recorded. Urea 5% explicitly documented; other concentrations unknown. Generic Syndet 400 ml identity pending. Legacy Baume AP+ not assigned AP+M formulation. Local packaging, independent clinical review and live stock pending. No recommendations enabled.
+
+## LRP pass 5 — 2026-12-15
+Reviewed remaining 11 records. Nine linked to manufacturer pages, six with candidate key ingredients; three linked records have no adopted ingredients (pediatric spray partial identity, UVAIR unspecified shade, possible supramolecular cleanser mismatch). Two records unresolved (Effaclar refill, legacy Lipikar AP+). Official African Mela B3 cream data is not confirmed Saudi formula. UVAIR shade-specific INCI distinguished. First manufacturer search pass complete, not full clinical/commercial verification. Stats: {"records":33,"manufacturerLinked":31,"withIngredients":27,"ready":0}. No recommendations enabled.

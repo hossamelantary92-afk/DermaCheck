@@ -1104,7 +1104,53 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://africa.laroche-posay.com/fr/mela-b3/mela-b3-spf30"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Africa",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "2-Mercaptonicotinoyl glycine (Melasyl)",
+            "percent": null
+          },
+          {
+            "name": "Capryloyl salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "40 ml; African manufacturer INCI; labeled morning facial/neck/decollete use. Local formula not established."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-2",
@@ -1371,7 +1417,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-dermo-pediatrics-invisible-spray-spf50-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [],
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official SPF50+ spray, UVA-PF 36; 200 ml package image identifies EAN 3337875698696. Full exact spray INCI not retrieved; do not transfer mist or lotion formula."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "lrp-draft-6",
@@ -1606,7 +1665,53 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-hydrating-cream-spf50-plus-non-perfumed"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl salicylate",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Terephthalylidene dicamphor sulfonic acid",
+            "percent": null
+          },
+          {
+            "name": "Alcohol denat.",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Fragrance-free candidate SPF50+/UVA-PF35, EAN 3337875588560, formula C210021/1; separate from UVMune hydrating cream. Reapply after sweating or towelling, avoid excessive sun exposure."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-10",
@@ -1639,7 +1744,53 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/pigmentclar/pigmentclar-for-eyes"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Caffeine",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Phenylethyl resorcinol",
+            "percent": null
+          },
+          {
+            "name": "Ascorbyl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Ferulic acid",
+            "percent": null
+          },
+          {
+            "name": "Iron oxides",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Eye-area product; manufacturer INCI. No independent efficacy conclusion."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-11",
@@ -1672,7 +1823,41 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/cicaplast/cicaplast-levres"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Panthenol",
+            "percent": null
+          },
+          {
+            "name": "Shea butter",
+            "percent": null
+          },
+          {
+            "name": "Beeswax",
+            "percent": null
+          },
+          {
+            "name": "Soybean sterols",
+            "percent": null
+          },
+          {
+            "name": "Caprylic/capric triglyceride",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Lip barrier balm; published INCI."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-12",
@@ -1705,7 +1890,12 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "note": "No exact official Effaclar Gel Refill 400 ml formulation retrieved. Do not copy bottled or Lipikar refill INCI."
+      }
     },
     {
       "id": "lrp-draft-13",
@@ -1817,7 +2007,12 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "note": "Legacy Lipikar Baume AP+ 200 ml not matched to exact official page. AP+M formulation not transferable."
+      }
     },
     {
       "id": "lrp-draft-15",
@@ -1933,7 +2128,41 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-duo-plus-m-patch"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Cellulose gum",
+            "percent": null
+          },
+          {
+            "name": "Hydrogenated poly(C6-20 olefin)",
+            "percent": null
+          },
+          {
+            "name": "Hydrogenated styrene/butadiene copolymer",
+            "percent": null
+          },
+          {
+            "name": "Mineral oil",
+            "percent": null
+          },
+          {
+            "name": "Pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "22 single-use hydrocolloid patches. Manufacturer regional page describes application to cleansed face; no independent clinical efficacy assessment."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-17",
@@ -2552,7 +2781,65 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-uvair-serum-spf50-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Diethylamino hydroxybenzoyl hexyl benzoate",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Tocopherol",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Alcohol denat.",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          },
+          {
+            "name": "Iron oxides",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Deep Natural 50 ml; shade-specific INCI; labeled reapplication every 2 hours outdoors and after swimming/sweating/towel drying."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-27",
@@ -2585,7 +2872,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-cleanser"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [],
+        "status": "partial_manufacturer_identity_only",
+        "note": "Possible Supramolecular Cleanser match, official indexed description mentions salicylic acid and niacinamide, but page title references 400 ml and catalog record is 200 ml Oil & Pore Jelly Cleanser. Direct page inaccessible; identity not established; no ingredients adopted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "lrp-draft-28",
@@ -2618,7 +2918,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-uvair-serum-spf50-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Generic listing does not identify shade. Official 50 ml line includes Non Tinted, Light Natural, Medium Natural, Deep Natural. Non Tinted EAN 3337875932349. Do not assign shade-specific formula until matched."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-29",
