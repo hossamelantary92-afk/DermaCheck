@@ -93,3 +93,6 @@ Ten remaining records assessed. Six with selected ingredients from retrieved off
 
 ## Avène sun care pass 1 — 2026-12-15
 Six sunscreen records reviewed against official UK and Philippines manufacturer pages. One 200 ml adult spray candidate has selected INCI filters and fragrance recorded; five remain identity/range-only because exact variants or formulations are unresolved (mineral fluid 40 ml is not cream 50 ml; new kids spray may differ; B-Protect range mention only; generic antioxidant cream; fragrance-free/tinted fluid not equivalent to fragranced untinted fluid). Concentrations unknown. Saudi label, SKU, price, stock and clinical eligibility unverified. No recommendations enabled.
+
+## Avène pass 2 — 2026-12-15
+Ten remaining records assessed from official UK/Kazakhstan pages. Seven have selected ingredient evidence; three identity-only (legacy Cicalfate name, Hydra cream, reformulated XeraCalm cream). Comedomed 25% branded extract, Hyaluron Activ B3 serum 1.5% HA and 6% niacinamide disclosed. Thermal water sizes kept separate. Saudi label, full INCI, SKU, price, stock and clinical review pending. No recommendations enabled. Initial manufacturer search complete. Stats: {"records":16,"linked":16,"ingredients":8}.

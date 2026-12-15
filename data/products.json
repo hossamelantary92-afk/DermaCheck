@@ -9071,7 +9071,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cicalfate-restorative-protective-cream-3282770204667-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Legacy name without +; related modern product only, no formula transferred."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-8",
@@ -9105,7 +9118,37 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cicalfate-restorative-protective-cream-3282770204681-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "C-Restore",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Avène Thermal Spring Water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate Cicalfate+ cream, local label pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-9",
@@ -9139,7 +9182,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/absorbing-repair-spray-3282770205633-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Absorbing spray distinct from protective cream; selected ingredient only."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-10",
@@ -9173,7 +9234,34 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cleanance-cleansing-gel-3282770139204-b5405ca4",
+          "https://www.avene.co.uk/p/cleanance-cleansing-gel-3282770207712-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Comedoclastin",
+            "percent": null
+          },
+          {
+            "name": "Avène Thermal Spring Water",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Product family evidence; exact 400 ml local packaging pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-11",
@@ -9206,7 +9294,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://kz.eau-thermale-avene.com/p/cleanance-hydra-uspokaivayuschij-i-vosstanavlivayuschij-krem-3282770100891-3897ea8e"
+        ],
+        "market": "Kazakhstan",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Kazakhstan soothing restorative cream candidate; not cleansing cream. No selected ingredients adopted from limited excerpt."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-12",
@@ -9239,7 +9340,26 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/cleanance-comedomed-3282770202854-b5405ca4",
+          "https://www.avene.co.uk/ingredient/comedoclastin"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Comedoclastin",
+            "percent": 25
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Candidate Comedomed; 25% refers to branded extract, not purified molecule. Manufacturer page excludes oral isotretinoin in concurrent treatment claim; no clinical rule activated."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-13",
@@ -9272,7 +9392,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/avene-thermal-spring-water-spray-3282779003131-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Avène Thermal Spring Water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "150 ml listed by manufacturer; local SKU pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-14",
@@ -9305,7 +9443,25 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/avene-thermal-spring-water-spray-3282779003124-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Avène Thermal Spring Water",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "300 ml listed by manufacturer; local SKU pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-15",
@@ -9338,7 +9494,29 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/hyaluron-activ-b3-concentrated-plumping-serum-3282770153101-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Hyaluronic acid (high and low molecular weight)",
+            "percent": 1.5
+          },
+          {
+            "name": "Niacinamide",
+            "percent": 6
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Manufacturer disclosed concentrations for candidate serum; local label pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-16",
@@ -9372,7 +9550,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/xeracalm-ad-replenishing-cream-3282770399561-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Official UK reformulated cream differs potentially from 50 ml local listing; no formula transferred."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "cetaphil-draft-1",
