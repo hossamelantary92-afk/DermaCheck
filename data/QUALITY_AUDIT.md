@@ -147,3 +147,6 @@ Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exa
 
 ## Eucerin second availability pass — 2026-12-15
 14 additional records with explicit indexed cart signals: five Even Pigment Perfector products, three sunscreen variants, UreaRepair hand/foot, Hyaluron-Filler day/night, pH5 lotion/shower oil. Three exact SKUs reconciled via individual pages; three explicit Was prices recorded. pH5 body lotion evidence three months old, remaining cart signals last-week index. No live stock verified, no line excluded. No recommendations enabled.
+
+## Eucerin follow-up retail evidence — 2026-12-15
+12 additional Eucerin records reviewed (4 cart signals, 8 listing-only), and refreshed AtopiControl Shower Oil and LRP XL Dry Touch cart evidence. Three SKU identities reconciled; three explicit historical original prices. DermoPure 400 ml cleanser and Q10 48 g not established in retrieved excerpts; remain pending. Daily Hydration SPF15 not equated with plain Daily Hydration. No live availability confirmed.

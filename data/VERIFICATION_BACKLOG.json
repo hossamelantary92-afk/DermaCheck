@@ -728,10 +728,10 @@
       ],
       "formulationNote": "Non-perfumed candidate; EAN 3337875546430; formula B205664/1; match local variant before use.",
       "availabilityEvidence": {
-        "url": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?page=3",
+        "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
         "retrievedDate": "2026-12-15",
         "snapshotAge": "1 week",
-        "signal": "listing_only",
+        "signal": "add_to_cart",
         "liveVerified": false
       }
     },
@@ -2021,7 +2021,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Two 50 ml variants for dry and normal/combination skin; exact variant unresolved."
+      "formulationNote": "Two 50 ml variants for dry and normal/combination skin; exact variant unresolved.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-draft-3",
@@ -2056,17 +2063,22 @@
       "variant": {
         "size": 250,
         "unit": "ml",
-        "sku": null
+        "sku": "235280"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official regional catalog confirms Aquaphor Ointment Body Spray 250 ml; no exact formula extracted."
+      "formulationNote": "Official regional catalog confirms Aquaphor Ointment Body Spray 250 ml; no exact formula extracted.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-draft-5",
@@ -2375,17 +2387,17 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
       "formulationNote": "Manufacturer 400 ml soap-free rinse-off oil; exact oils and concentrations not extracted.",
       "availabilityEvidence": {
-        "url": "https://www.al-dawaa.com/en/banners/eucerin-offers/c/5501060?currentPage=1",
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
         "retrievedDate": "2026-12-15",
-        "snapshotAge": "1 month",
-        "signal": "listing_only",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
         "liveVerified": false
       }
     },
@@ -5914,7 +5926,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-3",
@@ -5957,7 +5976,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-5",
@@ -6100,7 +6126,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-11",
@@ -6109,17 +6142,22 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "227131"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-12",
@@ -6128,17 +6166,22 @@
       "variant": {
         "size": 500,
         "unit": "ml",
-        "sku": null
+        "sku": "252925"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/moisturizers/cream-and-lotion/c/200701?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-13",
@@ -6157,7 +6200,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=28",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-14",
@@ -6254,7 +6304,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-18",
@@ -6273,7 +6330,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-19",
@@ -6318,7 +6382,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-21",
@@ -6337,7 +6408,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "euc-exp-20261215-22",
