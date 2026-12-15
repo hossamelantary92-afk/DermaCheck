@@ -177,3 +177,6 @@ Nine more records reviewed; four exact retailer IDs matched, three historical ca
 
 ## Cetaphil final preliminary retail pass — 2026-12-15
 Seven remaining records assessed. Body wash 500 ml historical sold out; two cart signals, one quantity control, three listing-only including candidate Ultra Hydrating Lotion 225 g (SKU 224976, equivalence to existing Intensive Lotion not established). Three exact SKU matches; lip balm SKU 224983 title 8 ml conflicts with description 8 g, unit unchanged. Historical reference prices 111.55 and 34.50 SAR recorded. No live stock or clinical eligibility verified. 29/29 preliminary review including one identity candidate.
+
+## Avène preliminary retailer review — 2026-12-15
+13 existing records assessed: two indexed cart signals and 11 listing-only signals; three retailer SKU identities reconciled. Explicit historical original prices for mineral cream 50 ml (148.35 SAR) and adult spray 200 ml (194.35 SAR) recorded. No live stock or clinical eligibility confirmed. No records added or removed.

@@ -9914,12 +9914,12 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 148.35,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201",
         "productUrl": null,
-        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified; explicit historical Was price from https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -9944,7 +9944,16 @@
         "note": "Related mineral fluid is 40 ml, not 50 ml cream. No formula transferred."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
       }
     },
     {
@@ -9954,18 +9963,18 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "200375"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 194.35,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/landing-page-1/c/landing-page-1?page=2",
-        "productUrl": null,
-        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/200375/avene-sunscreen-spray-spf-50-sensitive-skin-200-ml",
+        "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified; explicit historical Was price from https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -10019,7 +10028,16 @@
         "note": "Official 200 ml adult spray candidate; local barcode and label not confirmed. Listed EAN in URL 3282770100617."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
       }
     },
     {
@@ -10065,7 +10083,15 @@
         "note": "Official 200 ml kids spray candidate; new multi-resistant variant may differ from local listing. No ingredients transferred; age minimum not established."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10167,7 +10193,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "200363"
       },
       "categories": [
         "skin"
@@ -10177,7 +10203,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/magazine-offers/avene-offers/c/5507219",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/Magazine-offers/Skin-Care-Offers/Avene%2C-Dry-Touch-Fluid-Spf-50%2B%2C-with-Fragrance---50-Ml/p/200363",
         "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -10204,7 +10230,15 @@
         "note": "Retrieved fragrance-free and tinted fragranced variants; neither establishes exact untinted fragranced dry-touch product. No formula transferred."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/Magazine-offers/Skin-Care-Offers/Avene%2C-Dry-Touch-Fluid-Spf-50%2B%2C-with-Fragrance---50-Ml/p/200363",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10251,7 +10285,15 @@
         "note": "Legacy name without +; related modern product only, no formula transferred."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/skin-care-offers/c/5507242",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10315,7 +10357,15 @@
         "note": "Candidate Cicalfate+ cream, local label pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10428,7 +10478,15 @@
         "note": "Product family evidence; exact 400 ml local packaging pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10474,7 +10532,15 @@
         "note": "Kazakhstan soothing restorative cream candidate; not cleansing cream. No selected ingredients adopted from limited excerpt."
       },
       "audit": {
-        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/avene/c/5508037",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10577,7 +10643,15 @@
         "note": "150 ml listed by manufacturer; local SKU pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/avene/c/5507027",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -10638,7 +10712,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "243547"
       },
       "categories": [
         "skin"
@@ -10648,7 +10722,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/243547/avene-serum-hyaluron-activ-b3-30-ml",
         "provenance": "Al-Dawaa indexed catalog snippet retrieved 2026-12-15; direct brand pages inaccessible; exact SKU, stock and regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -10683,7 +10757,15 @@
         "note": "Manufacturer disclosed concentrations for candidate serum; local label pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/243547/avene-serum-hyaluron-activ-b3-30-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -14999,7 +15081,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/avene/c/990201?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15058,7 +15147,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/weekend-offers/beauty-care/c/5508001?page=3",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       },
       "manufacturerEvidence": {
         "sources": [
@@ -15373,7 +15469,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_candidate",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/sunscreen/c/200201",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
