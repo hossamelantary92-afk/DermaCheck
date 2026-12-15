@@ -3290,7 +3290,37 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/ar/mntjatna/sebium/gel-gommant"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycolic acid",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Cellulose acetate",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI459",
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Physical and acid exfoliating rinse-off product; clinical compatibility and frequency pending review. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-7",
@@ -3691,7 +3721,49 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium/hydra"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Mineral oil",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Allantoin",
+            "percent": null
+          },
+          {
+            "name": "Glycyrrhetinic acid",
+            "percent": null
+          },
+          {
+            "name": "Tocopheryl acetate",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI217",
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer directs use once or twice daily after cleansing; supportive moisturiser for skin dried by acne treatment. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-19",
@@ -3758,7 +3830,45 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/ar/mntjatna/sebium/pore-refiner"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Silica",
+            "percent": null
+          },
+          {
+            "name": "Squalane",
+            "percent": null
+          },
+          {
+            "name": "Fomes officinalis extract",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "formulaCode": null,
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer lists ingredients; independent clinical claims not evaluated. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-21",
@@ -3791,7 +3901,45 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium/gel-moussant"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Zinc sulfate",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "Lactic acid",
+            "percent": null
+          },
+          {
+            "name": "Sodium cocoamphoacetate",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI418",
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Soap-free rinse-off cleanser for combination/oily skin according to manufacturer. Manufacturer says latest online formulation may differ from stock; consult local packaging."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-22",

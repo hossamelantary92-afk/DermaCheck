@@ -63,3 +63,6 @@ Nine of 17 records enriched with partial official Middle East manufacturer evide
 
 ## Eucerin pass 2 — 2026-12-15
 Eight remaining records reviewed against official manufacturer pages; six candidate ingredient records, two identity-only records (Aquaporin, Aquaphor). New DermoPure Clinical formulas not assumed equivalent to legacy products. US Roughness Relief 10% urea candidate flagged for local label match. Eucerin initial manufacturer search covers 17/17 records; 15 have partial ingredient evidence, none clinically enabled. No prices or stock changed.
+
+## Bioderma pass 1 — 2026-12-15
+Four Sébium records enriched from official UAE manufacturer INCI pages (Hydra, Foaming Gel, Exfoliating Gel, Pore Refiner). Three explicit formula codes BI217, BI418 and BI459; fragrance listed in all four. Concentrations not disclosed. Manufacturer explicitly warns local stock may have earlier formulations. No independent clinical approval or current stock verification; recommendations remain disabled.
