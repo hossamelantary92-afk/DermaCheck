@@ -141,3 +141,6 @@ Six additional historical cart signals (Cicaplast Lips, Lipikar Baume 200/400, S
 
 ## LRP indexed availability pass — 2026-12-15
 12 further existing records reviewed: six explicit cart signals, one quantity control, one sold-out (Toleriane Ultra Fluid), four listing-only. Hydrating sunscreen SKU 204531 reconciled from exact retailer page. Age Correct tinted SKU 238598 not assigned to ambiguous Age Correct record; variant match pending. Direct page retrieval failed for several URLs; indexed snippets only, no live stock claim. No whole line declared unavailable.
+
+## Eucerin availability evidence — 2026-12-15
+Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exact indexed page. Three Eucerin historical sold-out signals (AtopiControl acute, illuminating serum, UreaRepair body lotion 5%); seven historical cart/quantity signals, one listing only. No whole line excluded. UreaRepair 5% lotion has potentially distinct variants; no SKU assigned to ambiguous body lotion. Six Eucerin exact SKU identities recorded (including existing face cream SKU). Prior LRP reported findings not independently retrieved in this pass remain pending. No live stock confirmed.
