@@ -87,3 +87,6 @@ Eight sweat/odor records enriched from official UAE composition lists. Mineral s
 
 ## CeraVe pass 1 — 2026-12-15
 Ten records linked to six official Arabia product pages using retrieved manufacturer descriptions. Selected ingredient claims only; size variants remain provisional, full INCI and concentrations not verified. SFDA 473 ml lotion barcode 3337875597395 recorded as candidate identity, not exact retailer match. No prices/stock changed; recommendations disabled.
+
+## CeraVe pass 2 — 2026-12-15
+Ten remaining records assessed. Six with selected ingredients from retrieved official Saudi/Arabia pages, one sunscreen identity only (direct page inaccessible), three unresolved exact variants (SPF25, generic barrier cream 454g, pump cream 454g). Saudi and English foaming cleanser lists differ in parabens; local label confirmation pending. Therapeutic hand cream dimethicone 1% applies only to candidate formulation. No duplicates merged without SKU evidence. No recommendations enabled.

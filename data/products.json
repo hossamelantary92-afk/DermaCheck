@@ -7591,7 +7591,63 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/ar-sa/skincare/cleansers/foaming-facial-cleanser",
+          "https://www.ceravearabia.com/en/skincare/cleansers/foaming-facial-cleanser"
+        ],
+        "market": "Saudi Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Hydrolyzed hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          },
+          {
+            "name": "Phytosphingosine",
+            "percent": null
+          },
+          {
+            "name": "Sodium lauroyl sarcosinate",
+            "percent": null
+          },
+          {
+            "name": "Cocamidopropyl hydroxysultaine",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "473 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-3",
@@ -7625,7 +7681,13 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "candidateSource": "https://www.ceravearabia.com/en/skincare",
+        "note": "Official range includes cream/refill 454 g; exact generic barrier cream identity unresolved, potential overlap with draft 8 or 20."
+      }
     },
     {
       "id": "cerave-draft-4",
@@ -7717,7 +7779,21 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/ar-sa/skincare/suncare/cerave-invisible-hydrating-fluid-sunscreen-spf-50"
+        ],
+        "market": "Saudi Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Indexed Saudi title supports SPF50 identity only; direct page inaccessible and filter INCI not retrieved."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "cerave-draft-6",
@@ -7750,7 +7826,50 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/ar-sa/skincare/moisturizers/therapeutic-hand-cream"
+        ],
+        "market": "Saudi Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Dimethicone",
+            "percent": 1
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Hydrolyzed hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Therapeutic Hand Cream candidate, not confirmed identical to Reparative 50 ml; official Saudi page declares dimethicone 1%."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-7",
@@ -7783,7 +7902,13 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "candidateSource": "https://www.ceravearabia.com/en/skincare/moisturizers/am-facial-moisturising-lotion-spf-50",
+        "note": "Official page is SPF50 not catalog SPF25; no exact match, no ingredients transferred."
+      }
     },
     {
       "id": "cerave-draft-8",
@@ -7872,7 +7997,50 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/ar-sa/skincare/acne/blemish-barrier-patches"
+        ],
+        "market": "Saudi Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Cellulose gum",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          },
+          {
+            "name": "Mineral oil",
+            "percent": null
+          }
+        ],
+        "fragranceListed": null,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Saudi INCI excerpt; 22-piece count pending package confirmation."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-10",
@@ -7961,7 +8129,63 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/ar-sa/skincare/cleansers/foaming-facial-cleanser",
+          "https://www.ceravearabia.com/en/skincare/cleansers/foaming-facial-cleanser"
+        ],
+        "market": "Saudi Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Hydrolyzed hyaluronic acid",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          },
+          {
+            "name": "Phytosphingosine",
+            "percent": null
+          },
+          {
+            "name": "Sodium lauroyl sarcosinate",
+            "percent": null
+          },
+          {
+            "name": "Cocamidopropyl hydroxysultaine",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "236 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-12",
@@ -7994,7 +8218,54 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/pm-facial-moisturizing-lotion"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official Arabia INCI and labeled nighttime face/neck application; local 52 ml pack pending."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-13",
@@ -8202,7 +8473,58 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.ceravearabia.com/en/skincare/moisturizers/oil-control-moisturising-gel-cream-for-oily-skin"
+        ],
+        "market": "Arabia",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Silica",
+            "percent": null
+          },
+          {
+            "name": "Corn starch",
+            "percent": null
+          },
+          {
+            "name": "Sodium hyaluronate",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          }
+        ],
+        "fragranceListed": false,
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official 52 ml page; daily application, avoid eyes, use sunscreen in morning."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "cerave-draft-17",
@@ -8403,7 +8725,13 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "candidateSource": "https://www.ceravearabia.com/en/skincare",
+        "note": "Exact 454 g pump variant not established; no formula transferred."
+      }
     },
     {
       "id": "avene-draft-1",
