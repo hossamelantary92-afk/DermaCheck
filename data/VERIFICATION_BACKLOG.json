@@ -20,7 +20,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=28",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-002",
@@ -65,7 +72,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/landing-page/c/66?page=24",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-004",
@@ -110,7 +124,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-006",
@@ -280,7 +301,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/arola/c/993268",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-013",
@@ -374,7 +402,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=8",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-017",
@@ -416,7 +451,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": "Fragrance-free dry/normal hair identity from retailer title; anti-dandruff active unknown."
+      "formulationNote": "Fragrance-free dry/normal hair identity from retailer title; anti-dandruff active unknown.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/hair-care/hair-concerns/hair-dandruff/c/300202?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-019",
@@ -436,7 +478,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/c/1?page=68",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-020",
@@ -453,7 +502,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/personal-care/feminine-care/intimate-wash/c/500309?page=5",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "draft-021",
@@ -625,7 +681,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/c/1?page=230",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-1",
@@ -739,7 +802,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Rinse-off face/body cleanser; manufacturer page depicts 400 ml packaging labeled 2% salicylic acid. Lather on wet hands, massage gently, rinse thoroughly."
+      "formulationNote": "Rinse-off face/body cleanser; manufacturer page depicts 400 ml packaging labeled 2% salicylic acid. Lather on wet hands, massage gently, rinse thoroughly.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/c/1?page=139",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-7",
@@ -929,7 +999,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "22 single-use hydrocolloid patches. Manufacturer regional page describes application to cleansed face; no independent clinical efficacy assessment."
+      "formulationNote": "22 single-use hydrocolloid patches. Manufacturer regional page describes application to cleansed face; no independent clinical efficacy assessment.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=38",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-17",
@@ -1003,7 +1080,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "10% supported by regional French product page; fragrance and retinyl palmitate listed in regional English INCI. Pregnancy assessment pending; no safety inference."
+      "formulationNote": "10% supported by regional French product page; fragrance and retinyl palmitate listed in regional English INCI. Pregnancy assessment pending; no safety inference.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-21",
@@ -1022,7 +1106,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/our-selection-for-you/bc-eid-aladha-offers/c/5502261",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-22",
@@ -1079,7 +1170,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+      "formulationNote": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/face-wash/c/200401?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-25",
@@ -1088,17 +1186,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "256649"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer page key-ingredient claims mention Melasyl, niacinamide and PHA but displayed INCI does not list them. Discrepancy unresolved; do not infer presence or absence in local formulation."
+      "formulationNote": "Manufacturer page key-ingredient claims mention Melasyl, niacinamide and PHA but displayed INCI does not list them. Discrepancy unresolved; do not infer presence or absence in local formulation.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/face-wash/c/200401?page=2",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-26",
@@ -5071,7 +5174,14 @@
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/250869/dexpanthenol-baby-ointment-diaper-rash-30",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "avene-draft-17",

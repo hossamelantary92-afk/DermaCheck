@@ -132,3 +132,6 @@ Reviewed nine records using retrieved official UK and US pages; five gained sele
 
 ## Own brands availability-first review — 2026-12-15
 20 records checked against indexed Al-Dawaa snapshots: 19 historical sale signals, one historical sold-out signal (Arola fragrance-free moisturizing cream 500 ml). Snapshot ages one week to three months. No live stock confirmed; no whole line confirmed unavailable. Recorded exact source, snapshot age and signal independently of live availability. No recommendation activated.
+
+## Availability review follow-up — 2026-12-15
+Reviewed remaining ten own-brand records and six LRP records using indexed retailer evidence. Own: two additional historical cart signals, two historical sold-out signals, six listing-only. Gyn-Phy 200 ml cart signal versus 500 ml sold out, so do not defer whole line. LRP six historical cart signals across Effaclar and Mela B3. Mela B3 cleanser exact SKU 256649 and direct URL reconciled. No live stock verified; no recommendations enabled.
