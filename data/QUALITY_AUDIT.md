@@ -75,3 +75,6 @@ Seven Atoderm records linked to official UAE sources: Gel Douche 500/1000 ml (BI
 
 ## Bioderma pass 4 — 2026-12-15
 Remaining eight records reviewed against retrieved official UAE pages. Six contain selected ingredient information (including Hydrabio range-only evidence); two identity only (Brume SPF50+ direct access failed, tinted Aquafluide shade formula not retrieved). Cicabio BI561 is not assumed equivalent to Creme+. All local labels, clinical review, prices and stock remain pending. Stats: {"records":27,"linked":27,"ingredients":20}. Recommendations disabled.
+
+## Vichy pass 1 — 2026-12-15
+Eight Dercos records reviewed; five with selected official regional ingredients, one identity only, two exact variants unresolved (Aminexil Regain 90 ml, Dry Hair refill 390 ml). Regional Energising, Densi shampoo and concentrate INCI directly inspected. Concentrations unknown unless disclosed; no local label confirmation or clinical eligibility. No recommendations enabled.

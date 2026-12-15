@@ -6091,7 +6091,34 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/haircare/shampoos/dandruff/dercos-anti-dandruff-ds-normal-to-oily-hair"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Selenium sulfide",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": 1
+          },
+          {
+            "name": "Menthol",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Regional ingredient list and indexed description; 1% salicylic acid in indexed description; selenium strength not confirmed in regional page.",
+        "fragranceListed": true
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-2",
@@ -6124,7 +6151,42 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/haircare/shampoos/dandruff/dercos-anti-dandruff-ds-dry-hair"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Selenium sulfide",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Dimethicone",
+            "percent": null
+          },
+          {
+            "name": "Menthol",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Regional 200 ml page; labeled two-minute contact, three times weekly for four weeks, then once weekly maintenance.",
+        "fragranceListed": true
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-3",
@@ -6157,7 +6219,38 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/haircare/shampoos/hairloss/dercos---energising-shampoo"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Diaminopyrimidine oxide (Aminexil)",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Panthenol",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Regional 200 ml INCI; manufacturer claim concerns breakage, not demonstrated treatment of androgenetic alopecia.",
+        "fragranceListed": true
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-4",
@@ -6190,7 +6283,42 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/haircare/shampoos/hairloss/dercos-densi-solutions-thickening-shampoo"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Rhamnose",
+            "percent": null
+          },
+          {
+            "name": "Aminopropyl triethoxysilane",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Piroctone olamine",
+            "percent": null
+          },
+          {
+            "name": "Menthol",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Regional 250 ml INCI; manufacturer consumer study concerns full range, not isolated shampoo.",
+        "fragranceListed": true
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-5",
@@ -6223,7 +6351,12 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "note": "Exact Aminexil Regain 90 ml official match not established; do not substitute Clinical 5."
+      }
     },
     {
       "id": "vichy-draft-6",
@@ -6256,7 +6389,46 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/en-ae/all-products/haircare/hair-treatments/hair-loss/dercos---densi-solutions---hair-mass-recreating-concentrate---thinning-and-sparse-hair"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Diethyllutidinate (Stemoxydine)",
+            "percent": null
+          },
+          {
+            "name": "Resveratrol",
+            "percent": null
+          },
+          {
+            "name": "Rhamnose",
+            "percent": null
+          },
+          {
+            "name": "Peppermint oil",
+            "percent": null
+          },
+          {
+            "name": "Menthol",
+            "percent": null
+          },
+          {
+            "name": "Alcohol denat.",
+            "percent": null
+          }
+        ],
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Regional 100 ml leave-on concentrate, candidate match to spray; contains fragrance.",
+        "fragranceListed": true
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "vichy-draft-7",
@@ -6289,7 +6461,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.vichy-me.com/ar-ae/all-products/haircare/shampoos/dercos---oil-control---advanced-action-shampoo"
+        ],
+        "market": "Middle East (UAE)",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "partial_manufacturer_identity_only",
+        "note": "Regional indexed title and package image support 200 ml identity; ingredient list not extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "vichy-draft-8",
@@ -6322,7 +6507,12 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "exact_manufacturer_variant_not_found",
+        "reviewedDate": "2026-12-15",
+        "note": "Exact dry hair refill 390 ml not established; do not transfer bottled formula."
+      }
     },
     {
       "id": "vichy-draft-9",
