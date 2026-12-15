@@ -14877,6 +14877,846 @@
         "priceStatus": "unknown",
         "availabilityStatus": "live_unverified"
       }
+    },
+    {
+      "id": "bio-exp-20261215-1",
+      "brand": "Bioderma",
+      "name": "Sebium Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-2",
+      "brand": "Bioderma",
+      "name": "Sensibio Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-3",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Foaming Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-4",
+      "brand": "Bioderma",
+      "name": "Cicabio Arnica+ Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-5",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-6",
+      "brand": "Bioderma",
+      "name": "Sebium Kerato+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-7",
+      "brand": "Bioderma",
+      "name": "Atoderm Nourishing Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-8",
+      "brand": "Bioderma",
+      "name": "Sensibio Forte",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-9",
+      "brand": "Bioderma",
+      "name": "Atoderm Lip Balm Stick",
+      "variant": {
+        "size": 4,
+        "unit": "g",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-10",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O Pump",
+      "variant": {
+        "size": 850,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-11",
+      "brand": "Bioderma",
+      "name": "Sensibio DS+ Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-12",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Sensitive Areas Cream",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 194.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/offers/beauty-care-offers/c/5503018",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit historical Was price. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-13",
+      "brand": "Bioderma",
+      "name": "Photoderm XDefense Fluid SPF50+ Invisible",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-14",
+      "brand": "Bioderma",
+      "name": "Photoderm XDefense Fluid SPF50+ 02 Light",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-15",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/bioderma/c/990312?page=2",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-16",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Foaming Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "bio-exp-20261215-17",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Baume",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-products/c/5502114?page=3",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "vichy-exp-20261215-18",
+      "brand": "Vichy",
+      "name": "Liftactiv Collagen Specialist 16 Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/vichy/c/992702?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "vichy-exp-20261215-19",
+      "brand": "Vichy",
+      "name": "Ideal Soleil Dry Touch SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/vichy/c/992702?currentPage=1",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "vichy-exp-20261215-20",
+      "brand": "Vichy",
+      "name": "Liftactiv Vitamin C Serum",
+      "variant": {
+        "size": 20,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/banners/vichy-and-lrp-offers/c/5501139",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
+    },
+    {
+      "id": "vichy-exp-20261215-21",
+      "brand": "Vichy",
+      "name": "Capital Soleil UV Protection Fluid SPF50+",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/skin-care/c/20?page=43",
+        "productUrl": null,
+        "provenance": "Indexed Al-Dawaa catalog accessed 2026-12-15; snapshot 1 week to 3 months old; explicit original price not verified. Exact SKU and live stock unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "commercialEvidence": "indexed_retailer",
+        "reviewedDate": "2026-12-15",
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "live_unverified"
+      }
     }
   ]
 }

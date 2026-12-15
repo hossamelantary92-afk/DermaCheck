@@ -108,3 +108,6 @@ Added Arola all-skin-types moisturising cream 100 ml from indexed Al-Dawaa listi
 
 ## Eucerin / La Roche-Posay coverage pass — 2026-12-15
 Added 22 Eucerin and two La Roche-Posay provisional product/size listings from indexed Al-Dawaa catalog pages. Only explicit historical original prices retained; ambiguous single displayed prices left null. Exact local SKU/label, manufacturer audit and live stock pending for all new records. No new clinical eligibility. Catalog total 313. User requested consolidated uncertainty review at end of all-brand expansion: data/VERIFICATION_BACKLOG.json captures unresolved fields for all current records; refresh each batch. Eucerin catalog shows 77 listings including possible kits/duplicates; current 39 records do not establish complete coverage. LRP coverage still in progress.
+
+## Bioderma / Vichy expansion — 2026-12-15
+Added 17 Bioderma and four Vichy provisional size/product records from indexed Al-Dawaa pages; snapshots 1 week to 3 months old. Retained only explicit Was price for Pigmentbio Sensitive Areas 75 ml; other prices remain unknown. No new SKU or formula inferred. Generic sunscreen identities and local packaging pending; kits excluded. No live stock or clinical eligibility verified. Total 334 records, Bioderma 44, Vichy 28. Updated verification backlog. No recommendations enabled.

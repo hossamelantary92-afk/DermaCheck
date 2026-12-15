@@ -5895,6 +5895,405 @@
         "clinical_eligibility_pending"
       ],
       "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-1",
+      "brand": "Bioderma",
+      "name": "Sebium Foaming Gel",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-2",
+      "brand": "Bioderma",
+      "name": "Sensibio Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-3",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Foaming Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-4",
+      "brand": "Bioderma",
+      "name": "Cicabio Arnica+ Cream",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-5",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-6",
+      "brand": "Bioderma",
+      "name": "Sebium Kerato+",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-7",
+      "brand": "Bioderma",
+      "name": "Atoderm Nourishing Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-8",
+      "brand": "Bioderma",
+      "name": "Sensibio Forte",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-9",
+      "brand": "Bioderma",
+      "name": "Atoderm Lip Balm Stick",
+      "variant": {
+        "size": 4,
+        "unit": "g",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-10",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O Pump",
+      "variant": {
+        "size": 850,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-11",
+      "brand": "Bioderma",
+      "name": "Sensibio DS+ Foaming Gel",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-12",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Sensitive Areas Cream",
+      "variant": {
+        "size": 75,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_not_currently_verified",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-13",
+      "brand": "Bioderma",
+      "name": "Photoderm XDefense Fluid SPF50+ Invisible",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-14",
+      "brand": "Bioderma",
+      "name": "Photoderm XDefense Fluid SPF50+ 02 Light",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-15",
+      "brand": "Bioderma",
+      "name": "Sensibio H2O",
+      "variant": {
+        "size": 250,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-16",
+      "brand": "Bioderma",
+      "name": "Pigmentbio Foaming Cream",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "bio-exp-20261215-17",
+      "brand": "Bioderma",
+      "name": "Atoderm Intensive Baume",
+      "variant": {
+        "size": 500,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-exp-20261215-18",
+      "brand": "Vichy",
+      "name": "Liftactiv Collagen Specialist 16 Cream",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-exp-20261215-19",
+      "brand": "Vichy",
+      "name": "Ideal Soleil Dry Touch SPF50",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-exp-20261215-20",
+      "brand": "Vichy",
+      "name": "Liftactiv Vitamin C Serum",
+      "variant": {
+        "size": 20,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
+    },
+    {
+      "id": "vichy-exp-20261215-21",
+      "brand": "Vichy",
+      "name": "Capital Soleil UV Protection Fluid SPF50+",
+      "variant": {
+        "size": 40,
+        "unit": "ml",
+        "sku": null
+      },
+      "issues": [
+        "SKU_missing",
+        "exact_retailer_url_missing",
+        "regular_price_missing",
+        "live_stock_unverified",
+        "manufacturer_ingredients_missing_or_unconfirmed",
+        "clinical_eligibility_pending"
+      ],
+      "formulationNote": null
     }
   ]
 }
