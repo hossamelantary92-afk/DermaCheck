@@ -8536,7 +8536,7 @@
       "variant": {
         "size": 976,
         "unit": "ml",
-        "sku": null
+        "sku": "257181"
       },
       "categories": [
         "body"
@@ -8546,7 +8546,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/257181/cerave-moisturising-lotion-dry-very-dry-skin",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -8581,7 +8581,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/257181/cerave-moisturising-lotion-dry-very-dry-skin",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -8591,7 +8599,7 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "251941"
       },
       "categories": [
         "skin"
@@ -8601,7 +8609,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/251941/cerave-foaming-cleanser-gel-with-ceramide--hyaluronic-473-ml",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -8670,7 +8678,15 @@
         "note": "473 ml packaging match pending; Saudi and English INCI differ in listed parabens."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/251941/cerave-foaming-cleanser-gel-with-ceramide--hyaluronic-473-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -8720,7 +8736,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "246335"
       },
       "categories": [
         "skin"
@@ -8730,7 +8746,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/246335/cerave-resurfacing-retinol-serum-30-ml%3Fsrsltid%3DAfmBOorCfBOyBQ-pXExGAzN9A4hDYlHMPEwf8q6ZLVKxGu--12yUBkPD",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -8769,7 +8785,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/246335/cerave-resurfacing-retinol-serum-30-ml%3Fsrsltid%3DAfmBOorCfBOyBQ-pXExGAzN9A4hDYlHMPEwf8q6ZLVKxGu--12yUBkPD",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -8892,7 +8916,15 @@
         "note": "Therapeutic Hand Cream candidate, not confirmed identical to Reparative 50 ml; official Saudi page declares dimethicone 1%."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?currentPage=9",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -8987,7 +9019,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9119,7 +9159,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/238601/cerave-sa-smoothing-cleanser-fragrance-free-236-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9208,7 +9256,15 @@
         "note": "236 ml packaging match pending; Saudi and English INCI differ in listed parabens."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/body-wash/c/200402",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 weeks",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9218,7 +9274,7 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "236741"
       },
       "categories": [
         "skin"
@@ -9228,7 +9284,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/236741/cerave-night-facial-moisturizing-lotion-52-ml",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -9288,7 +9344,15 @@
         "note": "Official Arabia INCI and labeled nighttime face/neck application; local 52 ml pack pending."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/236741/cerave-night-facial-moisturizing-lotion-52-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9298,7 +9362,7 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "236747"
       },
       "categories": [
         "skin",
@@ -9309,7 +9373,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/236747/cerave-moisturizing-lotion-dry-to-very-dry-skin-236-ml",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -9344,7 +9408,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/236747/cerave-moisturizing-lotion-dry-to-very-dry-skin-236-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9354,7 +9426,7 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "236748"
       },
       "categories": [
         "skin",
@@ -9365,7 +9437,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/236748/cerave-moisturizing-lotion-dry-to-very-dry-skin-473-ml/",
         "provenance": "Retailer catalog snapshot accessed 2026-12-15, crawled approximately four months earlier. Listed price without displayed discount, or explicitly displayed pre-discount price (473 ml foaming cleanser). Historical candidate only.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -9400,7 +9472,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/236748/cerave-moisturizing-lotion-dry-to-very-dry-skin-473-ml/",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       },
       "regulatoryEvidence": {
         "sourceUrl": "https://sfda.gov.sa/en/details_data?id=CN-2023-186712&nid=17579&page=31",
@@ -9602,7 +9682,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9658,7 +9746,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -9714,7 +9810,15 @@
         "note": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified"
       }
     },
     {
@@ -17537,7 +17641,7 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "241207"
       },
       "categories": [
         "skin"
@@ -17547,7 +17651,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/241207/cerave-blemish-control-cleanser-prone-skin-236-ml",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -17567,7 +17671,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/241207/cerave-blemish-control-cleanser-prone-skin-236-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -17607,7 +17718,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -17727,7 +17845,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -17737,7 +17862,7 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "250987"
       },
       "categories": [
         "skin"
@@ -17747,7 +17872,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/250987/cerave-facial-lotion-am-spf-50-normal-dry-52",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to two months old. Single displayed prices not assumed original. Live stock unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -17767,7 +17892,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/250987/cerave-facial-lotion-am-spf-50-normal-dry-52",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -17807,7 +17939,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {

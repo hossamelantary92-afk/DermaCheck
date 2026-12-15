@@ -3157,17 +3157,22 @@
       "variant": {
         "size": 976,
         "unit": "ml",
-        "sku": null
+        "sku": "257181"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/257181/cerave-moisturising-lotion-dry-very-dry-skin",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-2",
@@ -3176,17 +3181,22 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "251941"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "473 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+      "formulationNote": "473 ml packaging match pending; Saudi and English INCI differ in listed parabens.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/251941/cerave-foaming-cleanser-gel-with-ceramide--hyaluronic-473-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-3",
@@ -3214,17 +3224,22 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "246335"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/246335/cerave-resurfacing-retinol-serum-30-ml%3Fsrsltid%3DAfmBOorCfBOyBQ-pXExGAzN9A4hDYlHMPEwf8q6ZLVKxGu--12yUBkPD",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-5",
@@ -3262,7 +3277,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Therapeutic Hand Cream candidate, not confirmed identical to Reparative 50 ml; official Saudi page declares dimethicone 1%."
+      "formulationNote": "Therapeutic Hand Cream candidate, not confirmed identical to Reparative 50 ml; official Saudi page declares dimethicone 1%.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/skin-type/c/2003?currentPage=9",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-7",
@@ -3300,7 +3322,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-9",
@@ -3336,7 +3365,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/238601/cerave-sa-smoothing-cleanser-fragrance-free-236-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-11",
@@ -3355,7 +3391,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "236 ml packaging match pending; Saudi and English INCI differ in listed parabens."
+      "formulationNote": "236 ml packaging match pending; Saudi and English INCI differ in listed parabens.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/body-wash/c/200402",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-12",
@@ -3364,17 +3407,22 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "236741"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official Arabia INCI and labeled nighttime face/neck application; local 52 ml pack pending."
+      "formulationNote": "Official Arabia INCI and labeled nighttime face/neck application; local 52 ml pack pending.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/236741/cerave-night-facial-moisturizing-lotion-52-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-13",
@@ -3383,17 +3431,22 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "236747"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/236747/cerave-moisturizing-lotion-dry-to-very-dry-skin-236-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-14",
@@ -3402,17 +3455,22 @@
       "variant": {
         "size": 473,
         "unit": "ml",
-        "sku": null
+        "sku": "236748"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/p/236748/cerave-moisturizing-lotion-dry-to-very-dry-skin-473-ml/",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-15",
@@ -3469,7 +3527,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-18",
@@ -3488,7 +3553,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/cleansers/c/2004?page=4",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-19",
@@ -3507,7 +3579,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed."
+      "formulationNote": "Official product family description, not full INCI. Exact local package and size match pending; concentrations not confirmed.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/ar/brands/cerave/c/990461",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-draft-20",
@@ -7356,17 +7435,22 @@
       "variant": {
         "size": 236,
         "unit": "ml",
-        "sku": null
+        "sku": "241207"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/241207/cerave-blemish-control-cleanser-prone-skin-236-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-4",
@@ -7385,7 +7469,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "1 week",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-5",
@@ -7442,7 +7533,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-8",
@@ -7451,17 +7549,22 @@
       "variant": {
         "size": 52,
         "unit": "ml",
-        "sku": null
+        "sku": "250987"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/250987/cerave-facial-lotion-am-spf-50-normal-dry-52",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cerave-exp-20261215-9",
@@ -7480,7 +7583,14 @@
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/brands/cerave/c/990461?currentPage=1",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "listing_only",
+        "liveVerified": false
+      }
     },
     {
       "id": "cetaphil-exp-20261215-10",
