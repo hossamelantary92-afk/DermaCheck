@@ -120,3 +120,6 @@ Added nine ISISPHARMA provisional listings from indexed Al-Dawaa evidence, four 
 
 ## Final first-round coverage pass — 2026-12-15
 Added 13 Ducray, six Filorga and one Foltene provisional product/size listings based on indexed Al-Dawaa evidence. Priorin: no distinct additional product established; two shampoo SKUs reconciled, plus one Foltene and one Filorga SKU. Nail treatment excluded from current scope. Generic Melascreen and cleansing gel identities need exact SKU reconciliation. Historical original prices only; direct catalog access failed for some brands, so no live stock claim. All 15 approved own/primary brands have received an initial expansion pass, not a complete inventory audit. Total 377 records. No recommendations enabled. Verification backlog updated.
+
+## Own-brand identity and price reconciliation — 2026-12-15
+Arola anti-dandruff dry/normal fragrance-free 200 ml exact SKU 250368 reconciled; historical sold-out evidence, active ingredient unknown. Dexpanthenol nipple cream 30 ml title corrected. Five explicit original prices recovered from indexed retailer offers. No new products or clinical claims. Direct product access failed; full INCI still unknown. User will assist only with prices; pause catalog expansion and prioritize non-price evidence. Separate price review CSV created.

@@ -71,3 +71,6 @@ For product identity, formulation, disclosed concentrations, labeled indications
 
 ## Catalog coverage expansion — approved 2026-12-15
 Expand all 15 approved own/primary brands using Saudi Al-Dawaa listing evidence, before alternative brands. Baseline 288 records. Compare product names, sizes and SKU to avoid duplicates; retain provisional candidates, flag historical prices and stock, verify manufacturer formulation and local packaging before eligibility. Track each brand's expansion in data/QUALITY_AUDIT.md. No target count or claim of complete coverage without evidence.
+
+## Quality-first priority — 2026-12-15
+Pause catalog expansion at 377 records. Agent researches identity, SKU, formulation, local labels, safety and clinical evidence; user assists only with prices. Keep unresolved non-price fields in verification backlog, never invent them. Separate price review list; prioritize missing prices. No clinical enabling.

@@ -146,7 +146,7 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
@@ -164,7 +164,7 @@
         "sku": "250383"
       },
       "issues": [
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
@@ -320,21 +320,19 @@
     {
       "id": "draft-018",
       "brand": "Arola",
-      "name": "Anti-Dandruff Shampoo",
+      "name": "Anti-Dandruff Shampoo for Dry and Normal Hair, Fragrance-Free",
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "250368"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
         "own_brand_packaging_logo_verification_pending"
       ],
-      "formulationNote": null
+      "formulationNote": "Fragrance-free dry/normal hair identity from retailer title; anti-dandruff active unknown."
     },
     {
       "id": "draft-019",
@@ -348,7 +346,7 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
@@ -385,7 +383,7 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",
@@ -486,7 +484,7 @@
     {
       "id": "draft-027",
       "brand": "Dexpanthenol",
-      "name": "Nippy Cream",
+      "name": "Nipple Cream for Cracked and Sore Nipples",
       "variant": {
         "size": 30,
         "unit": "ml",
@@ -5417,7 +5415,7 @@
       "issues": [
         "SKU_missing",
         "exact_retailer_url_missing",
-        "regular_price_missing",
+        "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending",

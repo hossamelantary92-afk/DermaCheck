@@ -293,13 +293,18 @@
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
         "productUrl": null,
         "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "priceVerifiedDate": null,
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/arola-offers/c/5502209",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -310,7 +315,10 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "priceStatus": "historical_explicit_regular"
+      }
     },
     {
       "id": "draft-009",
@@ -325,14 +333,19 @@
         "sweat"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
         "productUrl": "https://www.al-dawaa.com/ar/p/250383/arola-roll-on-deodorant-free-50ml",
         "provenance": "Indexed Al-Dawaa evidence, snapshot age: three months. identity only. Not live.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/arola-offers/c/5502209",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -348,7 +361,7 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "priceStatus": "unverified",
+        "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
       },
       "regulatoryEvidence": {
@@ -675,11 +688,11 @@
     {
       "id": "draft-018",
       "brand": "Arola",
-      "name": "Anti-Dandruff Shampoo",
+      "name": "Anti-Dandruff Shampoo for Dry and Normal Hair, Fragrance-Free",
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "250368"
       },
       "categories": [
         "hair"
@@ -689,9 +702,10 @@
       "availability": "reported_out_of_stock",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
-        "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "productUrl": "https://www.al-dawaa.com/ar/p/250368/arola-anti-dandruff-shampoo-dry-normal-hair-fragrance-free",
+        "provenance": "Indexed exact retailer page, crawled last month; sold out also in last-week category snapshot. Direct opening failed. No active ingredient or regular price verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -710,6 +724,10 @@
         "accessedDate": "2026-12-15",
         "identityStatus": "name_match_pending_barcode_confirmation",
         "note": "Notification listing is not clinical efficacy approval; ingredient list not verified."
+      },
+      "audit": {
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "commercialEvidence": "indexed_exact_retailer"
       }
     },
     {
@@ -725,13 +743,18 @@
         "body"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 80.5,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
         "productUrl": null,
         "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "priceVerifiedDate": null,
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/arola/c/993268?currentPage=1",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -742,7 +765,10 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "priceStatus": "historical_explicit_regular"
+      }
     },
     {
       "id": "draft-020",
@@ -797,13 +823,18 @@
         "skin"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 179,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/arola/c/993268",
         "productUrl": null,
         "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "priceVerifiedDate": null,
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/ar/c/1?page=34",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -814,7 +845,10 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "priceStatus": "historical_explicit_regular"
+      }
     },
     {
       "id": "draft-022",
@@ -1058,7 +1092,7 @@
     {
       "id": "draft-027",
       "brand": "Dexpanthenol",
-      "name": "Nippy Cream",
+      "name": "Nipple Cream for Cracked and Sore Nipples",
       "variant": {
         "size": 30,
         "unit": "ml",
@@ -1073,8 +1107,9 @@
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/dexpanthenol/c/990707",
         "productUrl": null,
-        "provenance": "prior conversation research; not independently reverified in this commit",
-        "priceVerifiedDate": null
+        "provenance": "Indexed retailer title confirms 30 ml nipple cream; ingredient list and breastfeeding directions not verified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -13891,14 +13926,19 @@
         "body"
       ],
       "priority": "own",
-      "regularPriceSar": null,
+      "regularPriceSar": 69,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/c/5502?page=111",
         "productUrl": null,
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15, approximately one week old; exact SKU, packaging logo, price and live stock unverified.",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/moisturizers/c/2007?page=5",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -13914,7 +13954,7 @@
         "commercialEvidence": "indexed_retailer",
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
-        "priceStatus": "unknown",
+        "priceStatus": "historical_explicit_regular",
         "availabilityStatus": "live_unverified"
       }
     },
