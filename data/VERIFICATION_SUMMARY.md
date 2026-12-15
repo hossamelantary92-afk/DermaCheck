@@ -1,14 +1,14 @@
 # Verification summary — 2026-12-15
 377 provisional records; availability-first review.
 
-- SKU_missing: 285
-- exact_retailer_url_missing: 287
-- regular_price_not_currently_verified: 206
+- SKU_missing: 283
+- exact_retailer_url_missing: 285
+- regular_price_not_currently_verified: 210
 - live_stock_unverified: 374
 - manufacturer_ingredients_missing_or_unconfirmed: 258
 - clinical_eligibility_pending: 377
 - own_brand_packaging_logo_verification_pending: 30
-- regular_price_missing: 171
+- regular_price_missing: 167
 - local_formula_and_full_INCI_pending: 119
 - retailer_product_url_and_description_conflict: 1
 
