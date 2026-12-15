@@ -1233,7 +1233,50 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-mat"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Sarcosine",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          },
+          {
+            "name": "Silica",
+            "percent": null
+          },
+          {
+            "name": "Capryloyl salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Alcohol denat.",
+          "Fragrance"
+        ],
+        "formulaCode": "B46451/6",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Oil-control moisturiser; manufacturer directs use after cleansing morning and/or evening."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-5",
@@ -1300,7 +1343,38 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-micro-peeling-purifying-gel"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Salicylic acid",
+            "percent": 2
+          },
+          {
+            "name": "Capryloyl salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Zinc gluconate",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Menthol",
+          "Sodium laureth sulfate"
+        ],
+        "formulaCode": "B243870/1",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Rinse-off face/body cleanser; manufacturer page depicts 400 ml packaging labeled 2% salicylic acid. Lather on wet hands, massage gently, rinse thoroughly."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-7",
@@ -1828,7 +1902,37 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/effaclar/effaclar-purifying-foaming-gel"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Zinc PCA",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "formulaCode": null,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-22",
@@ -1983,7 +2087,37 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/effaclar/effaclar-purifying-foaming-gel"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Zinc PCA",
+            "percent": null
+          },
+          {
+            "name": "Sodium laureth sulfate",
+            "percent": null
+          },
+          {
+            "name": "Coco-betaine",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "formulaCode": null,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Rinse-off cleanser; regional manufacturer lists 200 and 400 ml. Exact local variant pending."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-25",
@@ -3135,7 +3269,54 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-h-iso-biome"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Squalane",
+            "percent": null
+          },
+          {
+            "name": "Panthenol",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Bixa orellana seed extract",
+            "percent": null
+          },
+          {
+            "name": "Vitreoscilla ferment",
+            "percent": null
+          },
+          {
+            "name": "2-oleamido-1,3-octadecanediol",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "formulaCode": "Y282574/3",
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer describes supportive moisturising care for oily skin dried by acne treatment; use morning and evening after cleansing. EAN 3337875777797 for 40 ml.",
+        "ean": "3337875777797"
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-32",
@@ -3202,7 +3383,53 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/effaclar/effaclar-duo-plus-m-anti-imperfections-triple-corrective-care"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Zinc PCA",
+            "percent": null
+          },
+          {
+            "name": "Salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Capryloyl salicylic acid",
+            "percent": null
+          },
+          {
+            "name": "Piroctone olamine",
+            "percent": null
+          },
+          {
+            "name": "Punica granatum pericarp extract",
+            "percent": null
+          },
+          {
+            "name": "Vitreoscilla ferment",
+            "percent": null
+          }
+        ],
+        "otherListedIngredients": [
+          "Fragrance"
+        ],
+        "formulaCode": null,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer directs application to face after cleansing morning and/or evening. Regional Duo+M only; not US benzoyl peroxide variant."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "euc-draft-1",
