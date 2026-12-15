@@ -21063,6 +21063,187 @@
         "formulationStatus": "unverified",
         "priceStatus": "unknown"
       }
+    },
+    {
+      "id": "coverage-20261215-231483",
+      "brand": "Filorga",
+      "name": "Scrub & Mask",
+      "variant": {
+        "size": 55,
+        "unit": "ml",
+        "sku": "231483"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/p/231483/filorga-scrub-mask-exfolianting-55-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/231483/filorga-scrub-mask-exfolianting-55-ml",
+        "provenance": "Indexed exact Al-Dawaa listing retrieved 2026-12-15; not live stock.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/231483/filorga-scrub-mask-exfolianting-55-ml",
+          "snapshotAge": "3 weeks",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
+    },
+    {
+      "id": "coverage-20261215-243747",
+      "brand": "Filorga",
+      "name": "Hydra AOX Serum",
+      "variant": {
+        "size": 30,
+        "unit": "ml",
+        "sku": "243747"
+      },
+      "categories": [
+        "skin"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/p/243747/filorga-hydra-aox-serum-intensive-anti-oxidant-30-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/243747/filorga-hydra-aox-serum-intensive-anti-oxidant-30-ml",
+        "provenance": "Indexed exact Al-Dawaa listing retrieved 2026-12-15; not live stock.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/243747/filorga-hydra-aox-serum-intensive-anti-oxidant-30-ml",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
+    },
+    {
+      "id": "coverage-20261215-238872",
+      "brand": "Ducray",
+      "name": "Dexyane Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": "238872"
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/p/238872/ducray-dexyane-cleansing-gel-very-dry-skin-eczema-400-ml",
+        "productUrl": "https://www.al-dawaa.com/en/p/238872/ducray-dexyane-cleansing-gel-very-dry-skin-eczema-400-ml",
+        "provenance": "Indexed exact Al-Dawaa listing retrieved 2026-12-15; not live stock.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/238872/ducray-dexyane-cleansing-gel-very-dry-skin-eczema-400-ml",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
+    },
+    {
+      "id": "coverage-20261215-222693",
+      "brand": "Foltene",
+      "name": "Energizing Shampoo for Women",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "222693"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/ar/p/222693/foltene-shampoo-women-energizing-regenerating-200-ml",
+        "productUrl": "https://www.al-dawaa.com/ar/p/222693/foltene-shampoo-women-energizing-regenerating-200-ml",
+        "provenance": "Indexed exact Al-Dawaa listing retrieved 2026-12-15; not live stock.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false,
+      "audit": {
+        "formulationStatus": "unverified",
+        "priceStatus": "unknown",
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/222693/foltene-shampoo-women-energizing-regenerating-200-ml",
+          "snapshotAge": "1 month",
+          "signal": "listing_only",
+          "retrievedDate": "2026-12-15",
+          "liveVerified": false
+        }
+      }
     }
   ]
 }
