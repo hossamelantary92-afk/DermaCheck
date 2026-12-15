@@ -5572,14 +5572,19 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 125.35,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
         "productUrl": null,
         "provenance": "Retailer indexed listing crawled approximately 1–3 weeks before access; direct catalog inaccessible; price before discount and stock not established",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -5615,7 +5620,16 @@
         "note": "Current regional 50 ml SPF50+ candidate; manufacturer states no octocrylene; full UV filter list not extracted."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -5720,7 +5734,15 @@
         "note": "Candidate dry-skin +3x Effect SPF15 50 ml, NART 63485-09924-22; generic catalog record does not identify variant."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502351?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -5984,14 +6006,19 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 310.5,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-care-product/c/5501254",
         "productUrl": null,
         "provenance": "Retailer indexed listing crawled approximately 1–3 weeks before access; direct catalog inaccessible; price before discount and stock not established",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/al-dawaanow/c/5501255?page=7",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -6033,7 +6060,16 @@
         }
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -6049,14 +6085,19 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 241.5,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/banners/eucerin-offers/c/5501060",
         "productUrl": null,
         "provenance": "Retailer indexed listing crawled approximately 1–3 weeks before access; direct catalog inaccessible; price before discount and stock not established",
         "priceVerifiedDate": null,
-        "accessedDate": "2026-12-15"
+        "accessedDate": "2026-12-15",
+        "regularPriceEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502351?page=3",
+          "accessedDate": "2026-12-15",
+          "status": "indexed_explicit_original_price_not_live"
+        }
       },
       "commercialStatus": "pending_verification",
       "clinical": {
@@ -6090,7 +6131,16 @@
         }
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_explicit_regular"
       }
     },
     {
@@ -6206,7 +6256,15 @@
         "note": "Manufacturer hand cream for dry rough hands; 75 ml supported by range page."
       },
       "audit": {
-        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/c/5507180",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -6320,7 +6378,15 @@
         "note": "Current +3x Effect candidate; local edition pending."
       },
       "audit": {
-        "formulationStatus": "candidate_variant_pending_local_label_match"
+        "formulationStatus": "candidate_variant_pending_local_label_match",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
       }
     },
     {
@@ -14822,7 +14888,7 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "202532"
       },
       "categories": [
         "body"
@@ -14832,7 +14898,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/202532/eucerin-ph5-body-lotion-400-ml/",
         "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -14852,7 +14918,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/202532/eucerin-ph5-body-lotion-400-ml/",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 months",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15066,7 +15139,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/our-selection-for-you/beauty-offers/c/5502351?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15076,7 +15156,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "256673"
       },
       "categories": [
         "skin"
@@ -15086,7 +15166,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/256673/eucerin-sun-protection-oil-control-serum-spf50",
         "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -15106,7 +15186,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=4",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15116,7 +15203,7 @@
       "variant": {
         "size": 50,
         "unit": "ml",
-        "sku": null
+        "sku": "241182"
       },
       "categories": [
         "skin"
@@ -15126,7 +15213,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=2",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/en/p/241182/eucerin-hydro-protect-sun-protection-spf-50-fluid-50-ml",
         "provenance": "Indexed Al-Dawaa catalog retrieved 2026-12-15; snapshot approximately 1–3 weeks old; explicit pre-discount price, historical only. Exact SKU and current inventory unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -15146,7 +15233,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/sun-care/c/2002?page=5",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15393,7 +15487,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15433,7 +15534,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15473,7 +15581,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/magazine-offers/c/5507180",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -15593,7 +15708,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {

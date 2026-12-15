@@ -144,3 +144,6 @@ Six additional historical cart signals (Cicaplast Lips, Lipikar Baume 200/400, S
 
 ## Eucerin availability evidence — 2026-12-15
 Reviewed 11 Eucerin records and reverified Pigmentclar eye identity/SKU from exact indexed page. Three Eucerin historical sold-out signals (AtopiControl acute, illuminating serum, UreaRepair body lotion 5%); seven historical cart/quantity signals, one listing only. No whole line excluded. UreaRepair 5% lotion has potentially distinct variants; no SKU assigned to ambiguous body lotion. Six Eucerin exact SKU identities recorded (including existing face cream SKU). Prior LRP reported findings not independently retrieved in this pass remain pending. No live stock confirmed.
+
+## Eucerin second availability pass — 2026-12-15
+14 additional records with explicit indexed cart signals: five Even Pigment Perfector products, three sunscreen variants, UreaRepair hand/foot, Hyaluron-Filler day/night, pH5 lotion/shower oil. Three exact SKUs reconciled via individual pages; three explicit Was prices recorded. pH5 body lotion evidence three months old, remaining cart signals last-week index. No live stock verified, no line excluded. No recommendations enabled.

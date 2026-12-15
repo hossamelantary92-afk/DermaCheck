@@ -1,15 +1,15 @@
 # Verification summary — 2026-12-15
 377 provisional records; availability-first review.
 
-- SKU_missing: 311
-- exact_retailer_url_missing: 313
-- regular_price_not_currently_verified: 199
+- SKU_missing: 300
+- exact_retailer_url_missing: 302
+- regular_price_not_currently_verified: 202
 - live_stock_unverified: 374
 - manufacturer_ingredients_missing_or_unconfirmed: 258
 - clinical_eligibility_pending: 377
 - own_brand_packaging_logo_verification_pending: 30
-- regular_price_missing: 178
+- regular_price_missing: 175
 - local_formula_and_full_INCI_pending: 119
 - retailer_product_url_and_description_conflict: 1
 
-Final user confirmation: AVAILABILITY_REVIEW.csv. Counts overlap. No recommendations enabled.
+Final user confirmation: AVAILABILITY_REVIEW.csv and PRICE_REVIEW.csv. Counts overlap. No recommendations enabled.
