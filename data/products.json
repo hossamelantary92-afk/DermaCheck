@@ -11954,7 +11954,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "isis-draft-2",
@@ -11969,12 +11979,12 @@
         "body"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 339.25,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/weekend-offers/eucerin-and-isis-offeres/c/5508371",
         "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/ar/brands/isis/c/991329",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -11987,7 +11997,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-3",
@@ -12029,19 +12050,19 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "230158"
       },
       "categories": [
         "skin",
         "body"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 297.85,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/isis/c/991329?currentPage=1",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/230158/isis-neotone-white-sensitive-skin-intensive-balm-30-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/ar/brands/isis/c/991329",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12054,7 +12075,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-5",
@@ -12063,7 +12095,7 @@
       "variant": {
         "size": 150,
         "unit": "ml",
-        "sku": null
+        "sku": "217131"
       },
       "categories": [
         "skin",
@@ -12074,7 +12106,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/isis/c/991329?currentPage=1",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/217131/isis-urelia-10-moderate-scaly-skin-itching-150-ml",
         "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -12088,7 +12120,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified"
+      }
     },
     {
       "id": "isis-draft-6",
@@ -12163,18 +12205,18 @@
       "variant": {
         "size": 150,
         "unit": "ml",
-        "sku": null
+        "sku": "203855"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 116.15,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=10",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/203855/isis-teen-derm-gel-exfoliating-cleansing-gel-for-combined-oily-skin-150-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/en/skin-care/skin-care-offers/c/2011?page=11",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12187,7 +12229,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-care-offers/c/2011?page=11",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_listing_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-9",
@@ -12202,12 +12255,12 @@
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 320.85,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care-offers/c/skin-care-offers-page?page=10",
         "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/ar/brands/isis/c/991329",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12220,7 +12273,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-10",
@@ -12262,18 +12326,18 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "231306"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 299,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/c/5502?page=66",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/ar/p/231306/isis-neotone-serum-30-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/ar/brands/isis/c/991329",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12286,7 +12350,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "isis-draft-12",
@@ -12295,18 +12370,18 @@
       "variant": {
         "size": 150,
         "unit": "ml",
-        "sku": null
+        "sku": "227144"
       },
       "categories": [
         "skin"
       ],
       "priority": "primary",
-      "regularPriceSar": null,
+      "regularPriceSar": 129.95,
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/c/1?page=100",
-        "productUrl": null,
-        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified",
+        "productUrl": "https://www.al-dawaa.com/en/p/227144/isis-neotone-gel-150-ml",
+        "provenance": "Indexed retailer catalog snippet; SKU, regular price and stock unverified; historical pre-discount price from https://www.al-dawaa.com/ar/brands/isis/c/991329",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
       },
@@ -12319,7 +12394,18 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        },
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "priceStatus": "historical_original_price_live_unverified"
+      }
     },
     {
       "id": "oilatum-draft-1",
@@ -18848,7 +18934,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18888,7 +18981,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18898,7 +18998,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "230155"
       },
       "categories": [
         "skin"
@@ -18908,7 +19008,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=29",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/230155/isis-teen-derm-alfa-pure-anti-imperfection-cream-30-ml",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to three months old. Sold out in at least one snapshot. Live inventory and local formula unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -18928,7 +19028,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/230155/isis-teen-derm-alfa-pure-anti-imperfection-cream-30-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "2 months",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18968,7 +19075,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?currentPage=164&page=158",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -18978,7 +19092,7 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "228235"
       },
       "categories": [
         "skin"
@@ -18988,7 +19102,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/skin-care/skin-concerns/c/2001?page=29",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/228235/isis-glyco-a-10-superficial-peeling-cream-glycolic-acid-30-ml",
         "provenance": "Indexed Al-Dawaa listing accessed 2026-12-15; snapshot one week to three months old. Live inventory and local formula unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -19008,7 +19122,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/c/20?page=107",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 week",
+          "signal": "sold_out",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -19048,7 +19169,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -19088,7 +19216,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/brands/isis/c/991329",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "3 weeks",
+          "signal": "quantity_control",
+          "liveVerified": false
+        }
       }
     },
     {

@@ -186,3 +186,6 @@ Seven remaining records assessed. Body wash 500 ml historical sold out; two cart
 
 ## Avène final preliminary retailer pass — 2026-12-15
 13 records assessed, including three new SKU identities and five existing SKU reconfirmations (511261 reconfirmed from direct indexed page and separate recent cart listing). Three historical cart signals including XeraCalm 50 ml identity candidate; ten listing-only. Retailer calls 50 ml Soothing Concentrate rather than recorded Soothing Moisturizing Cream; retain identity caveat, do not adopt candidate price. Historical original prices 244.38 and 175.95 SAR recorded. No live stock or clinical eligibility verified. 41/41 preliminary assessments including candidate.
+
+## ISISPHARMA retail pass — 2026-12-15
+15 records reviewed from indexed Al-Dawaa evidence; seven new exact SKU matches, six historical pre-discount prices, one sold-out signal (Glyco A 10% superficial peel), other listings or quantity controls. Brand page snapshots three weeks old, no live stock. No new products or clinical changes. Six remaining records pending. No recommendations enabled.
