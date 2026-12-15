@@ -50,3 +50,20 @@ header .brand-unit img{object-fit:contain;mix-blend-mode:multiply}header .brand-
 
 /* V0.6.7 — legible home brand slogan */
 .brand-slogan{display:none}body:not(.inner) .brand-unit{gap:0}body:not(.inner) .brand-unit img.logo-ready{clip-path:inset(0 0 8% 0);margin-bottom:-7px}body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{display:block;font:700 10px/1.5 Inter,Arial,sans-serif;letter-spacing:.035em;color:#405440;white-space:nowrap;margin-top:1px} @media(max-width:360px){body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{font-size:9px}}
+
+/* V0.6.8 — final visual refinement */
+body{background:linear-gradient(155deg,#faf8f3 0%,#f9f5ef 58%,#eef1e8 100%);background-attachment:fixed}
+body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{font-size:9px;letter-spacing:.025em}
+.inner header .brand-unit img.logo-ready{clip-path:inset(0 0 8% 0);margin-bottom:-5px}
+.mode-card{min-height:154px;padding:14px 8px 13px;gap:7px}
+.mode-card>span:last-child{gap:2px}
+.mode-card strong{min-height:29px;font-size:12px;line-height:1.35}
+.mode-card:nth-child(2) .mode-icon{background:#e8ede5;color:#405440}
+.mode-card .mode-icon{width:48px;height:48px;flex-basis:48px}
+.auto-options .option-radio{display:none}
+.auto-options .opt.selected .option-radio{display:block;width:17px;height:17px;border:0;background:#405440;position:relative}
+.auto-options .opt.selected .option-radio::after{content:'';position:absolute;left:5px;top:3px;width:5px;height:8px;border:solid white;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.confirmation-options .opt::after{display:none}
+.nav button#back,.nav button#reset{background:#fff;border:1px solid #d4ddd0;gap:7px}
+.nav button .reset-icon svg{width:17px;height:17px}
+@media(max-width:360px){body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{font-size:8.5px}.mode-card strong{font-size:11px}.mode-card{min-height:150px}}
