@@ -33,3 +33,6 @@ All historical prices require current confirmation. Arola Moisturising Cream / S
 
 ## Arola — pass 1, 2026-12-15
 15 records enriched using indexed Al-Dawaa sources; 11 explicit historical regular prices located. {"records":21,"sku":13,"urls":13,"prices":12,"reviewed":15,"reportedOut":3}. Six records not enriched in this pass. Sebium Hydra identity corrected, older conflicting price not used. Gyn-Phy 500 ml and fragrance-free cream 500 ml shown sold out in month-old snapshots. Single displayed prices not assumed regular. No ingredient list verified; retailer marketing claims are not clinical evidence. Direct live access and manufacturer/packaging confirmation remain required. No product enabled.
+
+## Own brands — source enrichment, 2026-12-15
+Four Dexpanthenol cream SKUs linked to exact indexed product pages (509477, 509478, 106852, 106853). 500 ml page reports shea butter, hydrolyzed collagen, elastin and aloe; partial retailer claims saved separately from clinical ingredients. No extrapolation across variants. Two Arola records linked to SFDA notification entries by name, pending barcode match. No live inventory, complete INCI or clinical eligibility verified. No recommendation enabled.
