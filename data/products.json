@@ -8764,7 +8764,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/spf-50-mineral-fluid-3282770148671-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Related mineral fluid is 40 ml, not 50 ml cream. No formula transferred."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-2",
@@ -8797,7 +8810,49 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.eau-thermale-avene.ph/p/spray-spf-50-3282770100617-e1237626"
+        ],
+        "market": "Philippines",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Methylene bis-benzotriazolyl tetramethylbutylphenol (nano)",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Diethylhexyl butamido triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Tocopheryl glucoside",
+            "percent": null
+          },
+          {
+            "name": "Fragrance",
+            "percent": null
+          }
+        ],
+        "status": "partial_manufacturer_evidence_pending_local_label_match",
+        "note": "Official 200 ml adult spray candidate; local barcode and label not confirmed. Listed EAN in URL 3282770100617."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_evidence_pending_local_label_match"
+      }
     },
     {
       "id": "avene-draft-3",
@@ -8830,7 +8885,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/p/avene-kids-sun-protection-spray-spf50-3282770396317-b5405ca4"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Official 200 ml kids spray candidate; new multi-resistant variant may differ from local listing. No ingredients transferred; age minimum not established."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-4",
@@ -8863,7 +8931,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/all-families/sun-care/sun-creams/tinted-sun-creams"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Official range mentions B-Protect SPF50+; exact 30 ml package and INCI not retrieved."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-5",
@@ -8896,7 +8977,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.avene.co.uk/range/solaire"
+        ],
+        "market": "UK",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Range evidence only; exact antioxidant cream identity not established. No formula transferred."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-6",
@@ -8929,7 +9023,21 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.eau-thermale-avene.ph/p/fluide-sans-parfum-spf-50-3282770149128-e1237626",
+          "https://www.eau-thermale-avene.ph/p/fluide-teinte-spf-50-3282770149111-e1237626"
+        ],
+        "market": "Philippines",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "status": "manufacturer_related_identity_pending_exact_variant",
+        "note": "Retrieved fragrance-free and tinted fragranced variants; neither establishes exact untinted fragranced dry-touch product. No formula transferred."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_related_identity_pending_exact_variant"
+      }
     },
     {
       "id": "avene-draft-7",

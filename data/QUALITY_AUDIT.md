@@ -90,3 +90,6 @@ Ten records linked to six official Arabia product pages using retrieved manufact
 
 ## CeraVe pass 2 — 2026-12-15
 Ten remaining records assessed. Six with selected ingredients from retrieved official Saudi/Arabia pages, one sunscreen identity only (direct page inaccessible), three unresolved exact variants (SPF25, generic barrier cream 454g, pump cream 454g). Saudi and English foaming cleanser lists differ in parabens; local label confirmation pending. Therapeutic hand cream dimethicone 1% applies only to candidate formulation. No duplicates merged without SKU evidence. No recommendations enabled.
+
+## Avène sun care pass 1 — 2026-12-15
+Six sunscreen records reviewed against official UK and Philippines manufacturer pages. One 200 ml adult spray candidate has selected INCI filters and fragrance recorded; five remain identity/range-only because exact variants or formulations are unresolved (mineral fluid 40 ml is not cream 50 ml; new kids spray may differ; B-Protect range mention only; generic antioxidant cream; fragrance-free/tinted fluid not equivalent to fragranced untinted fluid). Concentrations unknown. Saudi label, SKU, price, stock and clinical eligibility unverified. No recommendations enabled.
