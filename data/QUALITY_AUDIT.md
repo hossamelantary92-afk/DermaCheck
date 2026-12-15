@@ -48,3 +48,6 @@ For product identity, formulation, disclosed concentrations, labeled indications
 
 ## La Roche-Posay — Effaclar manufacturer pass 2, 2026-12-15
 Six records enriched from five official regional product pages: Mat, Micro-Peeling 400 ml, Foaming Gel 200/400 ml, H ISO-BIOME 40 ml and Duo+M. Key ingredients, selected other ingredients, manufacturer formula codes where published, labeled use and 40 ml H ISO-BIOME EAN recorded. 2% salicylic acid evidenced by manufacturer 400 ml pack image description. Concentrations otherwise unknown. Refill, patches and other variants not assumed equivalent. Local label match and independent clinical review pending; no recommendation enabled.
+
+## Anthelios pass 3 — 2026-12-15
+Six records linked to official regional sources. Five candidate formulations; exact local variants unresolved, including SPF50 vs SPF50+ mist. Age Correct official INCI conflicts with description; no formula adopted. Filter concentrations unknown. No recommendations enabled.

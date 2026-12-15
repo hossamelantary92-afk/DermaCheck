@@ -1137,7 +1137,69 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-xl-dry-touch-gel-cream-spf50-plus-non-perfumed"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Terephthalylidene dicamphor sulfonic acid",
+            "percent": null
+          },
+          {
+            "name": "Homosalate",
+            "percent": null
+          },
+          {
+            "name": "Octocrylene",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl salicylate",
+            "percent": null
+          },
+          {
+            "name": "Titanium dioxide",
+            "percent": null
+          },
+          {
+            "name": "Silica",
+            "percent": null
+          },
+          {
+            "name": "Perlite",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Non-perfumed candidate; EAN 3337875546430; formula B205664/1; match local variant before use."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-3",
@@ -1407,7 +1469,20 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-age-correct-spf50"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [],
+        "status": "conflicting_manufacturer_information",
+        "note": "Manufacturer highlights hyaluronic acid, Phe-resorcinol and niacinamide, but displayed INCI lacks UV filters and some highlighted ingredients. Do not adopt formulation. EAN 3337875761031."
+      },
+      "audit": {
+        "formulationStatus": "conflicting_manufacturer_information"
+      }
     },
     {
       "id": "lrp-draft-8",
@@ -1440,7 +1515,65 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/en/anthelios/anthelios-uvmune/anthelios-uvmune-400-tinted-fluid-spf50-plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Terephthalylidene dicamphor sulfonic acid",
+            "percent": null
+          },
+          {
+            "name": "Methoxypropylamino cyclohexenylidene ethoxyethylcyanoacetate",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl salicylate",
+            "percent": null
+          },
+          {
+            "name": "Diethylamino hydroxybenzoyl hexyl benzoate",
+            "percent": null
+          },
+          {
+            "name": "Iron oxides",
+            "percent": null
+          },
+          {
+            "name": "Titanium dioxide",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Alcohol denat.; fragrance; manufacturer EAN 3337875797641, formula N286436/1. Catalog name does not establish UVMune version."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-9",
@@ -1673,7 +1806,57 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/anthelios/anthelios-uvmune-400-anti-dark-spots-fluid-spf50plus"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Terephthalylidene dicamphor sulfonic acid",
+            "percent": null
+          },
+          {
+            "name": "Methoxypropylamino cyclohexenylidene ethoxyethylcyanoacetate",
+            "percent": null
+          },
+          {
+            "name": "Diethylamino hydroxybenzoyl hexyl benzoate",
+            "percent": null
+          },
+          {
+            "name": "2-Mercaptonicotinoyl glycine",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Alcohol denat.; non-perfumed according to manufacturer; local identity pending."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-16",
@@ -1739,7 +1922,57 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/anthelios/anthelios-uvmune/anthelios-uvmune-400-invisible-fluid-spf50-plus-non-perfumed"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Terephthalylidene dicamphor sulfonic acid",
+            "percent": null
+          },
+          {
+            "name": "Methoxypropylamino cyclohexenylidene ethoxyethylcyanoacetate",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl salicylate",
+            "percent": null
+          },
+          {
+            "name": "Diethylamino hydroxybenzoyl hexyl benzoate",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Alcohol denat.; non-perfumed candidate; generic catalog name requires exact variant match."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-18",
@@ -1805,7 +2038,45 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.laroche-posay-me.com/ar/anthelios/anthelios-anti-shine-fresh-mist-spf50"
+        ],
+        "accessedDate": "2026-12-15",
+        "market": "Middle East",
+        "keyIngredients": [
+          {
+            "name": "Homosalate",
+            "percent": null
+          },
+          {
+            "name": "Octocrylene",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl salicylate",
+            "percent": null
+          },
+          {
+            "name": "Butyl methoxydibenzoylmethane",
+            "percent": null
+          },
+          {
+            "name": "Drometrizole trisiloxane",
+            "percent": null
+          },
+          {
+            "name": "Ethylhexyl triazone",
+            "percent": null
+          }
+        ],
+        "status": "candidate_variant_pending_local_label_match",
+        "note": "Fragrance; official candidate is SPF50, catalog says SPF50+; exact identity unresolved."
+      },
+      "audit": {
+        "formulationStatus": "candidate_variant_pending_local_label_match"
+      }
     },
     {
       "id": "lrp-draft-20",
