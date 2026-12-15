@@ -102,3 +102,6 @@ Added 17 distinct product/size listings from indexed Saudi Al-Dawaa brand, offer
 
 ## Avène catalog expansion pass 2 — 2026-12-15
 Added eight distinct provisional listings from indexed Al-Dawaa evidence: micellar water 200 ml, fragrance-free dry-touch SPF50+ 50 ml, XeraCalm balm and lotion 200 ml, A-Oxitive serum and night cream 30 ml, Trixera balm 200 ml and Nutri Fluide lotion 400 ml. Four A-Oxitive/Trixera/Nutri Fluide listings marked sold out in week-old snapshot; live stock unknown, excluded from recommendation eligibility. Two new retailer SKUs and one existing Cleanance serum SKU (511259) reconciled. Seven historical price candidates, one unknown. No exact local formula assumed. No recommendations enabled. Totals: 41 Avène, 288 catalog records. No confirmed Tolérance or DermAbsolu listing from this pass.
+
+## Own brands expansion pass — 2026-12-15
+Added Arola all-skin-types moisturising cream 100 ml from indexed Al-Dawaa listing; exact SKU, formula and packaging logo remain unverified. Dexpanthenol 50/100 ml cream explicit historical original prices 34.95/48 SAR reconfirmed from indexed weekend offers. No new distinct Dexpanthenol variant established from retrieved listings. Total 289, Arola 22, Dexpanthenol 8. No recommendations enabled.
