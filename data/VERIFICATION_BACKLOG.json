@@ -894,17 +894,22 @@
       "variant": {
         "size": 7.5,
         "unit": "ml",
-        "sku": null
+        "sku": "215136"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Lip barrier balm; published INCI."
+      "formulationNote": "Lip barrier balm; published INCI.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/215136/la-roche-posay-cicaplast-lips-repairing-balm-7-5-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-12",
@@ -932,17 +937,22 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "240167"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Fragrance-free rinse-off cleanser; manufacturer lists 200 and 400 ml; exact AP+ identity of generic 400 ml catalog record requires label confirmation."
+      "formulationNote": "Fragrance-free rinse-off cleanser; manufacturer lists 200 and 400 ml; exact AP+ identity of generic 400 ml catalog record requires label confirmation.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/240167/la-roche-posay-lipikar-syndet-cream-wash-atopic-eczema-prone-skin-400",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-14",
@@ -951,17 +961,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "204551"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_not_currently_verified",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/204551/la-roche-posay-lipikar-baume-ap-anti-scratching-dryness-200-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-15",
@@ -1070,11 +1085,9 @@
       "variant": {
         "size": 30,
         "unit": "ml",
-        "sku": null
+        "sku": "243739"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
@@ -1267,17 +1280,22 @@
       "variant": {
         "size": 200,
         "unit": "ml",
-        "sku": null
+        "sku": "204552"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Fragrance-free rinse-off cleanser for face/body; manufacturer lists newborns, children and adults. 200 ml barcode published."
+      "formulationNote": "Fragrance-free rinse-off cleanser for face/body; manufacturer lists newborns, children and adults. 200 ml barcode published.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/204552/la-roche-posay-lipikar-syndet-ap-wash-cream-anti-irritation-scratching",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-30",
@@ -1286,17 +1304,22 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "233407"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Moisturising balm for very dry and atopic-prone skin. AP+M only, not AP+ legacy."
+      "formulationNote": "Moisturising balm for very dry and atopic-prone skin. AP+M only, not AP+ legacy.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/233407/la-roche-posay-lipikar-apm-baume-dry-skin-400-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-draft-1",
@@ -1847,7 +1870,14 @@
         "local_formula_and_full_INCI_pending",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": "Manufacturer specifies 5% urea, fragrance listed; apply once or twice daily preferably after cleansing. Dry rough flaky skin."
+      "formulationNote": "Manufacturer specifies 5% urea, fragrance listed; apply once or twice daily preferably after cleansing. Dry rough flaky skin.",
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/skin-care/c/20?currentPage=159&page=157",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "2 weeks",
+        "signal": "sold_out",
+        "liveVerified": false
+      }
     },
     {
       "id": "lrp-draft-33",
@@ -6117,17 +6147,22 @@
       "variant": {
         "size": 400,
         "unit": "ml",
-        "sku": null
+        "sku": "232197"
       },
       "issues": [
-        "SKU_missing",
-        "exact_retailer_url_missing",
         "regular_price_missing",
         "live_stock_unverified",
         "manufacturer_ingredients_missing_or_unconfirmed",
         "clinical_eligibility_pending"
       ],
-      "formulationNote": null
+      "formulationNote": null,
+      "availabilityEvidence": {
+        "url": "https://www.al-dawaa.com/en/p/232197/la-roche-posay-lipikar-lait-urea-5-body-lotion-dry-skin-400-ml",
+        "retrievedDate": "2026-12-15",
+        "snapshotAge": "3 months",
+        "signal": "add_to_cart",
+        "liveVerified": false
+      }
     },
     {
       "id": "bio-exp-20261215-1",

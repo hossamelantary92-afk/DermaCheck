@@ -135,3 +135,6 @@ Reviewed nine records using retrieved official UK and US pages; five gained sele
 
 ## Availability review follow-up — 2026-12-15
 Reviewed remaining ten own-brand records and six LRP records using indexed retailer evidence. Own: two additional historical cart signals, two historical sold-out signals, six listing-only. Gyn-Phy 200 ml cart signal versus 500 ml sold out, so do not defer whole line. LRP six historical cart signals across Effaclar and Mela B3. Mela B3 cleanser exact SKU 256649 and direct URL reconciled. No live stock verified; no recommendations enabled.
+
+## LRP availability follow-up — 2026-12-15
+Six additional historical cart signals (Cicaplast Lips, Lipikar Baume 200/400, Syndet 200/400, Lait Urea 400); Urea 200 historical sold-out. Seven exact SKUs reconciled including Mela B3 serum whose newer cart evidence is retained. Pigmentclar serum and cleanser sold-out snapshots concern unregistered products and cannot establish eye cream or whole-line status. No live stock confirmed; no recommendations enabled. User offers final confirmation; review list grouped by brand and known product name, exact pack.
