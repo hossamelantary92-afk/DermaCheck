@@ -66,3 +66,6 @@ Eight remaining records reviewed against official manufacturer pages; six candid
 
 ## Bioderma pass 1 — 2026-12-15
 Four Sébium records enriched from official UAE manufacturer INCI pages (Hydra, Foaming Gel, Exfoliating Gel, Pore Refiner). Three explicit formula codes BI217, BI418 and BI459; fragrance listed in all four. Concentrations not disclosed. Manufacturer explicitly warns local stock may have earlier formulations. No independent clinical approval or current stock verification; recommendations remain disabled.
+
+## Bioderma pass 2 — 2026-12-15
+Eight records enriched: four with selected official UAE INCI ingredients (H2O, Intensive Baume, Huile de douche, Creme), four with identity-only evidence (Lotion, Active Gel, Hydra cleanser, Pain). Formula codes BI442, BI669, BI725. Local packaging and clinical review pending. No prices or stock changed; recommendations disabled.

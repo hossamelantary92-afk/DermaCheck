@@ -3158,7 +3158,35 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium/h2o"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Zinc gluconate",
+            "percent": null
+          },
+          {
+            "name": "Copper sulfate",
+            "percent": null
+          },
+          {
+            "name": "PEG-6 caprylic/capric glycerides",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI442",
+        "fragranceListed": true,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "No-rinse micellar cleanser for combination/oily skin."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-3",
@@ -3224,7 +3252,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official range confirms Lotion identity only."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-5",
@@ -3353,7 +3396,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official range confirms Gel moussant actif identity only."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-8",
@@ -3453,7 +3511,43 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/huile-de-douche"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Niacinamide",
+            "percent": null
+          },
+          {
+            "name": "Glyceryl oleate",
+            "percent": null
+          },
+          {
+            "name": "PEG-7 glyceryl cocoate",
+            "percent": null
+          },
+          {
+            "name": "Tocopherol",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI725",
+        "fragranceListed": true,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Rinse-off shower oil."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-11",
@@ -3688,7 +3782,39 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/creme"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Mineral oil",
+            "percent": null
+          },
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Rapeseed seed oil",
+            "percent": null
+          },
+          {
+            "name": "Tocopherol",
+            "percent": null
+          }
+        ],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Candidate Atoderm Creme; exact local version pending."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-18",
@@ -3797,7 +3923,63 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/atoderm/intensive-baume"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [
+          {
+            "name": "Glycerin",
+            "percent": null
+          },
+          {
+            "name": "Mineral oil",
+            "percent": null
+          },
+          {
+            "name": "Sunflower seed oil",
+            "percent": null
+          },
+          {
+            "name": "Canola oil",
+            "percent": null
+          },
+          {
+            "name": "Palmitamide MEA",
+            "percent": null
+          },
+          {
+            "name": "Ceramide NP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide AP",
+            "percent": null
+          },
+          {
+            "name": "Ceramide EOP",
+            "percent": null
+          },
+          {
+            "name": "Cholesterol",
+            "percent": null
+          },
+          {
+            "name": "Phytosphingosine",
+            "percent": null
+          }
+        ],
+        "formulaCode": "BI669",
+        "fragranceListed": false,
+        "status": "manufacturer_documented_pending_local_label_match",
+        "note": "Manufacturer labels once or twice daily, family except premature infants."
+      },
+      "audit": {
+        "formulationStatus": "manufacturer_documented_pending_local_label_match"
+      }
     },
     {
       "id": "bio-draft-20",
@@ -3972,7 +4154,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium/pain"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official product page identified; ingredients not extracted."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-23",
@@ -4073,7 +4270,22 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "manufacturerEvidence": {
+        "sources": [
+          "https://www.bioderma.ae/our-products/sebium"
+        ],
+        "market": "UAE",
+        "accessedDate": "2026-12-15",
+        "keyIngredients": [],
+        "formulaCode": null,
+        "fragranceListed": null,
+        "status": "partial_manufacturer_identity_only",
+        "note": "Official range confirms Hydra cleanser identity only."
+      },
+      "audit": {
+        "formulationStatus": "partial_manufacturer_identity_only"
+      }
     },
     {
       "id": "bio-draft-26",
