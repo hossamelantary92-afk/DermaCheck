@@ -6534,7 +6534,7 @@
       ],
       "priority": "primary",
       "regularPriceSar": null,
-      "availability": "unknown",
+      "availability": "reported_out_of_stock",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908",
         "productUrl": "https://www.al-dawaa.com/en/p/202534/eucerin-urea-repair-5-urea-face-cream-smoothing-50-ml",
@@ -6576,7 +6576,13 @@
           "signal": "add_to_cart",
           "liveVerified": false
         },
-        "availabilityStatus": "historical_sale_signal_live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "userAvailabilityConfirmation": {
+          "status": "reported_out_of_stock",
+          "date": "2026-12-15",
+          "scope": "User reported both UreaRepair 5% variants unavailable; exact pack mapping not independently confirmed",
+          "source": "user confirmation in prior conversation"
+        }
       }
     },
     {
@@ -6639,7 +6645,12 @@
           "signal": "add_to_cart",
           "liveVerified": false
         },
-        "availabilityStatus": "historical_sale_signal_live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "userAvailabilityConfirmation": {
+          "date": "2026-12-15",
+          "scope": "User confirmed all Hyaluron-Filler Night versions; availability direction not explicit in retained conversation excerpt",
+          "status": "clarification_pending"
+        }
       }
     },
     {
@@ -6656,7 +6667,7 @@
       ],
       "priority": "primary",
       "regularPriceSar": null,
-      "availability": "unknown",
+      "availability": "reported_out_of_stock",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/eucerin/c/990908?currentPage=2&page=3",
         "productUrl": null,
@@ -6698,7 +6709,13 @@
           "signal": "sold_out",
           "liveVerified": false
         },
-        "availabilityStatus": "historical_sold_out_live_unverified"
+        "availabilityStatus": "historical_sold_out_live_unverified",
+        "userAvailabilityConfirmation": {
+          "status": "reported_out_of_stock",
+          "date": "2026-12-15",
+          "scope": "User reported both UreaRepair 5% variants unavailable; exact pack mapping not independently confirmed",
+          "source": "user confirmation in prior conversation"
+        }
       }
     },
     {
@@ -13724,7 +13741,7 @@
       "variant": {
         "size": 15,
         "unit": "ml",
-        "sku": null
+        "sku": "237921"
       },
       "categories": [
         "skin"
@@ -13734,7 +13751,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/en/brands/filorga-paris/c/991005",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/237921/filorga-ncef-shot-anti-aging-serum-15-ml",
         "provenance": "Al-Dawaa indexed listing; regular price unverified",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -13748,7 +13765,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/237921/filorga-ncef-shot-anti-aging-serum-15-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-18",
@@ -13781,7 +13808,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/243750/filorga-time-filler-cream-gel-types-of-wrinkles-50-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-19",
@@ -13814,7 +13851,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/anti-wrinkles/c/200102?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "filorga-draft-20",
@@ -13890,7 +13937,17 @@
         "evidence": null,
         "references": []
       },
-      "recommendationReady": false
+      "recommendationReady": false,
+      "audit": {
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/skin-care/skin-concerns/anti-wrinkles/c/200102?currentPage=1",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
+      }
     },
     {
       "id": "ducray-draft-1",
@@ -20437,7 +20494,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": null,
-        "productUrl": "https://www.al-dawaa.com/ar/p/243748/filorga-hydra-hyal-hydrating-plumping-serum-30-ml/",
+        "productUrl": "https://www.al-dawaa.com/en/p/243748/filorga-hydra-hyal-hydrating-plumping-serum-30-ml",
         "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Original price unverified. Live stock and local formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -20457,7 +20514,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "unknown",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/p/243748/filorga-hydra-hyal-hydrating-plumping-serum-30-ml",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -20497,7 +20561,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/banners/care-today/c/5501289?currentPage=1&page=6",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -20507,7 +20578,7 @@
       "variant": {
         "size": 1,
         "unit": "pieces",
-        "sku": null
+        "sku": "234263"
       },
       "categories": [
         "skin"
@@ -20517,7 +20588,7 @@
       "availability": "unknown",
       "source": {
         "catalogUrl": "https://www.al-dawaa.com/ar/banners/care-today/c/5501289?currentPage=2&page=5",
-        "productUrl": null,
+        "productUrl": "https://www.al-dawaa.com/ar/p/234263/filorga-lift-mask-ultra-lifting-anti-aging-sheet-1-pc",
         "provenance": "Indexed Al-Dawaa listing retrieved 2026-12-15; snapshot one week to three months old. Displayed pre-discount price, historical only. Live stock and local formulation unverified.",
         "priceVerifiedDate": null,
         "accessedDate": "2026-12-15"
@@ -20537,7 +20608,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_sale_signal_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/ar/p/234263/filorga-lift-mask-ultra-lifting-anti-aging-sheet-1-pc",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "1 month",
+          "signal": "add_to_cart",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -20577,7 +20655,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/c/5508000?currentPage=9",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
@@ -20617,7 +20702,14 @@
         "reviewedDate": "2026-12-15",
         "formulationStatus": "unverified",
         "priceStatus": "historical_explicit_regular",
-        "availabilityStatus": "live_unverified"
+        "availabilityStatus": "historical_listing_live_unverified",
+        "availabilityEvidence": {
+          "url": "https://www.al-dawaa.com/en/c/5508000?currentPage=9",
+          "retrievedDate": "2026-12-15",
+          "snapshotAge": "unspecified in saved audit",
+          "signal": "listing_only",
+          "liveVerified": false
+        }
       }
     },
     {
