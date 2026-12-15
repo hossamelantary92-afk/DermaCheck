@@ -7884,6 +7884,771 @@
         "references": []
       },
       "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-1",
+      "brand": "Ducray",
+      "name": "Kelual DS Shampoo",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-2",
+      "brand": "Ducray",
+      "name": "Squanorm Treatment Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "202300"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 94.58,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/ar/p/202300/ducray-squanorm-treatment-shampoo-anti-dandruff-200-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-3",
+      "brand": "Ducray",
+      "name": "Squanorm Anti-Dandruff Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "237068"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 94.58,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/ar/p/237068/ducray-squanorm-anti-dandruff-shampoo-200-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-4",
+      "brand": "Ducray",
+      "name": "Anaphase+ Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "202279"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/en/p/202279/ducray-anaphase%2B-anti-hair-loss-complement-shampoo-200-ml/",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-5",
+      "brand": "Ducray",
+      "name": "Extra-Gentle Dermo-Protective Shampoo",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/push-notification/beauty-care-offers/c/5504490?page=2",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-6",
+      "brand": "Ducray",
+      "name": "Dexyane Anti-Scratching Cream",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 129.16,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-7",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Daily Balm",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "509746"
+      },
+      "categories": [
+        "skin",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 136.23,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/en/p/509746/ducray-kertyol-pso-daily-balm-dry-plaquey-skin-200-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-8",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Treatment Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "509749"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 113.14,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/en/p/509749/ducray-kertyol-pso-treatment-shampoo-psoriasis-200-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-9",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Concentrate",
+      "variant": {
+        "size": 100,
+        "unit": "ml",
+        "sku": "509748"
+      },
+      "categories": [
+        "hair",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 117.77,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/ducray/c/990785",
+        "productUrl": "https://www.al-dawaa.com/en/p/509748/ducray-kertyol-pso-concentrate-body-scalp-psoriasis-100-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "ducray-draft-10",
+      "brand": "Ducray",
+      "name": "Kertyol PSO Cleansing Gel",
+      "variant": {
+        "size": 400,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair",
+        "body"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-care/c/30?page=74",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-1",
+      "brand": "Foltene",
+      "name": "Hair Ampoules for Women",
+      "variant": {
+        "size": 24,
+        "unit": "ampoules",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/foltene/c/991060",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-2",
+      "brand": "Foltene",
+      "name": "Hair Ampoules for Men",
+      "variant": {
+        "size": 24,
+        "unit": "ampoules",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-care/hair-nourishment/hair-ampoules-and-spray/c/300506",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-3",
+      "brand": "Foltene",
+      "name": "Triple Action Ampoules for Men",
+      "variant": {
+        "size": 12,
+        "unit": "pieces",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-care/hair-nourishment/hair-ampoules-and-spray/c/300506?page=2",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-4",
+      "brand": "Foltene",
+      "name": "Triple Action Ampoules for Women",
+      "variant": {
+        "size": 12,
+        "unit": "pieces",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-care/c/30?page=21",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-5",
+      "brand": "Foltene",
+      "name": "Anti-Aging Hair Rescue Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": "237886"
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/foltene/c/991060",
+        "productUrl": "https://www.al-dawaa.com/en/p/237886/foltene-shampoo-anti-aging-hair-rescue-200-ml",
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-6",
+      "brand": "Foltene",
+      "name": "Sebum Regulating Shampoo",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-care/shampoo-and-conditioner/c/3004?page=9",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-7",
+      "brand": "Foltene",
+      "name": "Energizing Shampoo for Men",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/our-selection-for-you/stay-focused-products/c/5502296",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "foltene-draft-8",
+      "brand": "Foltene",
+      "name": "Conditioner for Thinning Hair Women",
+      "variant": {
+        "size": 180,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": null,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/hair-shampoo-essentials/c/hair-shampoo-essentials-3?currentPage=1",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "priorin-draft-1",
+      "brand": "Priorin",
+      "name": "Priorin N Hair Restoration Vitamins",
+      "variant": {
+        "size": 90,
+        "unit": "capsules",
+        "sku": "105275"
+      },
+      "categories": [
+        "hair",
+        "supplements"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 86.55,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "priorin-draft-2",
+      "brand": "Priorin",
+      "name": "Revitalising Shampoo Normal & Dry Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 92,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "priorin-draft-3",
+      "brand": "Priorin",
+      "name": "L Liquid Spray",
+      "variant": {
+        "size": 50,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 138,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "priorin-draft-4",
+      "brand": "Priorin",
+      "name": "Revitalising Shampoo Oily Hair",
+      "variant": {
+        "size": 200,
+        "unit": "ml",
+        "sku": null
+      },
+      "categories": [
+        "hair"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 92,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
+    },
+    {
+      "id": "priorin-draft-5",
+      "brand": "Priorin",
+      "name": "Priorin Extra Hair Growth Support with Biotin",
+      "variant": {
+        "size": 60,
+        "unit": "capsules",
+        "sku": "107444"
+      },
+      "categories": [
+        "hair",
+        "supplements"
+      ],
+      "priority": "primary",
+      "regularPriceSar": 194.35,
+      "availability": "unknown",
+      "source": {
+        "catalogUrl": "https://www.al-dawaa.com/en/brands/priorin/c/992105",
+        "productUrl": null,
+        "provenance": "Al-Dawaa indexed listing accessed 2026-12-15; price candidate is explicit pre-discount or listed single-unit price, not bundle or discount price. Live stock and exact formulation unverified.",
+        "priceVerifiedDate": null,
+        "accessedDate": "2026-12-15"
+      },
+      "commercialStatus": "pending_verification",
+      "clinical": {
+        "ingredients": null,
+        "indications": null,
+        "contraindications": null,
+        "directions": null,
+        "evidence": null,
+        "references": []
+      },
+      "recommendationReady": false
     }
   ]
 }

@@ -28,3 +28,6 @@
 
 ## V0.7.9 — Oilatum and Filorga
 17 Oilatum and 21 Filorga provisional records, 31 explicit pre-discount price candidates. Two identical-size Oilatum bath bubble listings consolidated pending SKU reconciliation. Live inventory and clinical suitability not verified. No recommendations enabled.
+
+## V0.7.10 — Ducray, Foltene, Priorin
+23 provisional records (10, 8, 5 respectively); 11 regular price candidates. All 15 own/primary brands now have initial partial coverage. Different Squanorm SKUs retained separately pending formulation reconciliation. Stock, current prices and clinical eligibility unverified; no recommendations enabled.
