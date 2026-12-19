@@ -67,3 +67,6 @@ body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{font-size:9px;letter
 .nav button#back,.nav button#reset{background:#fff;border:1px solid #d4ddd0;gap:7px}
 .nav button .reset-icon svg{width:17px;height:17px}
 @media(max-width:360px){body:not(.inner) .brand-unit img.logo-ready + .brand-slogan{font-size:8.5px}.mode-card strong{font-size:11px}.mode-card{min-height:150px}}
+
+/* DermaPlan: original emblem with updated wordmark; no layout or clinical changes. */
+header .brand-unit img{aspect-ratio:1040/690;object-fit:contain;mix-blend-mode:multiply;mask-image:none;border-radius:0} .brand-slogan{display:none!important}
